@@ -12,6 +12,7 @@ Exploraciones reproducibles de tecnologías que procesan información **en el na
 | --- | --- | --- | --- |
 | En curso | [Texto a voz · Piper](experiments/voz-texto/README.md) | Síntesis progresiva local, selección de voces y perfil favorito de Claude. | [Documentación](experiments/voz-texto/README.md) · [Demo](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/voz-texto/) · [Laboratorio Piper](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/voz-texto/piper-lab.html) |
 | En curso | [Audio a texto · Whisper](experiments/voz-texto/README.md) | Transcripción local experimental desde micrófono o archivo. | [Documentación](experiments/voz-texto/README.md) · [Demo](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/voz-texto/stt.html) |
+| En curso | [Guía de Equilibrio — Destiny 2](experiments/guia-destiny-2/README.md) | Probar navegación paso a paso para mazmorras, con glosario y progreso local. | [Documentación](experiments/guia-destiny-2/README.md) · [Demo](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/guia-destiny-2/) |
 | Con limitaciones | [Distrito Luz](experiments/distrito-luz/README.md) | Medir el rendimiento de un videojuego Canvas 2D en móviles. | [Documentación](experiments/distrito-luz/README.md) · [Demo](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/distrito-luz/) |
 
 Cada experimento comienza con enlaces de retorno a este índice y un índice de sus secciones.
@@ -34,7 +35,7 @@ Cada experimento comienza con enlaces de retorno a este índice y un índice de 
 
 ## Experimento de voz en curso
 
-**Texto a voz (Piper)** y **Audio a texto (Whisper)** tienen interfaces y controladores independientes, con un Laboratorio Piper compartido para pruebas avanzadas. Las pruebas de síntesis en equipos reales resultaron prometedoras; la privacidad de red, operación offline y transcripción todavía no están completamente validadas.
+**Texto a voz (Piper)** y **Audio a texto (Whisper)** cuentan con pantallas independientes; el Laboratorio Piper conserva los controles de prosodia. Las pruebas de síntesis resultaron prometedoras; la inspección de tráfico, operación offline y transcripción todavía no están completamente validadas.
 
 ## Publicación
 

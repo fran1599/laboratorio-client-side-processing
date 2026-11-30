@@ -14,6 +14,7 @@ Exploraciones reproducibles de tecnologías que procesan información **en el na
 | En curso | [Audio a texto · Whisper](experiments/voz-texto/README.md) | Transcripción local experimental desde micrófono o archivo. | [Documentación](experiments/voz-texto/README.md) · [Demo](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/voz-texto/stt.html) |
 | En curso | [Guía de Equilibrio — Destiny 2](experiments/guia-destiny-2/README.md) | Probar navegación paso a paso para mazmorras, con glosario y progreso local. | [Documentación](experiments/guia-destiny-2/README.md) · [Demo](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/guia-destiny-2/) |
 | Con limitaciones | [Distrito Luz](experiments/distrito-luz/README.md) | Medir el rendimiento de un videojuego Canvas 2D en móviles. | [Documentación](experiments/distrito-luz/README.md) · [Demo](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/distrito-luz/) |
+| En curso | [Rider visual — editor de escenario](experiments/rider-tecnico/README.md) | Crear plantas y riders técnicos para agrupaciones no convencionales. | [Documentación](experiments/rider-tecnico/README.md) · [Demo](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/rider-tecnico/) |
 
 Cada experimento comienza con enlaces de retorno a este índice y un índice de sus secciones.
 
@@ -45,6 +46,7 @@ Cada experimento comienza con enlaces de retorno a este índice y un índice de 
 - Texto a voz: https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/voz-texto/
 - Audio a texto: https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/voz-texto/stt.html
 - Laboratorio Piper: https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/voz-texto/piper-lab.html
+- Rider visual: https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/rider-tecnico/
 
 El workflow `.github/workflows/deploy-pages.yml` verifica sintaxis JavaScript y rutas de la demo en CI, **sin intentar otro despliegue**. El pipeline nativo de Pages publica la rama independientemente de esos checks; el CI no bloquea aún esa publicación.
 

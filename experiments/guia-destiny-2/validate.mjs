@@ -28,3 +28,14 @@ assert.ok(source.includes("thepsychdr.com/destiny/dungeons/equilibrium"),"Schema
 assert.ok(source.includes("shacknews.com/article/147168"),"Screenshot source link missing");
 assert.ok(source.includes('equilibrio-guia-v01'),"Old progress key must remain stable");
 console.log("Guía Equilibrio: schema, files and JavaScript syntax OK.");
+
+for(const rel of ["guias/index.html","guias/mazmorras/index.html","guias/mazmorras/huesped-vespertino.html"]){
+ const a=fs.readFileSync(new URL("./"+rel,import.meta.url),"utf8");
+ const b=fs.readFileSync(new URL("../../site/experimentos/guia-destiny-2/"+rel,import.meta.url),"utf8");
+ assert.equal(a,b,rel+" public copy");
+ assert.ok(!/691753\d{10,}/.test(a),"Private inventory must not be published");
+ for(const match of a.matchAll(/href="([^"#:]+)"/g)){if(match[1].startsWith("http"))continue;const target=new URL(match[1],new URL("../../site/experimentos/guia-destiny-2/"+rel,import.meta.url));assert.ok(fs.existsSync(target),rel+" missing "+match[1]);}
+ if(rel.endsWith("huesped-vespertino.html")){const scripts=[...a.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];assert.equal(scripts.length,2);const steps=JSON.parse(scripts[0][1]);assert.equal(steps.length,12);assert.ok(steps.every(s=>s.length===5&&s.every(t=>typeof t==="string"&&t.length)));new vm.Script(scripts[1][1]);assert.ok(a.includes("hv-guide-v1"));}
+}
+const catalog=JSON.parse(fs.readFileSync(new URL("../../site/experiments.json",import.meta.url),"utf8"));assert.equal(catalog.find(e=>e.slug==="guia-destiny-2").demo,"./experimentos/guia-destiny-2/guias/");
+console.log("Catálogo Destiny y Huésped vespertino: estructura y sintaxis OK.");

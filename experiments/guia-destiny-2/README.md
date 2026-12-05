@@ -82,3 +82,7 @@ Los datos guardados en un navegador no se sincronizan con otro dispositivo y pue
 5. Explorar API de Bungie como módulo opcional; evitar secretos en GitHub Pages.
 
 **Licencia:** no se declara licencia de reutilización general para este experimento. Antes de promoverlo a repositorio propio, decidir licencia del código y condiciones del contenido.
+
+## Huésped vespertino — revisión del 5 de diciembre de 2026
+
+Conserva 12 etapas y la clave `hv-guide-v1`; incorpora 71 acciones marcables, contexto, roles sugeridos para dos jugadores, señales observables, diagnóstico y enlaces por etapa. Vista detallada por defecto; vista rápida opcional. Listas de tres ramas y cinco depósitos, más registro de Raneiks. Fuentes contrastadas: [Shacknews](https://www.shacknews.com/article/141768/destiny-2-vespers-host-guide), [GamesRadar+](https://www.gamesradar.com/games/destiny/destiny-2-vespers-host-guide/), [D2 Raid Guide](https://d2raidguide.com/pages/dungeon-guides/VespersHost.html), [Vaexil](https://destiny2.vaexil.tv/guides/dungeons/vespers-host) y [Polygon](https://www.polygon.com/destiny-2-guide-walkthrough/465662/vespers-host-dungeon-guide-walkthrough-corrupted-puppeteer). Síntesis original; las recomendaciones de coordinación son propuestas, no requisitos de clase. Pendiente prueba en partida y validación de nombres en el cliente español. No se incorporan imágenes de terceros, secretos ni catalizador.

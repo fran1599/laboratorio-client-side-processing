@@ -26,7 +26,7 @@
   {
     "slug": "guia-destiny-2",
     "title": "Destiny 2 — guías interactivas",
-    "description": "Índice de mazmorras: Equilibrio y Huésped vespertino. Consulta compacta, pasos navegables y progreso local.",
+    "description": "Índice de mazmorras: Equilibrio, Huésped vespertino y Profecía. Consulta compacta, pasos navegables y progreso local.",
     "status": "in-progress",
     "source": "https://github.com/fran1599/laboratorio-client-side-processing/tree/main/experiments/guia-destiny-2",
     "demo": "./experimentos/guia-destiny-2/guias/"

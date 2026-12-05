@@ -1,4 +1,4 @@
-# Guía interactiva de Destiny 2 — Equilibrio
+# Guías interactivas de Destiny 2
 
 > [← Índice de experimentos](../../README.md#índice-de-experimentos) · [Demo en GitHub Pages](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/guia-destiny-2/) · [Seguimiento: issue #9](https://github.com/fran1599/laboratorio-client-side-processing/issues/9)
 
@@ -17,6 +17,9 @@
 - [Límites y próximos pasos](#límites-y-próximos-pasos)
 
 ## Alcance
+
+Catálogo: [Guías de Destiny 2](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/guia-destiny-2/guias/) → [Mazmorras](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/guia-destiny-2/guias/mazmorras/) → Equilibrio o Huésped vespertino. La ruta histórica de Equilibrio y su clave de progreso no cambian. La vista se compactó y se incorporó Huésped vespertino (12 pasos, registro de Raneiks, progreso local independiente). La segunda guía tiene síntesis propia basada en Vaexil y referencias audiovisuales; no incluye identificadores de inventario ni imágenes de terceros. Es un segundo prototipo autocontenido, no todavía un motor común. Pendiente prueba funcional real en PC/Android y revisión de terminología y mecánicas.
+
 
 Guía experimental de la mazmorra **Equilibrio** de Destiny 2 con 28 pasos distribuidos en seis secciones: preparación, Cosechadora, tránsito, Harrow, tránsito y Dredgen Sere. Incluye pasos opcionales de cofres, selector de encuentro, índice completo, vista rápida y detallada, comprobación de finalización, consejos, glosario bilingüe de trabajo, esquema conceptual y progreso guardado en el dispositivo mediante `localStorage`. Se puede compartir un enlace con `#paso=<id>` para abrir una instrucción determinada; **no** se comparte el progreso entre personas.
 

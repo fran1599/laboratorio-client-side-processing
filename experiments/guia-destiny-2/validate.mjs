@@ -50,3 +50,16 @@ for(const d of details){for(const k of ["context","roles","look","source"])asser
 for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel"])assert.ok(hv.includes('id="'+id+'"'),"Missing "+id);
 assert.ok(hv.includes("key='hv-guide-v1'"),"Existing progress key changed");
 console.log("Huésped vespertino: 12 detailed stages, controls and compatibility OK.");
+
+const prophecyRel="guias/mazmorras/profecia.html";
+const prophecy=fs.readFileSync(new URL("./"+prophecyRel,import.meta.url),"utf8");
+assert.equal(prophecy,fs.readFileSync(new URL("../../site/experimentos/guia-destiny-2/"+prophecyRel,import.meta.url),"utf8"));
+const ps=[...prophecy.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
+assert.equal(ps.length,2);new vm.Script(ps[1][1]);
+const prows=JSON.parse(ps[0][1]),pdetails=JSON.parse(ps[1][1].match(/detail=(\[[\s\S]*?\]),links=/)[1]);
+assert.equal(prows.length,12);assert.equal(pdetails.length,12);assert.equal(pdetails.reduce((n,d)=>n+d.actions.length,0),67);
+for(const d of pdetails){assert.ok(d.context&&d.roles&&d.look&&d.source);assert.ok(d.actions.length>=5);}
+assert.ok(prophecy.includes("key='profecia-guia-v1'"));assert.ok(!prophecy.includes("hv-guide-v1"));assert.ok(!prophecy.includes("q('digits')"));
+for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel","moteRule"])assert.ok(prophecy.includes('id="'+id+'"'));
+assert.ok(fs.readFileSync(new URL("./guias/mazmorras/index.html",import.meta.url),"utf8").includes('href="profecia.html"'));
+console.log("Profecía: 12 stages, 67 actions, independent progress and index OK.");

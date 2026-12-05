@@ -7,6 +7,11 @@ on:
       - 'site/**'
       - 'experiments/guia-destiny-2/**'
       - '.github/workflows/deploy-pages.yml'
+  pull_request:
+    paths:
+      - 'site/**'
+      - 'experiments/guia-destiny-2/**'
+      - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
 permissions:

@@ -39,3 +39,14 @@ for(const rel of ["guias/index.html","guias/mazmorras/index.html","guias/mazmorr
 }
 const catalog=JSON.parse(fs.readFileSync(new URL("../../site/experiments.json",import.meta.url),"utf8"));assert.equal(catalog.find(e=>e.slug==="guia-destiny-2").demo,"./experimentos/guia-destiny-2/guias/");
 console.log("Catálogo Destiny y Huésped vespertino: estructura y sintaxis OK.");
+
+const hv=fs.readFileSync(new URL("./guias/mazmorras/huesped-vespertino.html",import.meta.url),"utf8");
+const hvScripts=[...hv.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
+const detailMatch=hvScripts[1][1].match(/detail=(\[[\s\S]*?\]),links=/);
+assert.ok(detailMatch,"Detailed steps missing");
+const details=JSON.parse(detailMatch[1]);
+assert.equal(details.length,12);
+for(const d of details){for(const k of ["context","roles","look","source"])assert.ok(typeof d[k]==="string"&&d[k].length>0,k+" missing");assert.ok(d.actions.length>=5&&d.actions.every(x=>typeof x==="string"&&x.length>10),"Incomplete actions");}
+for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel"])assert.ok(hv.includes('id="'+id+'"'),"Missing "+id);
+assert.ok(hv.includes("key='hv-guide-v1'"),"Existing progress key changed");
+console.log("Huésped vespertino: 12 detailed stages, controls and compatibility OK.");

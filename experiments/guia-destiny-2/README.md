@@ -112,3 +112,7 @@ Cuatro recorridos iniciales (Hora cero, El susurro, Presagio y Operación: Escud
 ## Operaciones hito — segunda ampliación (6 de diciembre de 2026)
 
 Ocho guías nuevas, 68 pasos: Despersonalización, La caída del kell, Heliostato, Bis, Estrellas errantes, Vox Obscura, Avalon y Ofrenda (desbloqueo y tres misiones). Se corrige la omisión de Avalon al contrastar el catálogo. Doce guías de hitos y cuatro mazmorras. Recorridos iniciales, pendientes de validación en juego, localización secundaria y secretos exhaustivos. Se preservan las guías anteriores.
+
+## Catálogos comparativos v0.4 — 6 de diciembre de 2026
+
+Once mazmorras (cuatro con guía) y doce recorridos excepcionales (Ofrenda agrupada). Dashboard por categoría, búsqueda, filtro de disponibilidad, orden ascendente/descendente por dificultad, duración, fecha original, nombre, pasos o guardianes. Fichas de contexto histórico, recompensas y acceso; cronología por estreno. Dificultad, tiempo y guardianes recomendados son estimaciones editoriales para planificar en dúo, no métricas oficiales. Se mantienen las 16 guías y los 169 pasos. Pendiente verificar visualmente en navegadores y en juego.

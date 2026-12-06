@@ -94,3 +94,13 @@ Conserva 12 etapas y la clave `hv-guide-v1`; incorpora 71 acciones marcables, co
 ## Espira de la vigía — 5 de diciembre de 2026
 
 [Guía pública](https://fran1599.github.io/laboratorio-client-side-processing/site/experimentos/guia-destiny-2/guias/mazmorras/espira-de-la-vigia.html): 14 etapas, 74 acciones, tres encuentros, vistas rápida y detallada, roles dúo, seguimiento y esquema original de circuitos. Clave `espira-vigia-guia-v1`. Síntesis propia basada en [Shacknews](https://www.shacknews.com/article/133423/spire-of-the-watcher-guide), [GamesRadar+](https://www.gamesradar.com/destiny-2-spire-of-the-watcher-dungeon-guide/) y [Vaexil](https://destiny2.vaexil.tv/guides/dungeons/spire-of-the-watcher). Pendiente prueba en juego y terminología española. No contiene secretos ni inventario personal. Se conserva Profecía.
+
+## Estándar de campo 0.2 — 6 de diciembre de 2026
+
+Las cuatro guías existentes incorporan preparación previa con casillas, índice de secretos y avisos opcionales contextualizados, referencias visuales y recomendaciones de equipo por encuentro. Se preservan claves e identificadores previos; las marcas adicionales tienen una clave independiente por guía. Equilibrio adopta la presentación compacta, el modo detallado inicial y acciones marcables conservando su motor y enlaces. La referencia de diseño es Espira de la vigía.
+
+[Documento rector en Drive](https://docs.google.com/document/d/1sK31lwBDzO7erfN6P_WqfR2og30AFB2GTTXHpG-kUUA/edit), sección 10. Las descripciones históricas anteriores no reflejan estos anexos. Capturas de terceros: enlaces a fuentes, no incrustación sin autorización; esquemas propios claramente identificados. No se garantiza una lista exhaustiva de desafíos rotativos, contratos activos, secretos o nombres en español. Quedan por completar variantes avanzadas de Rogue Network/Director Access, recorrido de reliquias de The Way Between y ubicación contextual de todas las efigies; también prueba funcional en juego y navegador. No hay importación de inventario ni datos personales.
+
+## Arquitectura 0.3 — 6 de diciembre de 2026
+
+Fuente canónica: `content/knowledge.json`; presentación: `assets/guide.css` y `assets/guide.js`; [modelo, decisiones y operación](architecture.md). Los cuatro HTML históricos y los índices se generan desde `assets/guide-template.html` y `build.mjs`. Para agregar una guía, registrar su ruta y datos en el JSON y ejecutar sync; no editar HTML generados. Ejecutar `node experiments/guia-destiny-2/sync.mjs` antes de `node experiments/guia-destiny-2/validate.mjs`. Las secciones de arquitectura anteriores son históricas. Las claves de progreso anteriores se leen una vez y se conservan para rollback. Pendiente prueba real y validación de contenidos; sin fotos ajenas incrustadas.

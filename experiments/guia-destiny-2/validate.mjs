@@ -1,78 +1,30 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
-const source=fs.readFileSync(new URL("./index.html",import.meta.url),"utf8");
-const publicCopy=fs.readFileSync(new URL("../../site/experimentos/guia-destiny-2/index.html",import.meta.url),"utf8");
-assert.equal(publicCopy,source,"Published demo must match the experiment source");
-const content=source.match(/<script type="application\/json" id="guide-data">([\s\S]*?)<\/script>/);
-assert.ok(content,"Guide JSON payload is missing");
-const data=JSON.parse(content[1]);
-assert.equal(data.stages.length,6);
-assert.equal(data.steps.length,28);
-assert.equal(new Set(data.steps.map(x=>x.id)).size,data.steps.length,"Step IDs must be unique");
-for(const s of data.steps){assert.ok(data.stages[s.stage],"Unknown stage");for(const k of ["title","action","detail","check","tip"]){assert.ok(typeof s[k]==="string"&&s[k].length>10,k+" missing for "+s.id)}}
-const inline=[...source.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
-assert.equal(inline.length,2,"Unexpected script elements");
-new vm.Script(inline[1][1],{filename:"guia-destiny-2.js"});
-for(const id of ["stageSelect","tocOpen","modeBtn","stepDone","prevBtn","nextBtn","shareBtn","resetBtn","progressTrack"]){assert.ok(source.includes('id="'+id+'"'),"Missing control "+id)}
-assert.ok(!/<script\s+src=/.test(source),"Unexpected remote scripts");
-assert.ok(!/<link[^>]+href=["']https?:/i.test(source),"Unexpected external stylesheet");
-assert.ok(!/\bfetch\s*\(/.test(inline[1][1]),"Unexpected automatic network request");
-const step11=data.steps[10];
-assert.equal(step11.id,"t3","Step 11 must remain the hangar fuse puzzle");
-assert.match(step11.action,/tres fusibles/i,"Step 11 must describe the 3 fuses");
-assert.ok(source.includes('id="visualReference"'),"Contextual visual panel is missing");
-assert.ok(source.includes('id="fuseIllustration"'),"Original fuse diagram is missing");
-assert.ok(source.includes("renderVisual(item)"),"Visual resources are not rendered");
-assert.ok(source.includes("thepsychdr.com/destiny/dungeons/equilibrium"),"Schematic map link missing");
-assert.ok(source.includes("shacknews.com/article/147168"),"Screenshot source link missing");
-assert.ok(source.includes('equilibrio-guia-v01'),"Old progress key must remain stable");
-console.log("Guía Equilibrio: schema, files and JavaScript syntax OK.");
-
-for(const rel of ["guias/index.html","guias/mazmorras/index.html","guias/mazmorras/huesped-vespertino.html"]){
- const a=fs.readFileSync(new URL("./"+rel,import.meta.url),"utf8");
- const b=fs.readFileSync(new URL("../../site/experimentos/guia-destiny-2/"+rel,import.meta.url),"utf8");
- assert.equal(a,b,rel+" public copy");
- assert.ok(!/691753\d{10,}/.test(a),"Private inventory must not be published");
- for(const match of a.matchAll(/href="([^"#:]+)"/g)){if(match[1].startsWith("http"))continue;const target=new URL(match[1],new URL("../../site/experimentos/guia-destiny-2/"+rel,import.meta.url));assert.ok(fs.existsSync(target),rel+" missing "+match[1]);}
- if(rel.endsWith("huesped-vespertino.html")){const scripts=[...a.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];assert.equal(scripts.length,2);const steps=JSON.parse(scripts[0][1]);assert.equal(steps.length,12);assert.ok(steps.every(s=>s.length===5&&s.every(t=>typeof t==="string"&&t.length)));new vm.Script(scripts[1][1]);assert.ok(a.includes("hv-guide-v1"));}
-}
-const catalog=JSON.parse(fs.readFileSync(new URL("../../site/experiments.json",import.meta.url),"utf8"));assert.equal(catalog.find(e=>e.slug==="guia-destiny-2").demo,"./experimentos/guia-destiny-2/guias/");
-console.log("Catálogo Destiny y Huésped vespertino: estructura y sintaxis OK.");
-
-const hv=fs.readFileSync(new URL("./guias/mazmorras/huesped-vespertino.html",import.meta.url),"utf8");
-const hvScripts=[...hv.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
-const detailMatch=hvScripts[1][1].match(/detail=(\[[\s\S]*?\]),links=/);
-assert.ok(detailMatch,"Detailed steps missing");
-const details=JSON.parse(detailMatch[1]);
-assert.equal(details.length,12);
-for(const d of details){for(const k of ["context","roles","look","source"])assert.ok(typeof d[k]==="string"&&d[k].length>0,k+" missing");assert.ok(d.actions.length>=5&&d.actions.every(x=>typeof x==="string"&&x.length>10),"Incomplete actions");}
-for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel"])assert.ok(hv.includes('id="'+id+'"'),"Missing "+id);
-assert.ok(hv.includes("key='hv-guide-v1'"),"Existing progress key changed");
-console.log("Huésped vespertino: 12 detailed stages, controls and compatibility OK.");
-
-const prophecyRel="guias/mazmorras/profecia.html";
-const prophecy=fs.readFileSync(new URL("./"+prophecyRel,import.meta.url),"utf8");
-assert.equal(prophecy,fs.readFileSync(new URL("../../site/experimentos/guia-destiny-2/"+prophecyRel,import.meta.url),"utf8"));
-const ps=[...prophecy.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
-assert.equal(ps.length,2);new vm.Script(ps[1][1]);
-const prows=JSON.parse(ps[0][1]),pdetails=JSON.parse(ps[1][1].match(/detail=(\[[\s\S]*?\]),links=/)[1]);
-assert.equal(prows.length,12);assert.equal(pdetails.length,12);assert.equal(pdetails.reduce((n,d)=>n+d.actions.length,0),67);
-for(const d of pdetails){assert.ok(d.context&&d.roles&&d.look&&d.source);assert.ok(d.actions.length>=5);}
-assert.ok(prophecy.includes("key='profecia-guia-v1'"));assert.ok(!prophecy.includes("hv-guide-v1"));assert.ok(!prophecy.includes("q('digits')"));
-for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel","moteRule"])assert.ok(prophecy.includes('id="'+id+'"'));
-assert.ok(fs.readFileSync(new URL("./guias/mazmorras/index.html",import.meta.url),"utf8").includes('href="profecia.html"'));
-console.log("Profecía: 12 stages, 67 actions, independent progress and index OK.");
-
-const spireRel="guias/mazmorras/espira-de-la-vigia.html";
-const spire=fs.readFileSync(new URL("./"+spireRel,import.meta.url),"utf8");
-assert.equal(spire,fs.readFileSync(new URL("../../site/experimentos/guia-destiny-2/"+spireRel,import.meta.url),"utf8"));
-const ss=[...spire.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
-assert.equal(ss.length,2);new vm.Script(ss[1][1]);
-const srows=JSON.parse(ss[0][1]),sdetails=JSON.parse(ss[1][1].match(/detail=(\[[\s\S]*?\]),links=/)[1]);
-assert.equal(srows.length,14);assert.equal(sdetails.length,14);assert.equal(sdetails.reduce((n,d)=>n+d.actions.length,0),74);
-for(const d of sdetails){assert.ok(d.context&&d.roles&&d.look&&d.source);assert.ok(d.actions.length>=5);}
-assert.ok(spire.includes("key='espira-vigia-guia-v1'"));assert.ok(!spire.includes("hv-guide-v1"));assert.ok(!spire.includes("q('digits')"));assert.ok(!/691753\d{10,}/.test(spire));
-for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel","circuitRule"])assert.ok(spire.includes('id="'+id+'"'));
-const dungeonIndex=fs.readFileSync(new URL("./guias/mazmorras/index.html",import.meta.url),"utf8");assert.ok(dungeonIndex.includes('href="espira-de-la-vigia.html"')&&dungeonIndex.includes('href="profecia.html"'));
-console.log("Espira de la vigía: 14 stages, 74 actions, independent progress and index OK.");
+import {generate} from "./build.mjs";
+const root=new URL("./",import.meta.url),pub=new URL("../../site/experimentos/guia-destiny-2/",root);
+const read=(p,b=root)=>fs.readFileSync(new URL(p,b),"utf8");
+const db=JSON.parse(read("content/knowledge.json"));assert.equal(db.schemaVersion,1);
+for(const [p,expected] of Object.entries(generate(db,read("assets/guide-template.html"))))assert.equal(read(p),expected,"Regenerate "+p+" via sync.mjs");
+const tables=["activities","encounters","steps","preparation","secrets","visuals","sources","equipment","reminders"];
+const indexes={};for(const t of tables){assert.ok(Array.isArray(db[t]),t);indexes[t]=new Map(db[t].map(x=>[x.id,x]));assert.equal(indexes[t].size,db[t].length,"duplicate "+t);assert.ok(db[t].every(x=>typeof x.id==="string"&&x.id.length),t)}
+const has=(t,id)=>assert.ok(indexes[t].has(id),"Unknown "+t+" "+id);
+for(const e of db.encounters)has("activities",e.activityId);
+for(const s of db.steps){has("activities",s.activityId);has("encounters",s.encounterId);assert.equal(indexes.encounters.get(s.encounterId).activityId,s.activityId);for(const k of ["title","objective","context","roles","look","success","tip"])assert.ok(typeof s[k]==="string"&&s[k].length,s.id+" "+k);assert.ok(s.actions.length);const tasks=[...s.actions,...(s.tracker||[])];assert.equal(new Set(tasks.map(x=>x.id)).size,tasks.length);assert.ok(tasks.every(x=>x.text&&x.legacyKey))}
+for(const x of db.activityPreparation){has("activities",x.activityId);has("preparation",x.preparationId)}
+for(const x of db.secrets){has("activities",x.activityId);if(x.stepId){has("steps",x.stepId);assert.equal(indexes.steps.get(x.stepId).activityId,x.activityId)}assert.ok(x.instructions&&x.title)}
+for(const x of db.stepVisuals){has("steps",x.stepId);has("visuals",x.visualId)}
+for(const x of [...db.equipment,...db.reminders]){has("activities",x.activityId);for(const id of x.stepIds||[]){has("steps",id);assert.equal(indexes.steps.get(id).activityId,x.activityId)}}
+for(const x of [...db.activities,...db.steps,...db.secrets,...db.visuals])for(const id of [...(x.sourceIds||[]),...(x.preparationSourceIds||[])])has("sources",id);
+for(const x of db.sources)assert.equal(new URL(x.url).protocol,"https:");
+for(const v of [...db.visuals,...db.reminders])if(v.svg){assert.match(v.svg,/<svg\b/);assert.ok(!/<(?:script|foreignObject|image|use)\b|on\w+\s*=|(?:href|src)\s*=/i.test(v.svg),"unsafe SVG "+v.id);assert.match(v.svg,/aria-label=/)}
+const baseline={"equilibrio":28,"huesped-vespertino":12,"profecia":12,"espira-de-la-vigia":14};
+const actionCounts={"huesped-vespertino":71,"profecia":67,"espira-de-la-vigia":74};
+for(const a of db.activities){const s=db.steps.filter(x=>x.activityId===a.id).sort((x,y)=>x.order-y.order);assert.ok(s.length);if(baseline[a.id])assert.ok(s.length>=baseline[a.id]);if(actionCounts[a.id])assert.ok(s.reduce((n,x)=>n+x.actions.length,0)>=actionCounts[a.id]);assert.equal(new Set(s.map(x=>x.legacyId)).size,s.length);assert.equal(new Set(s.map(x=>x.order)).size,s.length);assert.ok(db.activityPreparation.some(x=>x.activityId===a.id));assert.ok(db.secrets.some(x=>x.activityId===a.id));const html=read(a.path);assert.ok(html.includes('data-activity="'+a.id+'"'));assert.ok(html.includes("assets/guide.js")&&html.includes("assets/guide.css"));assert.ok(!html.includes("guide-data"));assert.equal(html,read(a.path,pub))}
+assert.equal(indexes.steps.get("equilibrio:t3").order,10);assert.match(indexes.steps.get("equilibrio:t3").objective,/tres fusibles/i);
+for(const p of ["content/knowledge.json","assets/guide.css","assets/guide.js","guias/index.html","guias/mazmorras/index.html"]){assert.equal(read(p),read(p,pub));assert.ok(!/691753\d{10,}/.test(read(p)));}
+const engine=read("assets/guide.js");new vm.Script(engine);
+const context={document:{getElementById:()=>null,currentScript:null},console:{error(){}}};const migrateCode=engine.slice(engine.indexOf("function migrate("),engine.indexOf("async function init()"));vm.createContext(context);vm.runInContext("const object=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{};\n"+migrateCode+";this.migrate=migrate",context);
+for(const a of db.activities){const s=db.steps.filter(x=>x.activityId===a.id).sort((x,y)=>x.order-y.order),p=db.activityPreparation.filter(x=>x.activityId===a.id),secrets=db.secrets.filter(x=>x.activityId===a.id),eq=a.legacyMode==="equilibrio",legacy=eq?{index:1,done:{[s[0].legacyId]:true},detailed:false}:{index:1,checked:[true],tasks:{[s[0].actions[0].legacyKey]:true},quick:true,digits:"3, 8, 1, 6"},field={[p[0].legacyKey]:true,[secrets[0].legacyKey]:true,[s[0].actions[0].legacyKey]:true},state=context.migrate(a,s,p,secrets,legacy,field);assert.equal(state.stepId,s[1].id);assert.equal(state.done[s[0].id],true);assert.equal(state.tasks[s[0].id+":"+s[0].actions[0].id],true);assert.equal(state.field[p[0].preparationId],true);assert.equal(state.field[secrets[0].id],true);assert.equal(state.quick,true);if(!eq)assert.equal(state.digits,"3, 8, 1, 6")}
+const catalog=JSON.parse(fs.readFileSync(new URL("../../site/experiments.json",root),"utf8"));assert.equal(catalog.find(e=>e.slug==="guia-destiny-2").demo,"./experimentos/guia-destiny-2/guias/");
+console.log(db.activities.length+" activities, "+db.steps.length+" steps, "+db.secrets.length+" secrets, "+db.visuals.length+" visuals, relational integrity, migration and publication parity OK.");

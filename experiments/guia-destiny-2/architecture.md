@@ -13,3 +13,5 @@ Abrir desde GitHub Pages o un servidor HTTP local (`python -m http.server 8000`)
 
 ## Categorías de actividad
 `activities.type` distingue mazmorra e hito. El generador crea los índices de ambas categorías; el motor vuelve al índice correspondiente. `hitoDirectory` registra referencias de misiones todavía sin recorrido propio, separadas de `activities`, para no mostrarlas como guías terminadas ni computarlas como pasos. `legacyMode: none` indica actividad nueva sin datos históricos.
+
+La segunda ampliación vacía `hitoDirectory` al incorporar las referencias pendientes. Ofrenda agrupa desbloqueo y tres misiones; se conserva el motor. El índice solo muestra pendientes cuando existen entradas.

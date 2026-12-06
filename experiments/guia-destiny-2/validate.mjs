@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
+import {generate} from "./build.mjs";
 const root=new URL("./",import.meta.url),pub=new URL("../../site/experimentos/guia-destiny-2/",root);
 const read=(p,b=root)=>fs.readFileSync(new URL(p,b),"utf8");
 const db=JSON.parse(read("content/knowledge.json"));assert.equal(db.schemaVersion,1);
+for(const [p,expected] of Object.entries(generate(db,read("assets/guide-template.html"))))assert.equal(read(p),expected,"Regenerate "+p+" via sync.mjs");
 const tables=["activities","encounters","steps","preparation","secrets","visuals","sources","equipment","reminders"];
 const indexes={};for(const t of tables){assert.ok(Array.isArray(db[t]),t);indexes[t]=new Map(db[t].map(x=>[x.id,x]));assert.equal(indexes[t].size,db[t].length,"duplicate "+t);assert.ok(db[t].every(x=>typeof x.id==="string"&&x.id.length),t)}
 const has=(t,id)=>assert.ok(indexes[t].has(id),"Unknown "+t+" "+id);

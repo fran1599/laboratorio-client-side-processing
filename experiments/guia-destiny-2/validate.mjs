@@ -63,3 +63,16 @@ assert.ok(prophecy.includes("key='profecia-guia-v1'"));assert.ok(!prophecy.inclu
 for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel","moteRule"])assert.ok(prophecy.includes('id="'+id+'"'));
 assert.ok(fs.readFileSync(new URL("./guias/mazmorras/index.html",import.meta.url),"utf8").includes('href="profecia.html"'));
 console.log("Profecía: 12 stages, 67 actions, independent progress and index OK.");
+
+const spireRel="guias/mazmorras/espira-de-la-vigia.html";
+const spire=fs.readFileSync(new URL("./"+spireRel,import.meta.url),"utf8");
+assert.equal(spire,fs.readFileSync(new URL("../../site/experimentos/guia-destiny-2/"+spireRel,import.meta.url),"utf8"));
+const ss=[...spire.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
+assert.equal(ss.length,2);new vm.Script(ss[1][1]);
+const srows=JSON.parse(ss[0][1]),sdetails=JSON.parse(ss[1][1].match(/detail=(\[[\s\S]*?\]),links=/)[1]);
+assert.equal(srows.length,14);assert.equal(sdetails.length,14);assert.equal(sdetails.reduce((n,d)=>n+d.actions.length,0),74);
+for(const d of sdetails){assert.ok(d.context&&d.roles&&d.look&&d.source);assert.ok(d.actions.length>=5);}
+assert.ok(spire.includes("key='espira-vigia-guia-v1'"));assert.ok(!spire.includes("hv-guide-v1"));assert.ok(!spire.includes("q('digits')"));assert.ok(!/691753\d{10,}/.test(spire));
+for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel","circuitRule"])assert.ok(spire.includes('id="'+id+'"'));
+const dungeonIndex=fs.readFileSync(new URL("./guias/mazmorras/index.html",import.meta.url),"utf8");assert.ok(dungeonIndex.includes('href="espira-de-la-vigia.html"')&&dungeonIndex.includes('href="profecia.html"'));
+console.log("Espira de la vigía: 14 stages, 74 actions, independent progress and index OK.");

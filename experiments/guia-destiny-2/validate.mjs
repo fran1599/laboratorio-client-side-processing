@@ -76,3 +76,20 @@ assert.ok(spire.includes("key='espira-vigia-guia-v1'"));assert.ok(!spire.include
 for(const id of ["quick","context","roles","actions","tracker","look","source","detailsPanel","circuitRule"])assert.ok(spire.includes('id="'+id+'"'));
 const dungeonIndex=fs.readFileSync(new URL("./guias/mazmorras/index.html",import.meta.url),"utf8");assert.ok(dungeonIndex.includes('href="espira-de-la-vigia.html"')&&dungeonIndex.includes('href="profecia.html"'));
 console.log("Espira de la vigía: 14 stages, 74 actions, independent progress and index OK.");
+
+
+for (const rel of ["index.html","guias/mazmorras/huesped-vespertino.html","guias/mazmorras/profecia.html","guias/mazmorras/espira-de-la-vigia.html"]) {
+ const html=fs.readFileSync(new URL("./"+rel,import.meta.url),"utf8");
+ const published=fs.readFileSync(new URL("../../site/experimentos/guia-destiny-2/"+rel,import.meta.url),"utf8");
+ assert.equal(html,published,rel+" source/public mismatch");
+ for (const id of ["beforeRun","secretsIndex","fieldSecret","fieldVisual"]) assert.equal([...html.matchAll(new RegExp('id="'+id+'"','g'))].length,1,rel+" missing/duplicate "+id);
+ const payload=JSON.parse(html.match(/<script type="application\/json" id="guide-data">([\s\S]*?)<\/script>/)[1]);
+ const validSteps=Array.isArray(payload)?payload.map((_,i)=>String(i+1)):payload.steps.map(x=>x.id);
+ const secretSteps=[...html.matchAll(/data-secret-step="([^"]+)"/g)].map(m=>m[1]);
+ assert.ok(secretSteps.length>=2,rel+" missing secrets");
+ assert.ok(secretSteps.every(x=>validSteps.includes(x)),rel+" invalid contextual secret step");
+ assert.ok(html.includes("fieldRender(")&&html.includes("data-field-check")&&html.includes("destiny-field-v2:"),rel+" field controls");
+ assert.ok(!/<img[^>]+src=["']https?:/i.test(html),rel+" remote image not permitted");
+ assert.ok(!/691753\d{10,}/.test(html),rel+" private inventory");
+}
+console.log("Four field guides: preparation, contextual secrets, progress and source/public parity OK.");

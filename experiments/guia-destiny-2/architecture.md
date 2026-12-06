@@ -10,3 +10,6 @@ destiny-guide-v3:<activityId> guarda estado por ID, independiente de la versión
 Editar content/knowledge.json; para cambios de diseño editar assets/guide-template.html, assets/guide.css o assets/guide.js; ejecutar node experiments/guia-destiny-2/sync.mjs y node experiments/guia-destiny-2/validate.mjs desde raíz. Revisar el diff, publicar tras CI y verificar Android/PC. Los cambios de estructura deben incluir migración y pruebas. No usar HTML arbitrario como contenido. La migración conserva textos existentes; no constituye validación de mecánicas, traducciones, secretos avanzados o licencias. La biblioteca de conceptos/glosario global y las imágenes autorizadas incrustadas son ampliaciones posteriores.
 
 Abrir desde GitHub Pages o un servidor HTTP local (`python -m http.server 8000`); file:// no es un modo soportado por las restricciones de fetch.
+
+## Categorías de actividad
+`activities.type` distingue mazmorra e hito. El generador crea los índices de ambas categorías; el motor vuelve al índice correspondiente. `hitoDirectory` registra referencias de misiones todavía sin recorrido propio, separadas de `activities`, para no mostrarlas como guías terminadas ni computarlas como pasos. `legacyMode: none` indica actividad nueva sin datos históricos.

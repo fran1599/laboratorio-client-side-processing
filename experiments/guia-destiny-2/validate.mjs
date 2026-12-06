@@ -28,3 +28,9 @@ const context={document:{getElementById:()=>null,currentScript:null},console:{er
 for(const a of db.activities){const s=db.steps.filter(x=>x.activityId===a.id).sort((x,y)=>x.order-y.order),p=db.activityPreparation.filter(x=>x.activityId===a.id),secrets=db.secrets.filter(x=>x.activityId===a.id),eq=a.legacyMode==="equilibrio",legacy=eq?{index:1,done:{[s[0].legacyId]:true},detailed:false}:{index:1,checked:[true],tasks:{[s[0].actions[0].legacyKey]:true},quick:true,digits:"3, 8, 1, 6"},field={[p[0].legacyKey]:true,[secrets[0].legacyKey]:true,[s[0].actions[0].legacyKey]:true},state=context.migrate(a,s,p,secrets,legacy,field);assert.equal(state.stepId,s[1].id);assert.equal(state.done[s[0].id],true);assert.equal(state.tasks[s[0].id+":"+s[0].actions[0].id],true);assert.equal(state.field[p[0].preparationId],true);assert.equal(state.field[secrets[0].id],true);assert.equal(state.quick,true);if(!eq)assert.equal(state.digits,"3, 8, 1, 6")}
 const catalog=JSON.parse(fs.readFileSync(new URL("../../site/experiments.json",root),"utf8"));assert.equal(catalog.find(e=>e.slug==="guia-destiny-2").demo,"./experimentos/guia-destiny-2/guias/");
 console.log(db.activities.length+" activities, "+db.steps.length+" steps, "+db.secrets.length+" secrets, "+db.visuals.length+" visuals, relational integrity, migration and publication parity OK.");
+
+assert.ok(Array.isArray(db.hitoDirectory));
+const hitoIds=new Set(db.activities.filter(a=>a.type==="hito").map(a=>a.id));for(const id of ["hora-cero","el-susurro","presagio","escudo-de-serafin"])assert.ok(hitoIds.has(id));
+assert.equal(db.hitoDirectory.length,7);for(const p of db.hitoDirectory){has("sources",p.sourceId);assert.equal(new URL(p.referenceUrl).protocol,"https:");assert.equal(p.status,"pendiente-guia-propia")}
+assert.equal(read("guias/hitos/index.html"),read("guias/hitos/index.html",pub));
+assert.match(read("guias/index.html"),/Operaciones hito/);assert.match(read("guias/hitos/index.html"),/hora-cero\.html/);

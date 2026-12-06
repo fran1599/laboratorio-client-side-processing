@@ -104,3 +104,7 @@ Las cuatro guías existentes incorporan preparación previa con casillas, índic
 ## Arquitectura 0.3 — 6 de diciembre de 2026
 
 Fuente canónica: `content/knowledge.json`; presentación: `assets/guide.css` y `assets/guide.js`; [modelo, decisiones y operación](architecture.md). Los cuatro HTML históricos y los índices se generan desde `assets/guide-template.html` y `build.mjs`. Para agregar una guía, registrar su ruta y datos en el JSON y ejecutar sync; no editar HTML generados. Ejecutar `node experiments/guia-destiny-2/sync.mjs` antes de `node experiments/guia-destiny-2/validate.mjs`. Las secciones de arquitectura anteriores son históricas. Las claves de progreso anteriores se leen una vez y se conservan para rollback. Pendiente prueba real y validación de contenidos; sin fotos ajenas incrustadas.
+
+## Operaciones hito — primera ampliación (6 de diciembre de 2026)
+
+Cuatro recorridos iniciales (Hora cero, El susurro, Presagio y Operación: Escudo de serafín) y siete referencias de catálogo pendientes. Se conserva íntegramente el contenido de mazmorras. La categoría `hito` usa el mismo motor y plantilla; `hitoDirectory` distingue las referencias externas de las guías disponibles. Fuentes y enlaces en el JSON. Sin imágenes ajenas ni datos de inventario; pendiente prueba en juego y verificación de secretos avanzados. Abrir desde `guias/hitos/`.

@@ -91,6 +91,115 @@
         "source-31",
         "source-2"
       ]
+    },
+    {
+      "id": "hora-cero",
+      "name": "Hora cero",
+      "type": "hito",
+      "path": "guias/hitos/hora-cero.html",
+      "legacyKey": "hito-legacy:hora-cero",
+      "legacyFieldKey": "hito-legacy-field:hora-cero",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-source-41",
+        "hito-source-42",
+        "hito-source-43",
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-source-42",
+        "hito-source-43"
+      ],
+      "notes": "Zero Hour. Recompensa: Brote Perfeccionado. Acceso gratuito según las referencias consultadas. Temporizador: usar el valor que muestra el Director. Recorrido original de consulta; terminología secundaria, secretos avanzados y variantes pendientes de validar en juego. Los enlaces externos son referencias, no imágenes copiadas."
+    },
+    {
+      "id": "el-susurro",
+      "name": "El susurro",
+      "type": "hito",
+      "path": "guias/hitos/el-susurro.html",
+      "legacyKey": "hito-legacy:el-susurro",
+      "legacyFieldKey": "hito-legacy-field:el-susurro",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-source-41",
+        "hito-source-42",
+        "hito-source-43",
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-source-42",
+        "hito-source-43"
+      ],
+      "notes": "The Whisper. Recompensa: Susurro del Gusano. Acceso gratuito según las referencias; comprobar cronómetro en el Director. Recorrido original de consulta; terminología secundaria, secretos avanzados y variantes pendientes de validar en juego. Los enlaces externos son referencias, no imágenes copiadas."
+    },
+    {
+      "id": "presagio",
+      "name": "Presagio",
+      "type": "hito",
+      "path": "guias/hitos/presagio.html",
+      "legacyKey": "hito-legacy:presagio",
+      "legacyFieldKey": "hito-legacy-field:presagio",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-source-41",
+        "hito-source-42",
+        "hito-source-43",
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-source-42",
+        "hito-source-43"
+      ],
+      "notes": "Presage. Recompensa: Historia del Hombre Muerto. El acceso puede requerir Más allá de la Luz; comprobar la tarjeta con ambas cuentas. Recorrido original de consulta; terminología secundaria, secretos avanzados y variantes pendientes de validar en juego. Los enlaces externos son referencias, no imágenes copiadas."
+    },
+    {
+      "id": "escudo-de-serafin",
+      "name": "Operación: Escudo de serafín",
+      "type": "hito",
+      "path": "guias/hitos/escudo-de-serafin.html",
+      "legacyKey": "hito-legacy:escudo-de-serafin",
+      "legacyFieldKey": "hito-legacy-field:escudo-de-serafin",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-source-41",
+        "hito-source-42",
+        "hito-source-43",
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-source-42",
+        "hito-source-43"
+      ],
+      "notes": "Operation: Seraph's Shield. Recompensa: Revision Zero (nombre inglés). Comprobar licencia y acceso de ambas cuentas en la carta estelar. En 9.7.0 fue trasladada a Operaciones hito. Recorrido original de consulta; terminología secundaria, secretos avanzados y variantes pendientes de validar en juego. Los enlaces externos son referencias, no imágenes copiadas."
     }
   ],
   "encounters": [
@@ -284,6 +393,94 @@
       "activityId": "espira-de-la-vigia",
       "order": 5,
       "title": "Persys"
+    },
+    {
+      "id": "hora-cero:e0",
+      "activityId": "hora-cero",
+      "order": 0,
+      "title": "Combate inicial",
+      "subtitle": "Combate inicial",
+      "flow": []
+    },
+    {
+      "id": "hora-cero:e1",
+      "activityId": "hora-cero",
+      "order": 1,
+      "title": "Tránsito y laberinto",
+      "subtitle": "Tránsito y laberinto",
+      "flow": []
+    },
+    {
+      "id": "hora-cero:e2",
+      "activityId": "hora-cero",
+      "order": 2,
+      "title": "Jefe y recompensa",
+      "subtitle": "Jefe y recompensa",
+      "flow": []
+    },
+    {
+      "id": "el-susurro:e0",
+      "activityId": "el-susurro",
+      "order": 0,
+      "title": "Ruta de plataformas",
+      "subtitle": "Ruta de plataformas",
+      "flow": []
+    },
+    {
+      "id": "el-susurro:e1",
+      "activityId": "el-susurro",
+      "order": 1,
+      "title": "Combate",
+      "subtitle": "Combate",
+      "flow": []
+    },
+    {
+      "id": "presagio:e0",
+      "activityId": "presagio",
+      "order": 0,
+      "title": "Ingreso y mecanismos",
+      "subtitle": "Ingreso y mecanismos",
+      "flow": []
+    },
+    {
+      "id": "presagio:e1",
+      "activityId": "presagio",
+      "order": 1,
+      "title": "Compactor y laberinto",
+      "subtitle": "Compactor y laberinto",
+      "flow": []
+    },
+    {
+      "id": "presagio:e2",
+      "activityId": "presagio",
+      "order": 2,
+      "title": "Jefe",
+      "subtitle": "Jefe",
+      "flow": []
+    },
+    {
+      "id": "escudo-de-serafin:e0",
+      "activityId": "escudo-de-serafin",
+      "order": 0,
+      "title": "Ingreso a la estación",
+      "subtitle": "Ingreso a la estación",
+      "flow": []
+    },
+    {
+      "id": "escudo-de-serafin:e1",
+      "activityId": "escudo-de-serafin",
+      "order": 1,
+      "title": "Combates y tránsito",
+      "subtitle": "Combates y tránsito",
+      "flow": []
+    },
+    {
+      "id": "escudo-de-serafin:e2",
+      "activityId": "escudo-de-serafin",
+      "order": 2,
+      "title": "Jefe y salida",
+      "subtitle": "Jefe y salida",
+      "flow": []
     }
   ],
   "steps": [
@@ -3593,6 +3790,1634 @@
       "sourceIds": [
         "source-35"
       ]
+    },
+    {
+      "id": "hora-cero:entrada",
+      "activityId": "hora-cero",
+      "encounterId": "hora-cero:e0",
+      "order": 0,
+      "legacyId": "entrada",
+      "title": "Despejar las ruinas",
+      "objective": "Avancen juntos y eliminen las oleadas que bloquean el acceso a la Torre.",
+      "context": "Es una carrera contra el tiempo; conviene abrir camino antes de explorar.",
+      "roles": "A: francotiradores y servidores; B: enemigos cercanos y máquinas.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Comprueben el cronómetro",
+          "legacyKey": "entrada-0"
+        },
+        {
+          "id": "a1",
+          "text": "Prioricen enemigos que protegen o disparan desde altura",
+          "legacyKey": "entrada-1"
+        },
+        {
+          "id": "a2",
+          "text": "Revisen la salida al terminar la oleada",
+          "legacyKey": "entrada-2"
+        }
+      ],
+      "look": "Avancen juntos y eliminen las oleadas que bloquean el acceso a la Torre.",
+      "success": "Se abre el siguiente acceso.",
+      "tip": "No gasten toda la munición pesada en enemigos menores.",
+      "optional": false,
+      "terms": [
+        [
+          "Zero Hour",
+          "Hora cero"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ]
+    },
+    {
+      "id": "hora-cero:hangar",
+      "activityId": "hora-cero",
+      "encounterId": "hora-cero:e0",
+      "order": 1,
+      "legacyId": "hangar",
+      "title": "Atravesar el hangar",
+      "objective": "Limpien el hangar, incluyendo el caminante y los enemigos restantes, antes de buscar la ruta de ventilación.",
+      "context": "El combate puede dejar un enemigo escondido; una puerta cerrada suele indicar que falta limpiar.",
+      "roles": "A: cubre desde distancia; B: elimina escudos y busca acceso.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Destruyan los enemigos prioritarios",
+          "legacyKey": "hangar-0"
+        },
+        {
+          "id": "a1",
+          "text": "Busquen pasajes y rejillas en los bordes del hangar",
+          "legacyKey": "hangar-1"
+        },
+        {
+          "id": "a2",
+          "text": "Reagrúpense antes de entrar al conducto",
+          "legacyKey": "hangar-2"
+        }
+      ],
+      "look": "Limpien el hangar, incluyendo el caminante y los enemigos restantes, antes de buscar la ruta de ventilación.",
+      "success": "Ambos alcanzan la sección de conductos.",
+      "tip": "La ruta puede variar según dificultad; no copien ciegamente una ruta antigua.",
+      "optional": false,
+      "terms": [
+        [
+          "Zero Hour",
+          "Hora cero"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ]
+    },
+    {
+      "id": "hora-cero:saltos",
+      "activityId": "hora-cero",
+      "encounterId": "hora-cero:e1",
+      "order": 2,
+      "legacyId": "saltos",
+      "title": "Conductos y plataformas exteriores",
+      "objective": "Sigan los conductos y las plataformas que permiten descender hacia la bóveda.",
+      "context": "Alternan espacios estrechos, salientes exteriores y plataformas móviles.",
+      "roles": "A: marca el siguiente apoyo; B: espera y replica.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Miren hacia abajo y a los laterales antes de saltar",
+          "legacyKey": "saltos-0"
+        },
+        {
+          "id": "a1",
+          "text": "Aterricen en superficies firmes",
+          "legacyKey": "saltos-1"
+        },
+        {
+          "id": "a2",
+          "text": "Accionen interruptores de acceso cuando estén disponibles",
+          "legacyKey": "saltos-2"
+        }
+      ],
+      "look": "Sigan los conductos y las plataformas que permiten descender hacia la bóveda.",
+      "success": "Llegan a la sala de acceso al laberinto.",
+      "tip": "No salten los dos a la vez si no conocen el aterrizaje.",
+      "optional": false,
+      "terms": [
+        [
+          "Zero Hour",
+          "Hora cero"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ]
+    },
+    {
+      "id": "hora-cero:trevor",
+      "activityId": "hora-cero",
+      "encounterId": "hora-cero:e1",
+      "order": 3,
+      "legacyId": "trevor",
+      "title": "TR3-VR: cuatro interruptores",
+      "objective": "Activen los cuatro interruptores del laberinto evitando al robot rojo.",
+      "context": "El robot recorre los corredores y puede matar al contacto. Los huecos laterales sirven de refugio.",
+      "roles": "A: lado izquierdo desde la entrada; B: lado derecho; vuelvan a juntarse en la salida.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Identifiquen el mapa o indicadores antes de bajar",
+          "legacyKey": "trevor-0"
+        },
+        {
+          "id": "a1",
+          "text": "Activen dos interruptores por persona, si es seguro",
+          "legacyKey": "trevor-1"
+        },
+        {
+          "id": "a2",
+          "text": "Refúgiense en los nichos al ver luces rojas",
+          "legacyKey": "trevor-2"
+        },
+        {
+          "id": "a3",
+          "text": "Confirmen los cuatro y busquen la salida",
+          "legacyKey": "trevor-3"
+        }
+      ],
+      "look": "Activen los cuatro interruptores del laberinto evitando al robot rojo.",
+      "success": "La puerta de salida del laberinto queda desbloqueada.",
+      "tip": "Un interruptor que no responde puede estar activado o no corresponder al objetivo; revisen indicadores antes de repetir.",
+      "optional": false,
+      "terms": [
+        [
+          "Zero Hour",
+          "Hora cero"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ]
+    },
+    {
+      "id": "hora-cero:ventiladores",
+      "activityId": "hora-cero",
+      "encounterId": "hora-cero:e1",
+      "order": 4,
+      "legacyId": "ventiladores",
+      "title": "Descenso por ventiladores",
+      "objective": "Bajen por las aberturas seguras de los ventiladores y conductos hasta la bóveda.",
+      "context": "Hay aspas, caídas largas y enemigos explosivos; la velocidad no compensa una muerte.",
+      "roles": "A: identifica hueco y punto de caída; B: cubre y sigue.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Esperen el hueco entre aspas",
+          "legacyKey": "ventiladores-0"
+        },
+        {
+          "id": "a1",
+          "text": "Usen el centro como apoyo cuando sea accesible",
+          "legacyKey": "ventiladores-1"
+        },
+        {
+          "id": "a2",
+          "text": "Eliminen enemigos explosivos antes de saltar",
+          "legacyKey": "ventiladores-2"
+        }
+      ],
+      "look": "Bajen por las aberturas seguras de los ventiladores y conductos hasta la bóveda.",
+      "success": "Llegan al acceso de la bóveda.",
+      "tip": "Si encuentran un ascensor o interruptor de salida, actívenlo antes de avanzar.",
+      "optional": false,
+      "terms": [
+        [
+          "Zero Hour",
+          "Hora cero"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ]
+    },
+    {
+      "id": "hora-cero:suelo",
+      "activityId": "hora-cero",
+      "encounterId": "hora-cero:e1",
+      "order": 5,
+      "legacyId": "suelo",
+      "title": "Suelo trampa de la bóveda",
+      "objective": "Identifiquen el patrón seguro del suelo para la dificultad y amenaza actuales; crucen de a uno.",
+      "context": "El recorrido histórico depende de dificultad y amenaza elemental; no es el mismo que los paneles del secreto de bóveda.",
+      "roles": "A: consulta el patrón y cruza; B: permanece en la entrada.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Busquen el diagrama en la pared si aparece",
+          "legacyKey": "suelo-0"
+        },
+        {
+          "id": "a1",
+          "text": "Si falta, consulten la referencia de patrones y comprueben que coincida con su variante",
+          "legacyKey": "suelo-1"
+        },
+        {
+          "id": "a2",
+          "text": "Cruzar caminando por baldosas seguras, sin improvisar diagonales",
+          "legacyKey": "suelo-2"
+        },
+        {
+          "id": "a3",
+          "text": "Accionar la palanca de desactivación al otro lado para el compañero",
+          "legacyKey": "suelo-3"
+        }
+      ],
+      "look": "Identifiquen el patrón seguro del suelo para la dificultad y amenaza actuales; crucen de a uno.",
+      "success": "Ambos llegan al otro lado sin activar la trampa.",
+      "tip": "Los diagramas de 2024 son referencias históricas, no garantía para todas las variantes de 2026.",
+      "optional": false,
+      "terms": [
+        [
+          "Zero Hour",
+          "Hora cero"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ]
+    },
+    {
+      "id": "hora-cero:siriks",
+      "activityId": "hora-cero",
+      "encounterId": "hora-cero:e2",
+      "order": 6,
+      "legacyId": "siriks",
+      "title": "Eliminar a Siriks y las máquinas",
+      "objective": "Usen cobertura, limpien refuerzos y acaben con Siriks y los enemigos de la arena.",
+      "context": "La presión de tiempo y los refuerzos son el principal desafío; las máquinas pueden seguir activas al caer el jefe.",
+      "roles": "A: limpia refuerzos y torretas; B: daño a objetivos grandes; alternen si falta munición.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Limpien francotiradores y enemigos de apoyo",
+          "legacyKey": "siriks-0"
+        },
+        {
+          "id": "a1",
+          "text": "Reserven pesada para máquinas y fases del jefe",
+          "legacyKey": "siriks-1"
+        },
+        {
+          "id": "a2",
+          "text": "Confirmen que no queden caminantes ni enemigos que impidan finalizar",
+          "legacyKey": "siriks-2"
+        }
+      ],
+      "look": "Usen cobertura, limpien refuerzos y acaben con Siriks y los enemigos de la arena.",
+      "success": "Aparece la recompensa y el objetivo de misión se completa.",
+      "tip": "No abandonen solo porque el jefe cayó; comprueben el indicador de misión.",
+      "optional": false,
+      "terms": [
+        [
+          "Zero Hour",
+          "Hora cero"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ]
+    },
+    {
+      "id": "hora-cero:recompensa",
+      "activityId": "hora-cero",
+      "encounterId": "hora-cero:e2",
+      "order": 7,
+      "legacyId": "recompensa",
+      "title": "Reclamar Brote Perfeccionado",
+      "objective": "Recojan la recompensa y comprueben el patrón y los desbloqueos en la interfaz.",
+      "context": "Los pasos de aventura antiguos pueden estar obsoletos; la versión hito concede recompensas según su tarjeta.",
+      "roles": "Ambos revisan inventario y progreso.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Recojan el botín",
+          "legacyKey": "recompensa-0"
+        },
+        {
+          "id": "a1",
+          "text": "Verifiquen la recompensa excepcional",
+          "legacyKey": "recompensa-1"
+        },
+        {
+          "id": "a2",
+          "text": "Revisen catalizador e intrínsecos antes de repetir",
+          "legacyKey": "recompensa-2"
+        }
+      ],
+      "look": "Recojan la recompensa y comprueben el patrón y los desbloqueos en la interfaz.",
+      "success": "Misión completada y botín recibido.",
+      "tip": "No sacrifiquen el primer clear por secretos opcionales.",
+      "optional": false,
+      "terms": [
+        [
+          "Zero Hour",
+          "Hora cero"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ]
+    },
+    {
+      "id": "el-susurro:cubo",
+      "activityId": "el-susurro",
+      "encounterId": "el-susurro:e0",
+      "order": 0,
+      "legacyId": "cubo",
+      "title": "Abrir el acceso",
+      "objective": "Disparen al cubo vex de la cueva inicial, suban a las plataformas y destruyan la barrera poseída.",
+      "context": "El cubo permite alcanzar la abertura hacia la ruta interior.",
+      "roles": "A: localiza cubo; B: elimina el defensor.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Busquen el cubo flotante a la derecha de la primera cornisa",
+          "legacyKey": "cubo-0"
+        },
+        {
+          "id": "a1",
+          "text": "Suban por las plataformas que aparecen",
+          "legacyKey": "cubo-1"
+        },
+        {
+          "id": "a2",
+          "text": "Destruyan la esfera oscura que bloquea la caída",
+          "legacyKey": "cubo-2"
+        }
+      ],
+      "look": "Disparen al cubo vex de la cueva inicial, suban a las plataformas y destruyan la barrera poseída.",
+      "success": "Pueden bajar por el agujero abierto.",
+      "tip": "No se queden explorando la cueva con el reloj corriendo.",
+      "optional": false,
+      "terms": [
+        [
+          "The Whisper",
+          "El susurro"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ]
+    },
+    {
+      "id": "el-susurro:cornisas",
+      "activityId": "el-susurro",
+      "encounterId": "el-susurro:e0",
+      "order": 1,
+      "legacyId": "cornisas",
+      "title": "Cruzar cornisas y pistones",
+      "objective": "Avancen siguiendo los apoyos iluminados; esperen que se retiren los bloques móviles.",
+      "context": "Los empujones y las caídas son más peligrosos que los enemigos.",
+      "roles": "A: marca el apoyo siguiente; B: cubre y cruza después.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Agáchense en los túneles bajos",
+          "legacyKey": "cornisas-0"
+        },
+        {
+          "id": "a1",
+          "text": "Esperen el ciclo del bloque móvil",
+          "legacyKey": "cornisas-1"
+        },
+        {
+          "id": "a2",
+          "text": "Suban en la plataforma móvil y salten al apoyo superior",
+          "legacyKey": "cornisas-2"
+        }
+      ],
+      "look": "Avancen siguiendo los apoyos iluminados; esperen que se retiren los bloques móviles.",
+      "success": "Llegan al corredor rojo y a las estructuras de la gran caverna.",
+      "tip": "No gasten el salto adicional antes de confirmar el aterrizaje.",
+      "optional": false,
+      "terms": [
+        [
+          "The Whisper",
+          "El susurro"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ]
+    },
+    {
+      "id": "el-susurro:portales",
+      "activityId": "el-susurro",
+      "encounterId": "el-susurro:e0",
+      "order": 2,
+      "legacyId": "portales",
+      "title": "Encontrar la salida correcta",
+      "objective": "En la sala con filas de huecos, busquen el hueco superior derecho del fondo mirando desde la entrada.",
+      "context": "Los agujeros se parecen; la ruta correcta conduce a la sala verde.",
+      "roles": "A: señala el destino; B: elimina amenazas.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Crucen las cornisas evitando ráfagas",
+          "legacyKey": "portales-0"
+        },
+        {
+          "id": "a1",
+          "text": "Salten al hueco correcto",
+          "legacyKey": "portales-1"
+        },
+        {
+          "id": "a2",
+          "text": "Desciendan por el conducto",
+          "legacyKey": "portales-2"
+        }
+      ],
+      "look": "En la sala con filas de huecos, busquen el hueco superior derecho del fondo mirando desde la entrada.",
+      "success": "Llegan a la sala cubierta de vegetación.",
+      "tip": "Si se desorientan, vuelvan a identificar la entrada de la sala.",
+      "optional": false,
+      "terms": [
+        [
+          "The Whisper",
+          "El susurro"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ]
+    },
+    {
+      "id": "el-susurro:verde",
+      "activityId": "el-susurro",
+      "encounterId": "el-susurro:e0",
+      "order": 3,
+      "legacyId": "verde",
+      "title": "Atajo de la sala verde",
+      "objective": "Desde la entrada de la sala verde, busquen abajo a la derecha una abertura baja indicada por luz.",
+      "context": "Se puede evitar una subida larga usando un paso inferior.",
+      "roles": "A: encuentra la abertura; B: sigue tras confirmar el acceso.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Desciendan a la derecha",
+          "legacyKey": "verde-0"
+        },
+        {
+          "id": "a1",
+          "text": "Agáchense y entren al túnel",
+          "legacyKey": "verde-1"
+        },
+        {
+          "id": "a2",
+          "text": "Salten el hueco inferior y suban por la rendija siguiente",
+          "legacyKey": "verde-2"
+        }
+      ],
+      "look": "Desde la entrada de la sala verde, busquen abajo a la derecha una abertura baja indicada por luz.",
+      "success": "Llegan a la gran caverna de estructuras vex.",
+      "tip": "No confundan la ruta del atajo con el recorrido de coleccionables.",
+      "optional": false,
+      "terms": [
+        [
+          "The Whisper",
+          "El susurro"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ]
+    },
+    {
+      "id": "el-susurro:vex",
+      "activityId": "el-susurro",
+      "encounterId": "el-susurro:e0",
+      "order": 4,
+      "legacyId": "vex",
+      "title": "Último tránsito",
+      "objective": "Rodeen la gran estructura curva y localicen la abertura iluminada que conduce al combate.",
+      "context": "El portal distante no es necesariamente la ruta principal; sigan los apoyos de la pared.",
+      "roles": "A: guía los saltos; B: espera en zonas firmes.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Recorran la estructura curva",
+          "legacyKey": "vex-0"
+        },
+        {
+          "id": "a1",
+          "text": "Busquen el hueco iluminado en la pared inferior",
+          "legacyKey": "vex-1"
+        },
+        {
+          "id": "a2",
+          "text": "Crucen los últimos apoyos y entren al corredor",
+          "legacyKey": "vex-2"
+        }
+      ],
+      "look": "Rodeen la gran estructura curva y localicen la abertura iluminada que conduce al combate.",
+      "success": "Aparecen las salas de enemigos poseídos.",
+      "tip": "Consulten las capturas de la fuente si no encuentran la abertura.",
+      "optional": false,
+      "terms": [
+        [
+          "The Whisper",
+          "El susurro"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ]
+    },
+    {
+      "id": "el-susurro:salas",
+      "activityId": "el-susurro",
+      "encounterId": "el-susurro:e1",
+      "order": 5,
+      "legacyId": "salas",
+      "title": "Limpiar las salas",
+      "objective": "Eliminen todos los enemigos de cada sala y destruyan la barrera de salida.",
+      "context": "Las grandes esferas pueden ser distractoras; lo importante es abrir el acceso.",
+      "roles": "A: prioridad a francotiradores; B: limpieza cercana.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Eliminen poseídos de los extremos",
+          "legacyKey": "salas-0"
+        },
+        {
+          "id": "a1",
+          "text": "Destruyan la barrera que bloquea la salida",
+          "legacyKey": "salas-1"
+        },
+        {
+          "id": "a2",
+          "text": "En la última sala rompan la esfera que cubre la caída",
+          "legacyKey": "salas-2"
+        }
+      ],
+      "look": "Eliminen todos los enemigos de cada sala y destruyan la barrera de salida.",
+      "success": "Pueden bajar a la arena y colocar bandera si está disponible.",
+      "tip": "Una salida cerrada suele significar un enemigo pendiente.",
+      "optional": false,
+      "terms": [
+        [
+          "The Whisper",
+          "El susurro"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ]
+    },
+    {
+      "id": "el-susurro:tres",
+      "activityId": "el-susurro",
+      "encounterId": "el-susurro:e1",
+      "order": 6,
+      "legacyId": "tres",
+      "title": "Invocar y eliminar tres jefes",
+      "objective": "Destruyan los cubos vex de la arena de a uno, y derroten a cada jefe y sus refuerzos.",
+      "context": "Activar todo simultáneamente aumenta la presión; en dúo es preferible controlar las oleadas.",
+      "roles": "A: daño al jefe activo; B: refuerzos.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Activen un cubo",
+          "legacyKey": "tres-0"
+        },
+        {
+          "id": "a1",
+          "text": "Limpien su jefe y oleada",
+          "legacyKey": "tres-1"
+        },
+        {
+          "id": "a2",
+          "text": "Repitan hasta derrotar los tres",
+          "legacyKey": "tres-2"
+        }
+      ],
+      "look": "Destruyan los cubos vex de la arena de a uno, y derroten a cada jefe y sus refuerzos.",
+      "success": "Aparece Tulgorh, el ogro final.",
+      "tip": "Conserven munición pesada para el último jefe.",
+      "optional": false,
+      "terms": [
+        [
+          "The Whisper",
+          "El susurro"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ]
+    },
+    {
+      "id": "el-susurro:ogro",
+      "activityId": "el-susurro",
+      "encounterId": "el-susurro:e1",
+      "order": 7,
+      "legacyId": "ogro",
+      "title": "Tulgorh: quitar inmunidad",
+      "objective": "Derroten las dos magas poseídas detrás del ogro cada vez que se active su escudo.",
+      "context": "El daño al jefe solo sirve cuando pierde la inmunidad.",
+      "roles": "A y B: una maga por persona; después daño conjunto.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Localicen y eliminen ambas magas",
+          "legacyKey": "ogro-0"
+        },
+        {
+          "id": "a1",
+          "text": "Dañen al ogro mientras sea vulnerable",
+          "legacyKey": "ogro-1"
+        },
+        {
+          "id": "a2",
+          "text": "Repitan cuando reaparezca el escudo",
+          "legacyKey": "ogro-2"
+        },
+        {
+          "id": "a3",
+          "text": "Recojan el cofre final",
+          "legacyKey": "ogro-3"
+        }
+      ],
+      "look": "Derroten las dos magas poseídas detrás del ogro cada vez que se active su escudo.",
+      "success": "Tulgorh cae y reciben el botín de la misión.",
+      "tip": "No gasten súper ni pesada contra un objetivo inmune.",
+      "optional": false,
+      "terms": [
+        [
+          "The Whisper",
+          "El susurro"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ]
+    },
+    {
+      "id": "presagio:entrada",
+      "activityId": "presagio",
+      "encounterId": "presagio:e0",
+      "order": 0,
+      "legacyId": "entrada",
+      "title": "Entrar al Glykon",
+      "objective": "Rodeen la gran puerta bloqueada por las plataformas exteriores y entren por las rejillas.",
+      "context": "No se accede directamente por la puerta de desembarco.",
+      "roles": "A: encuentra el saliente; B: sigue.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Busquen el camino por el exterior",
+          "legacyKey": "entrada-0"
+        },
+        {
+          "id": "a1",
+          "text": "Rompan las rejillas que ocultan conductos",
+          "legacyKey": "entrada-1"
+        },
+        {
+          "id": "a2",
+          "text": "Accionen la palanca interior para abrir la puerta",
+          "legacyKey": "entrada-2"
+        }
+      ],
+      "look": "Rodeen la gran puerta bloqueada por las plataformas exteriores y entren por las rejillas.",
+      "success": "Llegan a la cámara de esporas.",
+      "tip": "Las rejillas rompibles son distintas de las paredes decorativas.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "presagio:esporas",
+      "activityId": "presagio",
+      "encounterId": "presagio:e0",
+      "order": 1,
+      "legacyId": "esporas",
+      "title": "Cruzar barreras con esporas",
+      "objective": "Párense los dos junto al grupo de esporas, dispárenle y atraviesen la barrera violeta antes de que termine el efecto.",
+      "context": "El vínculo de egregor es temporal y habilita el cruce.",
+      "roles": "A: identifica el destino; B: dispara cuando ambos estén cerca.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Localicen las esporas",
+          "legacyKey": "esporas-0"
+        },
+        {
+          "id": "a1",
+          "text": "Agrúpense antes de disparar",
+          "legacyKey": "esporas-1"
+        },
+        {
+          "id": "a2",
+          "text": "Comprueben el efecto en pantalla",
+          "legacyKey": "esporas-2"
+        },
+        {
+          "id": "a3",
+          "text": "Corran hasta pasar la barrera",
+          "legacyKey": "esporas-3"
+        }
+      ],
+      "look": "Párense los dos junto al grupo de esporas, dispárenle y atraviesen la barrera violeta antes de que termine el efecto.",
+      "success": "Ambos están del otro lado.",
+      "tip": "Si uno no obtuvo el efecto, no debe cruzar hasta renovarlo.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "presagio:electricidad",
+      "activityId": "presagio",
+      "encounterId": "presagio:e0",
+      "order": 2,
+      "legacyId": "electricidad",
+      "title": "Electricidad, fusibles y palancas",
+      "objective": "Avancen por la sala eléctrica activando palancas, revelando esporas y destruyendo fusibles visibles.",
+      "context": "Las palancas pueden abrir una rejilla o exponer un fusible solo durante unos segundos.",
+      "roles": "A: opera la palanca; B: preparado para disparar al fusible.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Limpien enemigos explosivos antes de interactuar",
+          "legacyKey": "electricidad-0"
+        },
+        {
+          "id": "a1",
+          "text": "Activen palanca y busquen qué cambió",
+          "legacyKey": "electricidad-1"
+        },
+        {
+          "id": "a2",
+          "text": "Disparen fusibles expuestos",
+          "legacyKey": "electricidad-2"
+        },
+        {
+          "id": "a3",
+          "text": "Renueven esporas antes de barreras",
+          "legacyKey": "electricidad-3"
+        }
+      ],
+      "look": "Avancen por la sala eléctrica activando palancas, revelando esporas y destruyendo fusibles visibles.",
+      "success": "Se habilita el siguiente conducto.",
+      "tip": "No se separen demasiado entre quien activa y quien dispara.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "presagio:compactor",
+      "activityId": "presagio",
+      "encounterId": "presagio:e1",
+      "order": 3,
+      "legacyId": "compactor",
+      "title": "Escapar del compactador",
+      "objective": "Tras activar la palanca, rompan rejillas del piso y destruyan los tres fusibles antes de que cierren las paredes.",
+      "context": "La sala se contrae y aparecen enemigos explosivos.",
+      "roles": "A: busca fusibles en una mitad; B: en la otra y limpia amenazas.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Activen la palanca juntos",
+          "legacyKey": "compactor-0"
+        },
+        {
+          "id": "a1",
+          "text": "Rompan las rejillas y localicen los fusibles luminosos",
+          "legacyKey": "compactor-1"
+        },
+        {
+          "id": "a2",
+          "text": "Destruyan los tres",
+          "legacyKey": "compactor-2"
+        },
+        {
+          "id": "a3",
+          "text": "Salten por la trampilla iluminada que se abre",
+          "legacyKey": "compactor-3"
+        }
+      ],
+      "look": "Tras activar la palanca, rompan rejillas del piso y destruyan los tres fusibles antes de que cierren las paredes.",
+      "success": "Ambos escapan por el suelo.",
+      "tip": "No disparen a todas las paredes sin mirar el suelo.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "presagio:hangares",
+      "activityId": "presagio",
+      "encounterId": "presagio:e1",
+      "order": 4,
+      "legacyId": "hangares",
+      "title": "Superar los hangares",
+      "objective": "Limpien los francotiradores y las oleadas, incluidos los enemigos mayores, antes de salir por la ruta exterior.",
+      "context": "Tras los combates vuelven los conductos y rompecabezas.",
+      "roles": "A: enemigos a distancia; B: controla enemigos que se acercan.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Prioricen francotiradores altos",
+          "legacyKey": "hangares-0"
+        },
+        {
+          "id": "a1",
+          "text": "Acaben con enemigos mayores",
+          "legacyKey": "hangares-1"
+        },
+        {
+          "id": "a2",
+          "text": "Busquen la salida lateral y el conducto del barco acoplado",
+          "legacyKey": "hangares-2"
+        }
+      ],
+      "look": "Limpien los francotiradores y las oleadas, incluidos los enemigos mayores, antes de salir por la ruta exterior.",
+      "success": "Llegan al siguiente tramo de esporas y fusibles.",
+      "tip": "No avancen por separado si la salida aún está cerrada.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "presagio:laberinto",
+      "activityId": "presagio",
+      "encounterId": "presagio:e1",
+      "order": 5,
+      "legacyId": "laberinto",
+      "title": "Resolver el laberinto de puertas",
+      "objective": "Cada palanca debe relacionarse con una puerta, fusible o grupo de esporas; abran la ruta antes de cruzar.",
+      "context": "En el recorrido de luz roja hay bucles y enemigos explosivos. Usen referencias de las fuentes si pierden el camino.",
+      "roles": "A: sigue palancas; B: espera en fusibles y confirma cambios.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Activen el interruptor junto a la puerta cerrada",
+          "legacyKey": "laberinto-0"
+        },
+        {
+          "id": "a1",
+          "text": "Disparen al fusible cuando esté expuesto",
+          "legacyKey": "laberinto-1"
+        },
+        {
+          "id": "a2",
+          "text": "Renueven vínculo antes de cruzar",
+          "legacyKey": "laberinto-2"
+        },
+        {
+          "id": "a3",
+          "text": "Identifiquen el último fusible y esporas de salida",
+          "legacyKey": "laberinto-3"
+        }
+      ],
+      "look": "Cada palanca debe relacionarse con una puerta, fusible o grupo de esporas; abran la ruta antes de cruzar.",
+      "success": "Llegan a la sección final de plataformas.",
+      "tip": "Si regresan al punto inicial, busquen la puerta o rejilla que cambió en vez de correr de nuevo.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "presagio:plataformas",
+      "activityId": "presagio",
+      "encounterId": "presagio:e1",
+      "order": 6,
+      "legacyId": "plataformas",
+      "title": "Abrir el paso a la arena",
+      "objective": "Accionen los mecanismos de la sala de plataformas, destruyan el fusible que bloquea el camino y crucen con el vínculo activo.",
+      "context": "Hay enemigos a distancia y saltos que consumen el tiempo del efecto.",
+      "roles": "A: acciona interruptor; B: despeja y localiza fusible.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Limpien francotiradores",
+          "legacyKey": "plataformas-0"
+        },
+        {
+          "id": "a1",
+          "text": "Activen la palanca del extremo",
+          "legacyKey": "plataformas-1"
+        },
+        {
+          "id": "a2",
+          "text": "Busquen el fusible expuesto",
+          "legacyKey": "plataformas-2"
+        },
+        {
+          "id": "a3",
+          "text": "Renueven esporas y crucen",
+          "legacyKey": "plataformas-3"
+        }
+      ],
+      "look": "Accionen los mecanismos de la sala de plataformas, destruyan el fusible que bloquea el camino y crucen con el vínculo activo.",
+      "success": "Llegan a la bandera o entrada de la arena.",
+      "tip": "No obtengan el efecto antes de despejar los saltos.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "presagio:refrigerar",
+      "activityId": "presagio",
+      "encounterId": "presagio:e2",
+      "order": 7,
+      "legacyId": "refrigerar",
+      "title": "Activar los tres refrigerantes",
+      "objective": "Limpien la planta superior y accionen los tres controles de refrigeración antes de bajar.",
+      "context": "El jefe espera en la planta inferior, que resulta letal cuando el horno está activo.",
+      "roles": "A: dos controles laterales; B: tercer control, cobertura y aviso.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Despejen el nivel superior",
+          "legacyKey": "refrigerar-0"
+        },
+        {
+          "id": "a1",
+          "text": "Activen los tres controles, incluido el interior caliente",
+          "legacyKey": "refrigerar-1"
+        },
+        {
+          "id": "a2",
+          "text": "Confirmen que la planta inferior se enfría",
+          "legacyKey": "refrigerar-2"
+        }
+      ],
+      "look": "Limpien la planta superior y accionen los tres controles de refrigeración antes de bajar.",
+      "success": "Pueden bajar y hacer daño.",
+      "tip": "No bajen mientras siga activo el calor.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "presagio:jefe",
+      "activityId": "presagio",
+      "encounterId": "presagio:e2",
+      "order": 8,
+      "legacyId": "jefe",
+      "title": "Dañar y volver arriba",
+      "objective": "Dañen al jefe en la planta inferior; retirarse al nivel superior al volver el calor y repetir la refrigeración.",
+      "context": "El combate alterna ventanas seguras y reactivación del horno.",
+      "roles": "A: daño; B: daño y aviso de retirada; ambos suben.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Bajen juntos por una abertura",
+          "legacyKey": "jefe-0"
+        },
+        {
+          "id": "a1",
+          "text": "Hagan daño sin alejarse de la salida",
+          "legacyKey": "jefe-1"
+        },
+        {
+          "id": "a2",
+          "text": "Retírense al reactivarse el horno",
+          "legacyKey": "jefe-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan controles y daño hasta vencer",
+          "legacyKey": "jefe-3"
+        }
+      ],
+      "look": "Dañen al jefe en la planta inferior; retirarse al nivel superior al volver el calor y repetir la refrigeración.",
+      "success": "El jefe cae; sigan hasta el puente y reclamen la recompensa.",
+      "tip": "No intenten aguantar el calor por terminar una fase.",
+      "optional": false,
+      "terms": [
+        [
+          "Presage",
+          "Presagio"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:entrada",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e0",
+      "order": 0,
+      "legacyId": "entrada",
+      "title": "Llegar al centro de lanzamiento",
+      "objective": "Avancen entre coberturas hasta entrar en el complejo, evitando la exposición prolongada a los láseres.",
+      "context": "La zona exterior acumula un efecto dañino cuando los detectan.",
+      "roles": "A: guía coberturas; B: limpia y sigue.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Rompan línea de visión de las torres",
+          "legacyKey": "entrada-0"
+        },
+        {
+          "id": "a1",
+          "text": "Eliminen defensores interiores",
+          "legacyKey": "entrada-1"
+        },
+        {
+          "id": "a2",
+          "text": "Localicen el primer portador de aumento",
+          "legacyKey": "entrada-2"
+        }
+      ],
+      "look": "Avancen entre coberturas hasta entrar en el complejo, evitando la exposición prolongada a los láseres.",
+      "success": "Acceden a la primera sala de escáner.",
+      "tip": "No se detengan a combatir a cielo abierto si aumenta el efecto.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:scanner",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e0",
+      "order": 1,
+      "legacyId": "scanner",
+      "title": "Escáner amarillo: identificar terminales",
+      "objective": "Recojan el aumento de Escáner y activen solo las terminales señaladas con brillo amarillo.",
+      "context": "El escáner revela qué dispositivos son correctos; sin el aumento, el compañero no ve las mismas señales.",
+      "roles": "A: escáner e instrucciones; B: limpieza.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Derroten al portador de Escáner",
+          "legacyKey": "scanner-0"
+        },
+        {
+          "id": "a1",
+          "text": "Localicen los terminales amarillos",
+          "legacyKey": "scanner-1"
+        },
+        {
+          "id": "a2",
+          "text": "Interactúen con los correctos",
+          "legacyKey": "scanner-2"
+        },
+        {
+          "id": "a3",
+          "text": "Depositen el aumento si el terminal de transferencia lo exige",
+          "legacyKey": "scanner-3"
+        }
+      ],
+      "look": "Recojan el aumento de Escáner y activen solo las terminales señaladas con brillo amarillo.",
+      "success": "Se habilitan las cápsulas o la salida.",
+      "tip": "No activen terminales al azar.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:suelo",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e0",
+      "order": 2,
+      "legacyId": "suelo",
+      "title": "Cruzar la cuadrícula térmica",
+      "objective": "Lean desde los cristales la ruta de baldosas seguras y los terminales correctos antes de entrar.",
+      "context": "Un cristal muestra el camino y otro ayuda a identificar las interacciones; una baldosa incorrecta puede matar.",
+      "roles": "A: memoriza y dicta; B: cruza siguiendo la ruta; intercambien si conviene.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Observen la cuadrícula desde fuera",
+          "legacyKey": "suelo-0"
+        },
+        {
+          "id": "a1",
+          "text": "Anoten la ruta desde la entrada, sin invertirla",
+          "legacyKey": "suelo-1"
+        },
+        {
+          "id": "a2",
+          "text": "Pasen solo por los cuadros seguros",
+          "legacyKey": "suelo-2"
+        },
+        {
+          "id": "a3",
+          "text": "Accionen las terminales correctas",
+          "legacyKey": "suelo-3"
+        }
+      ],
+      "look": "Lean desde los cristales la ruta de baldosas seguras y los terminales correctos antes de entrar.",
+      "success": "Se abre la puerta de la sala térmica.",
+      "tip": "No supongan que una captura de otra ejecución indica el mismo recorrido.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:operador",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e0",
+      "order": 3,
+      "legacyId": "operador",
+      "title": "Operador rojo: disparar paneles",
+      "objective": "Recojan Operador y disparen a los paneles rojos accesibles; busquen los ocultos detrás de rejillas.",
+      "context": "A diferencia de Escáner, Operador activa paneles mediante disparos.",
+      "roles": "A: Operador; B: busca paneles y controla enemigos.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Recojan el aumento rojo",
+          "legacyKey": "operador-0"
+        },
+        {
+          "id": "a1",
+          "text": "Busquen paneles, incluyendo ventilaciones",
+          "legacyKey": "operador-1"
+        },
+        {
+          "id": "a2",
+          "text": "Disparen los iluminados",
+          "legacyKey": "operador-2"
+        },
+        {
+          "id": "a3",
+          "text": "Depositen el aumento cuando sea necesario",
+          "legacyKey": "operador-3"
+        }
+      ],
+      "look": "Recojan Operador y disparen a los paneles rojos accesibles; busquen los ocultos detrás de rejillas.",
+      "success": "Se abren puertas y accesos.",
+      "tip": "No disparen a terminales amarillas como si fueran paneles rojos.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:haroktha",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e1",
+      "order": 4,
+      "legacyId": "haroktha",
+      "title": "Haroktha y brigadas",
+      "objective": "Dañen al caballero cuando sea vulnerable y eliminen las brigadas y refuerzos para continuar.",
+      "context": "El tramo puede incluir una captura o transición de la misión tras limpiar enemigos.",
+      "roles": "A: brigadas y enemigos mayores; B: apoyo y supervivencia.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Limpien las oleadas",
+          "legacyKey": "haroktha-0"
+        },
+        {
+          "id": "a1",
+          "text": "Usen pesada contra brigadas cuando sea seguro",
+          "legacyKey": "haroktha-1"
+        },
+        {
+          "id": "a2",
+          "text": "Sigan el objetivo de captura o salida que indique el juego",
+          "legacyKey": "haroktha-2"
+        }
+      ],
+      "look": "Dañen al caballero cuando sea vulnerable y eliminen las brigadas y refuerzos para continuar.",
+      "success": "Se inicia el siguiente tramo de la misión.",
+      "tip": "No confundan una transición narrativa con un bloqueo.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:exterior",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e1",
+      "order": 5,
+      "legacyId": "exterior",
+      "title": "Escape y caminata espacial",
+      "objective": "Sigan los objetivos dentro de la nave, salgan al exterior y usen las plataformas de la estación.",
+      "context": "Los paneles de Operador pueden extender apoyos en el exterior.",
+      "roles": "A: localiza ruta y paneles; B: cubre desde plataforma firme.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Avancen por el queche según los objetivos",
+          "legacyKey": "exterior-0"
+        },
+        {
+          "id": "a1",
+          "text": "Salten por apoyos firmes",
+          "legacyKey": "exterior-1"
+        },
+        {
+          "id": "a2",
+          "text": "Disparen los paneles rojos para abrir plataformas",
+          "legacyKey": "exterior-2"
+        },
+        {
+          "id": "a3",
+          "text": "Reingresen y superen el combate",
+          "legacyKey": "exterior-3"
+        }
+      ],
+      "look": "Sigan los objetivos dentro de la nave, salgan al exterior y usen las plataformas de la estación.",
+      "success": "Regresan al interior de la estación.",
+      "tip": "En gravedad reducida, no gasten todo el salto de una vez.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:mixto",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e1",
+      "order": 6,
+      "legacyId": "mixto",
+      "title": "Combinar Escáner y Operador",
+      "objective": "Alternen aumentos mediante terminales de transferencia para identificar dispositivos y abrir puertas.",
+      "context": "Las últimas salas combinan los dos tipos de interacción; el aumento correcto determina qué se puede hacer.",
+      "roles": "A: memoriza dispositivos como Escáner; B: ejecuta como Operador cuando pueda.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Lean terminales con Escáner",
+          "legacyKey": "mixto-0"
+        },
+        {
+          "id": "a1",
+          "text": "Depositen y recojan el aumento requerido",
+          "legacyKey": "mixto-1"
+        },
+        {
+          "id": "a2",
+          "text": "Disparen paneles como Operador",
+          "legacyKey": "mixto-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan hasta abrir la salida",
+          "legacyKey": "mixto-3"
+        }
+      ],
+      "look": "Alternen aumentos mediante terminales de transferencia para identificar dispositivos y abrir puertas.",
+      "success": "Acceden al mecanismo de Supresor.",
+      "tip": "Si falta un aumento, revisen el terminal de depósito antes de reiniciar.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:supresor",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e1",
+      "order": 7,
+      "legacyId": "supresor",
+      "title": "Supresor azul: activar los drones",
+      "objective": "Recojan Supresor, colóquense bajo las esferas correspondientes y disparen al enemigo protegido.",
+      "context": "El Supresor necesita posiciones específicas para habilitar la destrucción de generadores de escudo.",
+      "roles": "A: portador azul; B: protege y destruye los generadores habilitados.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Localicen las tres posiciones de supresión",
+          "legacyKey": "supresor-0"
+        },
+        {
+          "id": "a1",
+          "text": "Desde cada una disparen al objetivo protegido",
+          "legacyKey": "supresor-1"
+        },
+        {
+          "id": "a2",
+          "text": "Rompan los generadores que queden vulnerables",
+          "legacyKey": "supresor-2"
+        }
+      ],
+      "look": "Recojan Supresor, colóquense bajo las esferas correspondientes y disparen al enemigo protegido.",
+      "success": "El enemigo pierde el escudo y se abre la ruta.",
+      "tip": "No gasten munición pesada mientras el objetivo esté inmune.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:praksis",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e2",
+      "order": 8,
+      "legacyId": "praksis",
+      "title": "Praksis: romper la inmunidad",
+      "objective": "Hagan daño al jefe; cuando se proteja, usen Supresor en las tres posiciones y destruyan los generadores.",
+      "context": "El jefe vuelve a ser vulnerable tras completar el ciclo de supresión.",
+      "roles": "A: toma Supresor y recorre drones; B: elimina refuerzos y generadores; luego daño conjunto.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Dañen al jefe hasta que aparezca inmunidad",
+          "legacyKey": "praksis-0"
+        },
+        {
+          "id": "a1",
+          "text": "Recojan aumento azul del portador",
+          "legacyKey": "praksis-1"
+        },
+        {
+          "id": "a2",
+          "text": "Disparen al jefe desde debajo de cada esfera",
+          "legacyKey": "praksis-2"
+        },
+        {
+          "id": "a3",
+          "text": "Destruyan los tres generadores habilitados",
+          "legacyKey": "praksis-3"
+        },
+        {
+          "id": "a4",
+          "text": "Repitan hasta vencer",
+          "legacyKey": "praksis-4"
+        }
+      ],
+      "look": "Hagan daño al jefe; cuando se proteja, usen Supresor en las tres posiciones y destruyan los generadores.",
+      "success": "Praksis cae y se habilita el objetivo final.",
+      "tip": "Mantengan una vía de escape; prioricen supervivencia sobre una ventana de daño.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
+    },
+    {
+      "id": "escudo-de-serafin:subida",
+      "activityId": "escudo-de-serafin",
+      "encounterId": "escudo-de-serafin:e2",
+      "order": 9,
+      "legacyId": "subida",
+      "title": "Cargar el virus y reclamar botín",
+      "objective": "Interactúen con el terminal final para completar la misión y revisen la recompensa.",
+      "context": "El combate no es el último objetivo: hay una interacción de misión.",
+      "roles": "A: confirma terminal; B: revisa objetivo.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Sigan hasta la consola final",
+          "legacyKey": "subida-0"
+        },
+        {
+          "id": "a1",
+          "text": "Suban el virus mediante la interacción",
+          "legacyKey": "subida-1"
+        },
+        {
+          "id": "a2",
+          "text": "Comprueben misión completada y botín",
+          "legacyKey": "subida-2"
+        }
+      ],
+      "look": "Interactúen con el terminal final para completar la misión y revisen la recompensa.",
+      "success": "Ambos reciben el resultado de la actividad.",
+      "tip": "No vuelvan a órbita antes de completar la interacción.",
+      "optional": false,
+      "terms": [
+        [
+          "Operation: Seraph's Shield",
+          "Operación: Escudo de serafín"
+        ]
+      ],
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ]
     }
   ],
   "preparation": [
@@ -3655,6 +5480,30 @@
     {
       "id": "prep-15",
       "text": "Hierarchy of Needs: botín aleatorio de Persys; si ya se posee, comprobar la opción Maestro y completar para obtener el catalizador. No es una aventura de Ikora."
+    },
+    {
+      "id": "hito-prep-director",
+      "text": "Carta estelar → Operaciones de la Vanguardia → Operaciones hito. Comprobar acceso, dificultad, límite de tiempo, fichas de reanimación y modificadores en la tarjeta antes de lanzar. Para aprender en dúo, elegir la dificultad más baja disponible y evitar modificadores opcionales."
+    },
+    {
+      "id": "hito-prep-reward",
+      "text": "Revisar la vista de recompensas: arma excepcional, patrón, intrínsecos y catalizador cuando corresponda. Las antiguas aventuras de acceso pueden haber cambiado tras Monumento de Triunfo; no asumir que hay que tomarlas."
+    },
+    {
+      "id": "hora-cero:prep",
+      "text": "Acceso gratuito según las referencias consultadas. Temporizador: usar el valor que muestra el Director. Recompensa conocida: Brote Perfeccionado. Si buscan catalizador o secretos, revisen los requisitos actuales y consulten las referencias de esta guía antes de iniciar."
+    },
+    {
+      "id": "el-susurro:prep",
+      "text": "Acceso gratuito según las referencias; comprobar cronómetro en el Director. Recompensa conocida: Susurro del Gusano. Si buscan catalizador o secretos, revisen los requisitos actuales y consulten las referencias de esta guía antes de iniciar."
+    },
+    {
+      "id": "presagio:prep",
+      "text": "El acceso puede requerir Más allá de la Luz; comprobar la tarjeta con ambas cuentas. Recompensa conocida: Historia del Hombre Muerto. Si buscan catalizador o secretos, revisen los requisitos actuales y consulten las referencias de esta guía antes de iniciar."
+    },
+    {
+      "id": "escudo-de-serafin:prep",
+      "text": "Comprobar licencia y acceso de ambas cuentas en la carta estelar. En 9.7.0 fue trasladada a Operaciones hito. Recompensa conocida: Revision Zero (nombre inglés). Si buscan catalizador o secretos, revisen los requisitos actuales y consulten las referencias de esta guía antes de iniciar."
     }
   ],
   "activityPreparation": [
@@ -3801,6 +5650,78 @@
       "preparationId": "prep-6",
       "legacyKey": "prep-5",
       "order": 5
+    },
+    {
+      "activityId": "hora-cero",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "hora-cero",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "hora-cero",
+      "preparationId": "hora-cero:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "el-susurro",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "el-susurro",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "el-susurro",
+      "preparationId": "el-susurro:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "presagio",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "presagio",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "presagio",
+      "preparationId": "presagio:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "escudo-de-serafin",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "escudo-de-serafin",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "escudo-de-serafin",
+      "preparationId": "escudo-de-serafin:prep",
+      "legacyKey": "prep-2",
+      "order": 2
     }
   ],
   "secrets": [
@@ -4225,6 +6146,67 @@
         "source-32",
         "source-2"
       ]
+    },
+    {
+      "id": "hora-cero:secret-0",
+      "activityId": "hora-cero",
+      "stepId": "hora-cero:suelo",
+      "title": "Tres puzzles de bóveda (opcional)",
+      "instructions": "Los paneles de símbolos y la bóveda son un objetivo separado del suelo trampa. Si buscan los intrínsecos y el triunfo Vaulted Obstacles, revisen la secuencia actual y requisitos del arma Brote Perfeccionado en la fuente antes de iniciar; no memoricen combinaciones de otra versión. Dejen el secreto para una segunda pasada.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-source-44",
+        "hito-source-45",
+        "hito-source-46",
+        "hito-source-47",
+        "hito-source-48"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "el-susurro:secret-0",
+      "activityId": "el-susurro",
+      "stepId": "el-susurro:verde",
+      "title": "Oráculos y objetivos del arma (opcional)",
+      "instructions": "Los oráculos y objetivos adicionales requieren desviaciones del recorrido. Consulten el enlace de localizaciones de oráculos de Shacknews y los triunfos vigentes; en una primera carrera, prioricen finalizar y vuelvan con una ruta específica.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-source-49",
+        "hito-source-50",
+        "hito-source-51",
+        "hito-source-52"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "presagio:secret-0",
+      "activityId": "presagio",
+      "stepId": "presagio:esporas",
+      "title": "Compartimentos y registros (opcional)",
+      "instructions": "Existen objetivos y compartimentos asociados a versiones anteriores de Presagio. Verifiquen qué triunfos y recompensas siguen disponibles; no activen desvíos desconocidos en una primera pasada.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-source-53",
+        "hito-source-54",
+        "hito-source-55",
+        "hito-source-56"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "escudo-de-serafin:secret-0",
+      "activityId": "escudo-de-serafin",
+      "stepId": "escudo-de-serafin:mixto",
+      "title": "Cofres y catalizadores (opcional)",
+      "instructions": "Hay cofres y objetivos de mejoras asociados a drones, terminales y recorridos de la misión. Las condiciones antiguas de aventura pueden no aplicar; consultar la guía de D2 Wiki y la vista de recompensas vigente antes de desviarse.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-source-57",
+        "hito-source-58",
+        "hito-source-59",
+        "hito-source-60"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
     }
   ],
   "visuals": [
@@ -4571,6 +6553,70 @@
       ],
       "svg": null,
       "rights": "original-diagram-or-external-link"
+    },
+    {
+      "id": "hora-cero:visual-0",
+      "title": "Robot TR3-VR",
+      "description": "Luces rojas, robot patrullando y nichos rectangulares en las paredes. Los cuatro interruptores desbloquean la salida.",
+      "objects": [
+        "Robot",
+        "Interruptores",
+        "Nichos"
+      ],
+      "sourceIds": [
+        "hito-source-45"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "el-susurro:visual-0",
+      "title": "Sala de huecos",
+      "description": "Identifiquen las dos filas de aberturas, mirando desde la entrada hacia el fondo. La referencia de Shacknews incluye capturas del hueco correcto.",
+      "objects": [
+        "Fila superior",
+        "Pared derecha",
+        "Abertura del fondo"
+      ],
+      "sourceIds": [
+        "hito-source-49"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "presagio:visual-0",
+      "title": "Controles de refrigeración",
+      "description": "Tres terminales de la planta superior, con una ubicada en una zona caliente. Al activarlas cambia la condición de la planta inferior.",
+      "objects": [
+        "Terminales",
+        "Planta inferior",
+        "Horno"
+      ],
+      "sourceIds": [
+        "hito-source-56"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "escudo-de-serafin:visual-0",
+      "title": "Identificar los tres aumentos",
+      "description": "Escáner: amarillo, terminales para interactuar. Operador: rojo, paneles para disparar. Supresor: azul, posiciones de drones para bajar inmunidad.",
+      "objects": [
+        "Escáner amarillo",
+        "Operador rojo",
+        "Supresor azul"
+      ],
+      "sourceIds": [
+        "hito-source-58"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
     }
   ],
   "stepVisuals": [
@@ -4757,6 +6803,22 @@
     {
       "stepId": "espira-de-la-vigia:8",
       "visualId": "espira-de-la-vigia:visual-2"
+    },
+    {
+      "stepId": "hora-cero:trevor",
+      "visualId": "hora-cero:visual-0"
+    },
+    {
+      "stepId": "el-susurro:portales",
+      "visualId": "el-susurro:visual-0"
+    },
+    {
+      "stepId": "presagio:refrigerar",
+      "visualId": "presagio:visual-0"
+    },
+    {
+      "stepId": "escudo-de-serafin:scanner",
+      "visualId": "escudo-de-serafin:visual-0"
     }
   ],
   "sources": [
@@ -4993,6 +7055,153 @@
       "url": "https://cdn.mos.cms.futurecdn.net/prYVbyF7psu5yZdMTc2LgM.jpg",
       "label": "Abrir captura real de GamesRadar+ ↗",
       "reviewStatus": "migrated-unverified"
+    },
+    {
+      "id": "hito-source-40",
+      "url": "https://www.bungie.net/7/es/News/Article/destiny_update_9_7_0",
+      "label": "Bungie · Actualización 9.7.0 (09/06/2026)",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-41",
+      "url": "https://help.bungie.net/hc/es/articles/360049202971-Almac%C3%A9n-de-contenido-de-Destiny",
+      "label": "Bungie · nombres localizados y antecedentes",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-42",
+      "url": "https://senseos.gg/guides/destiny-2/exotic-missions/",
+      "label": "SenseOS · catálogo basado en Manifest (27/10/2026)",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-43",
+      "url": "https://shatteredvault.com/the-portal/pinnacle-ops/",
+      "label": "Shattered Vault · Operaciones hito (17/06/2026)",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-44",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/zero-hour",
+      "label": "ThePsychDr · recorrido actualizado",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-45",
+      "url": "https://www.destiny.wiki/wiki/Legend_Zero_Hour",
+      "label": "Destiny Wiki · TR3-VR y dificultad",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-46",
+      "url": "https://www.pcgamer.com/games/fps/destiny-2-zero-hour-floor-puzzle-solutions/",
+      "label": "PC Gamer · diagramas históricos del suelo (2024)",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-47",
+      "url": "https://gameslatam.com/destiny-2/mision-hora-cero/",
+      "label": "Gameslatam · acceso y recompensas (2026)",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-48",
+      "url": "https://lfcarry.com/guides/destiny-2-zero-hour-exotic-mission-guide",
+      "label": "LFCARRY · contraste de recorrido (2026)",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-49",
+      "url": "https://www.shacknews.com/article/106275/how-to-get-the-whisper-of-the-worm-in-destiny-2",
+      "label": "Shacknews · recorrido y capturas (22/04/2024)",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-50",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/the-whisper",
+      "label": "ThePsychDr · actualización de acceso",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-51",
+      "url": "https://www.destiny.wiki/wiki/Triumphant_Whisper",
+      "label": "Destiny Wiki · ruta de tránsito",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-52",
+      "url": "https://www.endgamexpress.com/2024/04/17/the-whisper-exotic-mission-guide-in-destiny-2/",
+      "label": "EndgameXpress · recorrido y secretos",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-53",
+      "url": "https://destiny.wiki/wiki/Presage",
+      "label": "Destiny Wiki · recorrido y acceso",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-54",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/presage",
+      "label": "ThePsychDr · recorrido y recompensas actuales",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-55",
+      "url": "https://d2.destinygamewiki.com/wiki/Presage",
+      "label": "D2 Wiki · mecanismos",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-56",
+      "url": "https://destiny.wiki/wiki/The_Sights_I%27ve_Seen",
+      "label": "Destiny Wiki · compactor y refrigeración",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-57",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/seraphs-shield",
+      "label": "ThePsychDr · recorrido actualizado",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-58",
+      "url": "https://d2.destinygamewiki.com/wiki/Operation%3A_Seraph%27s_Shield",
+      "label": "D2 Wiki · recorrido, aumentos y capturas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-59",
+      "url": "https://www.destructoid.com/complete-destiny-2-operation-seraphs-shield-walkthrough/",
+      "label": "Destructoid · rompecabezas y jefe",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-source-60",
+      "url": "https://progameguides.com/destiny/destiny-2-operation-seraphs-shield-puzzles-and-activity-guide/",
+      "label": "Pro Game Guides · mecanismos",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
     }
   ],
   "equipment": [
@@ -5015,6 +7224,26 @@
       "id": "espira-de-la-vigia:equipment",
       "activityId": "espira-de-la-vigia",
       "text": "Ascenso: supervivencia y limpieza de enemigos. Akelous: arma rápida para ojos y fusil de precisión para núcleo. Persys: daño directo y control de explosivos; eviten disparar pesada explosiva a corta distancia. Los archivos DIM personalizados se entregan fuera del repositorio.\nAscenso: fusil automático o de rastreo para nodos; arma especial para minotauros y control de masas. Akelous: arma rápida para los ojos, pesada de precisión para núcleo. Persys: daño directo, cohete solo a distancia segura. Mods: resistencia al arco y a daño de área según amenazas; buscador y reserva de pesada, recuperador, impulso del elemento de la pesada y recuperación de salud al recoger orbes. Priorizar supervivencia; no cambiar la subclase solar existente por la mecánica.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable."
+    },
+    {
+      "id": "hora-cero:equipment",
+      "activityId": "hora-cero",
+      "text": "Salas: arma de limpieza y especial contra servidores, francotiradores y enemigos mayores. Tránsito: conservar salto familiar y evitar cambiar clase a mitad de carrera. Jefe: pesada de daño sostenido o explosivo, reserva para máquinas y enemigos finales. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, buscador y recuperador de munición pesada, curación por orbes. Solar de la cazadora: mantener su configuración actual."
+    },
+    {
+      "id": "el-susurro:equipment",
+      "activityId": "el-susurro",
+      "text": "Tránsito: salto que ambos dominen. Combate: arma de limpieza de poseídos y especial a distancia; pesada de precisión o explosiva contra los jefes. Mods: resistencia al elemento de amenaza, recuperación de munición y curación por orbes. Conservar la configuración solar de la cazadora."
+    },
+    {
+      "id": "presagio:equipment",
+      "activityId": "presagio",
+      "text": "Lleven un arma de disparo rápido para fusibles, limpieza contra enemigos explosivos y pesada de daño sostenido para el jefe. Resistencia de área y al elemento de amenaza, buscador de pesada y curación por orbes. Evitar espadas si obliga a permanecer en la sala caliente. Mantener solar actual."
+    },
+    {
+      "id": "escudo-de-serafin:equipment",
+      "activityId": "escudo-de-serafin",
+      "text": "Arma primaria de buena precisión para paneles, especial de limpieza y pesada contra brigadas y jefe. Resistencia al elemento de amenaza y a área, munición pesada, curación por orbes. Priorizar supervivencia en salas sin reaparición. Conservar solar actual."
     }
   ],
   "reminders": [
@@ -5057,6 +7286,64 @@
       "description": "1234ROJO · activar los cinco rápidoEsquema conceptual, no mapa del escenario. Cualquier arma puede activar nodos con Arctrician; no necesita ser de arco.",
       "svg": "<svg viewBox=\"0 0 320 122\" role=\"img\" aria-label=\"Circuito amarillo secuencial y rojo de cinco activaciones rápidas\" style=\"width:100%;height:auto\"><text x=\"10\" y=\"16\" fill=\"#f3f6ff\" font-size=\"12\">AMARILLO · seguir cable</text><path d=\"M35 38H285\" stroke=\"#f6c65b\" stroke-width=\"4\"/><g fill=\"#f6c65b\" stroke=\"#151d31\" stroke-width=\"2\"><circle cx=\"35\" cy=\"38\" r=\"11\"/><circle cx=\"118\" cy=\"38\" r=\"11\"/><circle cx=\"201\" cy=\"38\" r=\"11\"/><circle cx=\"285\" cy=\"38\" r=\"11\"/></g><g font-size=\"10\" fill=\"#151d31\" text-anchor=\"middle\"><text x=\"35\" y=\"42\">1</text><text x=\"118\" y=\"42\">2</text><text x=\"201\" y=\"42\">3</text><text x=\"285\" y=\"42\">4</text></g><text x=\"10\" y=\"77\" fill=\"#f3f6ff\" font-size=\"12\">ROJO · activar los cinco rápido</text><g fill=\"#fb7f7f\"><circle cx=\"35\" cy=\"99\" r=\"10\"/><circle cx=\"97\" cy=\"99\" r=\"10\"/><circle cx=\"160\" cy=\"99\" r=\"10\"/><circle cx=\"223\" cy=\"99\" r=\"10\"/><circle cx=\"285\" cy=\"99\" r=\"10\"/></g></svg>",
       "stepIds": []
+    }
+  ],
+  "hitoDirectory": [
+    {
+      "id": "hito-pending-0",
+      "name": "Derealize",
+      "reward": "Barrow-Dyad",
+      "status": "pendiente-guia-propia",
+      "sourceId": "hito-source-42",
+      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
+    },
+    {
+      "id": "hito-pending-1",
+      "name": "Kell’s Fall",
+      "reward": "Slayer’s Fang",
+      "status": "pendiente-guia-propia",
+      "sourceId": "hito-source-42",
+      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
+    },
+    {
+      "id": "hito-pending-2",
+      "name": "Oblation (Ofrenda; tres partes)",
+      "reward": "Cull's Shadow",
+      "status": "pendiente-guia-propia",
+      "sourceId": "hito-source-42",
+      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
+    },
+    {
+      "id": "hito-pending-3",
+      "name": "Heliostat",
+      "reward": "Wolfsbane",
+      "status": "pendiente-guia-propia",
+      "sourceId": "hito-source-42",
+      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
+    },
+    {
+      "id": "hito-pending-4",
+      "name": "Encore",
+      "reward": "Choir of One",
+      "status": "pendiente-guia-propia",
+      "sourceId": "hito-source-42",
+      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
+    },
+    {
+      "id": "hito-pending-5",
+      "name": "Estrellas errantes (Starcrossed)",
+      "reward": "Wish-Keeper",
+      "status": "pendiente-guia-propia",
+      "sourceId": "hito-source-42",
+      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
+    },
+    {
+      "id": "hito-pending-6",
+      "name": "Vox Obscura",
+      "reward": "Dead Messenger",
+      "status": "pendiente-guia-propia",
+      "sourceId": "hito-source-42",
+      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
     }
   ]
 }

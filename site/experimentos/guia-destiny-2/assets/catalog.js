@@ -1,0 +1,7 @@
+"use strict";
+function normalizeCatalog(s){return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
+function compareCatalog(a,b,key,direction){const numeric=["difficulty","duration","steps","guardians"].includes(key);if(key==="steps"&&a.guide!==b.guide)return a.guide==="yes"?-1:1;let diff=numeric?Number(a[key])-Number(b[key]):String(a[key]).localeCompare(String(b[key]),"es");if(diff)return direction==="desc"?-diff:diff;return Number(a.difficulty)-Number(b.difficulty)||Number(a.duration)-Number(b.duration)||String(a.name).localeCompare(String(b.name),"es")}
+function initCatalog(){const q=id=>document.getElementById(id),table=q("catalog-table");if(!table)return;const body=table.tBodies[0],rows=Array.from(body.rows),sort=q("catalog-sort"),dir=q("catalog-direction"),filter=q("catalog-filter"),search=q("catalog-search"),count=q("catalog-count");
+function render(){const key=sort.value,direction=dir.value,query=normalizeCatalog(search.value.trim());rows.sort((a,b)=>compareCatalog(a.dataset,b.dataset,key,direction));let visible=0;for(const row of rows){const ok=(filter.value==="all"||row.dataset.guide===filter.value)&&(!query||normalizeCatalog(row.textContent).includes(query));row.hidden=!ok;if(ok)visible++;body.append(row)}count.textContent=visible+" de "+rows.length+" actividades visibles"}
+for(const control of [sort,dir,filter])control.addEventListener("change",render);search.addEventListener("input",render);render()}
+if(typeof document!=="undefined")initCatalog();

@@ -15,3 +15,8 @@ Abrir desde GitHub Pages o un servidor HTTP local (`python -m http.server 8000`)
 `activities.type` distingue mazmorra e hito. El generador crea los índices de ambas categorías; el motor vuelve al índice correspondiente. `hitoDirectory` registra referencias de misiones todavía sin recorrido propio, separadas de `activities`, para no mostrarlas como guías terminadas ni computarlas como pasos. `legacyMode: none` indica actividad nueva sin datos históricos.
 
 La segunda ampliación vacía `hitoDirectory` al incorporar las referencias pendientes. Ofrenda agrupa desbloqueo y tres misiones; se conserva el motor. El índice solo muestra pendientes cuando existen entradas.
+
+## Catálogo comparativo v0.4
+`catalog.entries` centraliza fichas e indicadores por actividad con `activityId` nullable, que enlaza una guía existente sin exigirla. Los pasos se derivan del catálogo de guías. `catalog.categories` conserva contexto narrativo y alcance; las fuentes se relacionan por ID. `build.mjs` genera HTML de comparación accesible sin JavaScript, con `assets/catalog.js` para ordenar y filtrar y `assets/catalog.css` para vista de tabla y tarjetas móviles. No altera `guide.js` ni almacenamiento local. Las estimaciones se mantienen separadas de los datos oficiales y se explicita metodología y fecha de revisión.
+
+`classBuildProfiles` centraliza las configuraciones reutilizables; `equipment.classRecommendations` referencia perfiles principales y alternativos y conserva recomendaciones específicas por actividad. No modifica la persistencia de progreso. Validar integridad de clase y fuentes.

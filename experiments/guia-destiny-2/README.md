@@ -116,3 +116,6 @@ Ocho guías nuevas, 68 pasos: Despersonalización, La caída del kell, Heliostat
 ## Catálogos comparativos v0.4 — 6 de diciembre de 2026
 
 Once mazmorras (cuatro con guía) y doce recorridos excepcionales (Ofrenda agrupada). Dashboard por categoría, búsqueda, filtro de disponibilidad, orden ascendente/descendente por dificultad, duración, fecha original, nombre, pasos o guardianes. Fichas de contexto histórico, recompensas y acceso; cronología por estreno. Dificultad, tiempo y guardianes recomendados son estimaciones editoriales para planificar en dúo, no métricas oficiales. Se mantienen las 16 guías y los 169 pasos. Pendiente verificar visualmente en navegadores y en juego.
+
+### Configuraciones por clase
+Las 16 guías incluyen recomendaciones compartidas y tres fichas de clase (Cazadora, Titán, Hechicera), con subclase principal y alternativa, excepcional, habilidades, estadísticas, modificadores y aplicación al encuentro. Perfiles reutilizables y fuentes en knowledge.json; se mantiene la preferencia solar existente de Cazadora. Orientación PvE, sin pruebas en juego ni archivos DIM.

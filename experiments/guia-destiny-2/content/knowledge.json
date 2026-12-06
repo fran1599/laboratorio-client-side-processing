@@ -12967,88 +12967,478 @@
       "label": "GameSpot · Ofrenda y desbloqueo",
       "reviewStatus": "consultado-2026-12-06",
       "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-103",
+      "url": "https://help.bungie.net/hc/en-us/articles/47117806971796--12-Creating-a-Good-Build",
+      "label": "Bungie · creación de configuraciones",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-104",
+      "url": "https://www.bungie.net/7/en-us/News/Article/destiny_update_9_7_0",
+      "label": "Bungie · sandbox 9.7.0",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-105",
+      "url": "https://www.bungie.net/7/en/News/article/dev_insights_abilities_armor_preview",
+      "label": "Bungie · cambios de habilidades y excepcionales",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-106",
+      "url": "https://www.light.gg/db/es/items/50291571/visi%C3%B3n-del-orador/",
+      "label": "Light.gg · Visión del Orador",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-107",
+      "url": "https://www.light.gg/db/es-mx/items/1362342075/yelmo-de-saint-14/",
+      "label": "Light.gg · Yelmo de Saint-14",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-108",
+      "url": "https://www.light.gg/db/es-mx/items/2523259393/pecado-de-nezarec/",
+      "label": "Light.gg · Pecado de Nezarec",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-109",
+      "url": "https://www.light.gg/db/es-mx/items/366437642/botas-del-ensamblador/",
+      "label": "Light.gg · Botas del ensamblador",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-110",
+      "url": "https://mobalytics.gg/destiny-2/builds/titan/strand/profane-synthoceps-strand-titan",
+      "label": "Mobalytics · Titán de atadura y Synthoceps",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-111",
+      "url": "https://mobalytics.gg/destiny-2/builds/titan/solar/llama-greatest-solar-titan",
+      "label": "Mobalytics · Titán solar, ejemplo de referencia",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "build-source-112",
+      "url": "https://lfcarry.com/guides/destiny-2-best-pve-builds",
+      "label": "LFCARRY · configuraciones PvE 2026, referencia secundaria",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
     }
   ],
   "equipment": [
     {
       "id": "equilibrio:equipment",
       "activityId": "equilibrio",
-      "text": "Cosechadora: supervivencia y limpieza; Harrow: arma rápida para fusibles y paneles, daño a media distancia. Sere: daño sostenido y precisión para interrumpir manos; reservar pesada para fase vulnerable, mantener movilidad. Mods: resistencia a arco y daño de área según amenazas, buscador y recuperador de pesada, impulso de elemento y curación por orbes. Conservar solar actual; vacío es alternativa si se requiere invisibilidad/debilitamiento.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable."
+      "text": "Cosechadora: supervivencia y limpieza; Harrow: arma rápida para fusibles y paneles, daño a media distancia. Sere: daño sostenido y precisión para interrumpir manos; reservar pesada para fase vulnerable, mantener movilidad. Mods: resistencia a arco y daño de área según amenazas, buscador y recuperador de pesada, impulso de elemento y curación por orbes. Conservar solar actual; vacío es alternativa si se requiere invisibilidad/debilitamiento.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-void",
+          "alternateId": "t-solar",
+          "encounters": "Cosechadora: cubrir refuerzos y proteger al compañero; Harrow: facilitar interacciones de fusibles sin bloquear línea de disparo; Sere: usar cobertura móvil y reservar súper para la ventana vulnerable."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Cosechadora y Harrow: curar mientras el compañero interactúa; Sere: curación portátil y daño a distancia, Pozo solo si hay posición segura frente a rayos."
+        }
+      ]
     },
     {
       "id": "huesped-vespertino:equipment",
       "activityId": "huesped-vespertino",
-      "text": "Solar: conservación de salud y daño sostenido. Vacío: invisibilidad y anclaje en Raneiks. Gran Obertura: opción de daño para el final. Los equipamientos personales se conservan fuera del sitio público.\nActivación y laberinto: arma primaria precisa para paneles, especial para brigs, supervivencia al trasladar núcleos. Raneiks: daño de área para grupos de servidores. Titiritera: daño a distancia y movilidad contra rayos; resistencias según amenazas, buscador de pesada, recuperador, impulso del elemento de pesada y curación por orbes. Evitar builds que dependan de permanecer quietos.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable."
+      "text": "Solar: conservación de salud y daño sostenido. Vacío: invisibilidad y anclaje en Raneiks. Gran Obertura: opción de daño para el final. Los equipamientos personales se conservan fuera del sitio público.\nActivación y laberinto: arma primaria precisa para paneles, especial para brigs, supervivencia al trasladar núcleos. Raneiks: daño de área para grupos de servidores. Titiritera: daño a distancia y movilidad contra rayos; resistencias según amenazas, buscador de pesada, recuperador, impulso del elemento de pesada y curación por orbes. Evitar builds que dependan de permanecer quietos.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-void",
+          "alternateId": "t-strand",
+          "encounters": "Trasladar núcleos bajo protección; Raneiks: reservar control de área para el conjunto de servidores; Titiritera: barricada puntual y desplazarse cuando caen rayos."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Curación durante núcleos y Raneiks; en Titiritera priorizar granada curativa y movilidad, no sostener una grieta o Pozo sobre zonas de rayos."
+        }
+      ]
     },
     {
       "id": "profecia:equipment",
       "activityId": "profecia",
-      "text": "Prioricen limpieza de enemigos pequeños, un arma precisa para rematar caballeros, alcance para francotiradores y daño a jefes mientras se mueven. La subclase no determina el tipo de mota. Los equipamientos personales se preparan aparte.\nEntrada y Hexaedro: arma primaria precisa para francotiradores y especial de limpieza. Eco falange: daño cercano si es seguro, protección contra empujones. Eco kell: pesada de alcance y daño sostenido; mantener proximidad al jefe y eliminar hobgoblins. Mods: resistencia a daño de vacío/área según amenazas, buscador de pesada, recuperador, impulso de pesada y curación al recoger orbes.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable."
+      "text": "Prioricen limpieza de enemigos pequeños, un arma precisa para rematar caballeros, alcance para francotiradores y daño a jefes mientras se mueven. La subclase no determina el tipo de mota. Los equipamientos personales se preparan aparte.\nEntrada y Hexaedro: arma primaria precisa para francotiradores y especial de limpieza. Eco falange: daño cercano si es seguro, protección contra empujones. Eco kell: pesada de alcance y daño sostenido; mantener proximidad al jefe y eliminar hobgoblins. Mods: resistencia a daño de vacío/área según amenazas, buscador de pesada, recuperador, impulso de pesada y curación al recoger orbes.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Limpiar sin borrar caballeros antes de posicionarlos en luz u oscuridad; proteger las motas y conservar alcance en Eco kell."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Sostener al portador de motas y evitar matar caballeros desde el lugar equivocado; curar entre plataformas de Eco kell."
+        }
+      ]
     },
     {
       "id": "espira-de-la-vigia:equipment",
       "activityId": "espira-de-la-vigia",
-      "text": "Ascenso: supervivencia y limpieza de enemigos. Akelous: arma rápida para ojos y fusil de precisión para núcleo. Persys: daño directo y control de explosivos; eviten disparar pesada explosiva a corta distancia. Los archivos DIM personalizados se entregan fuera del repositorio.\nAscenso: fusil automático o de rastreo para nodos; arma especial para minotauros y control de masas. Akelous: arma rápida para los ojos, pesada de precisión para núcleo. Persys: daño directo, cohete solo a distancia segura. Mods: resistencia al arco y a daño de área según amenazas; buscador y reserva de pesada, recuperador, impulso del elemento de la pesada y recuperación de salud al recoger orbes. Priorizar supervivencia; no cambiar la subclase solar existente por la mecánica.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable."
+      "text": "Ascenso: supervivencia y limpieza de enemigos. Akelous: arma rápida para ojos y fusil de precisión para núcleo. Persys: daño directo y control de explosivos; eviten disparar pesada explosiva a corta distancia. Los archivos DIM personalizados se entregan fuera del repositorio.\nAscenso: fusil automático o de rastreo para nodos; arma especial para minotauros y control de masas. Akelous: arma rápida para los ojos, pesada de precisión para núcleo. Persys: daño directo, cohete solo a distancia segura. Mods: resistencia al arco y a daño de área según amenazas; buscador y reserva de pesada, recuperador, impulso del elemento de la pesada y recuperación de salud al recoger orbes. Priorizar supervivencia; no cambiar la subclase solar existente por la mecánica.\nOrientativo: comprobar nombres y disponibilidad de los mods en el cliente; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Ascenso: cubrir el portador del circuito. Akelous: daño de precisión; Persys: protección sin bloquear disparos y limpieza de explosivos."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Curar durante circuitos; Pozo solo en una plataforma segura durante daño de Akelous o Persys; mantener una ruta de retirada."
+        }
+      ]
     },
     {
       "id": "hora-cero:equipment",
       "activityId": "hora-cero",
-      "text": "Salas: arma de limpieza y especial contra servidores, francotiradores y enemigos mayores. Tránsito: conservar salto familiar y evitar cambiar clase a mitad de carrera. Jefe: pesada de daño sostenido o explosivo, reserva para máquinas y enemigos finales. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, buscador y recuperador de munición pesada, curación por orbes. Solar de la cazadora: mantener su configuración actual."
+      "text": "Salas: arma de limpieza y especial contra servidores, francotiradores y enemigos mayores. Tránsito: conservar salto familiar y evitar cambiar clase a mitad de carrera. Jefe: pesada de daño sostenido o explosivo, reserva para máquinas y enemigos finales. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, buscador y recuperador de munición pesada, curación por orbes. Solar de la cazadora: mantener su configuración actual.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Eliminar servidores y máquinas; reservar barricada para combates, no interrumpir laberinto ni saltos. Priorizar velocidad con seguridad."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-void",
+          "alternateId": "w-solar",
+          "encounters": "Devorar para limpiar salas bajo reloj; solar si las muertes frenan el recorrido. Conservar salto familiar en TR3-VR y conductos."
+        }
+      ]
     },
     {
       "id": "el-susurro:equipment",
       "activityId": "el-susurro",
-      "text": "Tránsito: salto que ambos dominen. Combate: arma de limpieza de poseídos y especial a distancia; pesada de precisión o explosiva contra los jefes. Mods: resistencia al elemento de amenaza, recuperación de munición y curación por orbes. Conservar la configuración solar de la cazadora."
+      "text": "Tránsito: salto que ambos dominen. Combate: arma de limpieza de poseídos y especial a distancia; pesada de precisión o explosiva contra los jefes. Mods: resistencia al elemento de amenaza, recuperación de munición y curación por orbes. Conservar la configuración solar de la cazadora.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Guardar súper y pesada para jefes; usar protección antes de activar cubos y eliminar magas cuando Tulgorh se proteja."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-void",
+          "alternateId": "w-solar",
+          "encounters": "Mantener salto conocido, usar habilidades en salas poseídas; curación o daño de vacío durante la arena de jefes."
+        }
+      ]
     },
     {
       "id": "presagio:equipment",
       "activityId": "presagio",
-      "text": "Lleven un arma de disparo rápido para fusibles, limpieza contra enemigos explosivos y pesada de daño sostenido para el jefe. Resistencia de área y al elemento de amenaza, buscador de pesada y curación por orbes. Evitar espadas si obliga a permanecer en la sala caliente. Mantener solar actual."
+      "text": "Lleven un arma de disparo rápido para fusibles, limpieza contra enemigos explosivos y pesada de daño sostenido para el jefe. Resistencia de área y al elemento de amenaza, buscador de pesada y curación por orbes. Evitar espadas si obliga a permanecer en la sala caliente. Mantener solar actual.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Proteger al compañero que activa palancas; en compactor romper fusibles en paralelo. Salir de la planta caliente al terminar ventana."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Curar entre barreras y combates; reservar granadas y Pozo para la ventana segura, abandonar la planta inferior cuando vuelva el calor."
+        }
+      ]
     },
     {
       "id": "escudo-de-serafin:equipment",
       "activityId": "escudo-de-serafin",
-      "text": "Arma primaria de buena precisión para paneles, especial de limpieza y pesada contra brigadas y jefe. Resistencia al elemento de amenaza y a área, munición pesada, curación por orbes. Priorizar supervivencia en salas sin reaparición. Conservar solar actual."
+      "text": "Arma primaria de buena precisión para paneles, especial de limpieza y pesada contra brigadas y jefe. Resistencia al elemento de amenaza y a área, munición pesada, curación por orbes. Priorizar supervivencia en salas sin reaparición. Conservar solar actual.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-void",
+          "alternateId": "t-solar",
+          "encounters": "Proteger a quien lleva aumentos y reservar daño para brigadas; cubrir al Supresor durante su recorrido, sin impedir disparos a generadores."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Apoyar al portador de Escáner/Operador; mantener curación mientras el Supresor activa las tres posiciones. Daño al jefe solo sin escudo."
+        }
+      ]
     },
     {
       "id": "despersonalizacion:equipment",
       "activityId": "despersonalizacion",
-      "text": "Arma de limpieza, especial contra ogros y pesada para ventanas de daño. No activar Trascendencia con un orbe poseído. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+      "text": "Arma de limpieza, especial contra ogros y pesada para ventanas de daño. No activar Trascendencia con un orbe poseído. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-void",
+          "alternateId": "t-solar",
+          "encounters": "Cubrir a quien porta reliquia; proteger en refugios frente a terror. No interrumpir los pasos de la placa de runas."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Curación móvil para tránsito y portador de orbe; usar daño a distancia al caballero material, retirarse al cambiar de plano."
+        }
+      ]
     },
     {
       "id": "caida-del-kell:equipment",
       "activityId": "caida-del-kell",
-      "text": "Arma de limpieza de repugnantes y pesada de ráfaga para ventanas breves. Evitar explosivos cercanos. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+      "text": "Arma de limpieza de repugnantes y pesada de ráfaga para ventanas breves. Evitar explosivos cercanos. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Limpiar repudiados y mantener salud al cruzar espejos; conservar súper para la inmunidad retirada."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-void",
+          "alternateId": "w-solar",
+          "encounters": "Control de grupos y Devorar al reunir esencia; curación alternativa, abandonar el espejo antes de expirar el temporizador."
+        }
+      ]
     },
     {
       "id": "heliostato:equipment",
       "activityId": "heliostato",
-      "text": "Arma de precisión para nodos, especial contra minotauros y wyverns, pesada para el Valus. La resistencia no sustituye la Protección psiónica. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+      "text": "Arma de precisión para nodos, especial contra minotauros y wyverns, pesada para el Valus. La resistencia no sustituye la Protección psiónica. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-void",
+          "alternateId": "t-solar",
+          "encounters": "Cubrir nodos y aliados psiónicos; ninguna barricada reemplaza Protección psiónica. Reservar daño para la wyvern y el Valus vulnerable."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Curar al compañero al atravesar refugios; renovar protección de misión, no intentar compensar radiación con grieta."
+        }
+      ]
     },
     {
       "id": "bis:equipment",
       "activityId": "bis",
-      "text": "Precisión para hombros y pecho del atormentador; limpieza vex y pesada contra la hidra. Coordinar los módulos entre ambos. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+      "text": "Precisión para hombros y pecho del atormentador; limpieza vex y pesada contra la hidra. Coordinar los módulos entre ambos. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-void",
+          "alternateId": "t-solar",
+          "encounters": "Proteger a quien mueve módulos, no quedar aislado al retirar puentes; disparos precisos a hombros de Iziira."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-void",
+          "alternateId": "w-solar",
+          "encounters": "Controlar vex mientras se colocan módulos; evitar depender de una grieta en arena dividida. Solar si hace falta apoyo sostenido."
+        }
+      ]
     },
     {
       "id": "estrellas-errantes:equipment",
       "activityId": "estrellas-errantes",
-      "text": "Precisión contra falanges, especial contra wyverns, pesada a distancia para la hidra. Renovar los efectos de misión: no se sustituyen con armadura. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+      "text": "Precisión contra falanges, especial contra wyverns, pesada a distancia para la hidra. Renovar los efectos de misión: no se sustituyen con armadura. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Controlar wyverns y falanges correctas; renovar flores azul y naranja antes de entrar a cada arena."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Curar y cubrir desde flores seguras; conservar el efecto combinado, dañar la hidra después de quitar sus defensas."
+        }
+      ]
     },
     {
       "id": "vox-obscura:equipment",
       "activityId": "vox-obscura",
-      "text": "Arma de distancia y limpieza para búnker; pesada contra Qabix. Revisar campeones y reloj según dificultad. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+      "text": "Arma de distancia y limpieza para búnker; pesada contra Qabix. Revisar campeones y reloj según dificultad. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Vehículos primero; reservar habilidades para campos psiónicos en búnker y Qabix, no malgastar tiempo contra inmunidad."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-void",
+          "alternateId": "w-solar",
+          "encounters": "Limpiar en búnker bajo reloj; curación si el compañero entra al campo de un psión, salir de zonas de fuego."
+        }
+      ]
     },
     {
       "id": "avalon:equipment",
       "activityId": "avalon",
-      "text": "Primaria precisa para códigos, especial contra vex y pesada para Brakion. Evitar daño explosivo cerca de formas incorrectas. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+      "text": "Primaria precisa para códigos, especial contra vex y pesada para Brakion. Evitar daño explosivo cerca de formas incorrectas. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-void",
+          "alternateId": "t-solar",
+          "encounters": "Proteger a quien lee código y lleva fragmentos; refugiarse ambos en el pozo. Brakion: daño y cobertura móvil."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-void",
+          "alternateId": "w-solar",
+          "encounters": "Devorar para controlar oleadas de datos; no quedarse fuera del pozo por mantener grieta. Solar si el dúo necesita curación adicional."
+        }
+      ]
     },
     {
       "id": "ofrenda:equipment",
       "activityId": "ofrenda",
-      "text": "Arma del Dolor (por ejemplo Thorn) para desbloqueo y runas; luego Cull’s Shadow para sus libros y runas. Movilidad y pesada de ráfaga. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+      "text": "Arma del Dolor (por ejemplo Thorn) para desbloqueo y runas; luego Cull’s Shadow para sus libros y runas. Movilidad y pesada de ráfaga. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "classRecommendations": [
+        {
+          "class": "cazadora",
+          "primaryId": "h-solar",
+          "alternateId": "h-void",
+          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+        },
+        {
+          "class": "titan",
+          "primaryId": "t-solar",
+          "alternateId": "t-void",
+          "encounters": "Proteger al portador de gusanos y cargas; mantener piras bajo control; preservar movilidad fuera de explosión de Ir Gohl."
+        },
+        {
+          "class": "hechicera",
+          "primaryId": "w-solar",
+          "alternateId": "w-void",
+          "encounters": "Curar al compañero durante cargas y gusanos; no usar Pozo dentro de fuego o explosión central. Equipar arma requerida en desbloqueos."
+        }
+      ]
     }
   ],
   "reminders": [
@@ -13752,5 +14142,150 @@
         ]
       }
     ]
-  }
+  },
+  "classBuildProfiles": [
+    {
+      "id": "t-solar",
+      "class": "titan",
+      "subclass": "Solar",
+      "exotic": "Hallowfire Heart (nombre inglés)",
+      "role": "Supervivencia y control de grupos",
+      "setup": "Sol Invictus + Roaring Flames (nombres ingleses); martillo arrojadizo, granada curativa o de daño según necesidad. Usar martillo y bajas para generar zonas solares; conservar cobertura.",
+      "stats": "Priorizar Salud y la estadística de la habilidad utilizada (cuerpo a cuerpo o granada); después Super o Armas según función.",
+      "mods": "Generación de orbes con bajas de habilidad, resistencia de pecho según amenaza, recuperación de salud al recoger orbes, buscador/recuperador de pesada y aumento del elemento de la pesada.",
+      "sourceIds": [
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-111"
+      ],
+      "reviewedAt": "2026-12-06",
+      "status": "orientativo-no-probado-en-juego"
+    },
+    {
+      "id": "t-void",
+      "class": "titan",
+      "subclass": "Vacío",
+      "exotic": "Yelmo de Saint-14 (es-MX; San-14 en es-ES)",
+      "role": "Protección de escuadra",
+      "setup": "Bastión (Bastion) + Baluarte ofensivo (Offensive Bulwark), barricada y granada de debilitamiento si se dispone de la configuración. Usar Guardia del Alba (Ward of Dawn) con el yelmo para sostener al dúo; no bloquear una línea de disparo con la cúpula.",
+      "stats": "Salud y Clase para protección y disponibilidad de barricada; Super si el rol depende de la cúpula.",
+      "mods": "Resistencias de pecho, orbes, recuperación de salud, munición pesada y aumentos según el arma.",
+      "sourceIds": [
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-107"
+      ],
+      "reviewedAt": "2026-12-06",
+      "status": "orientativo-no-probado-en-juego"
+    },
+    {
+      "id": "t-strand",
+      "class": "titan",
+      "subclass": "Atadura (Strand)",
+      "exotic": "Synthoceps (nombre inglés)",
+      "role": "Control cercano y curación móvil",
+      "setup": "Banner of War + Into the Fray (nombres ingleses). Activar estandarte con una baja apropiada, mantenerlo con bajas y usar malla tejida cuando esté disponible. No acercarse a enemigos con explosiones o empujones solo para activar el ciclo.",
+      "stats": "Salud, Cuerpo a cuerpo y Clase; Armas si se prioriza daño a distancia.",
+      "mods": "Generación de orbes con cuerpo a cuerpo, resistencia de pecho, curación por orbes y munición pesada.",
+      "sourceIds": [
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-110"
+      ],
+      "reviewedAt": "2026-12-06",
+      "status": "orientativo-no-probado-en-juego"
+    },
+    {
+      "id": "w-solar",
+      "class": "hechicera",
+      "subclass": "Solar",
+      "exotic": "Visión del Orador",
+      "role": "Curación y apoyo sostenido",
+      "setup": "Granada curativa, Touch of Flame (nombre inglés), Hellion como alternativa de control; grieta curativa o descenso de fénix según configuración. Usar Pozo de Resplandor (Well of Radiance) en ventanas donde sea seguro permanecer quietos.",
+      "stats": "Salud, Granada y Clase; Super según necesidad de apoyo.",
+      "mods": "Orbes con arma solar o habilidades compatibles, resistencias de pecho, recuperación por orbes, munición pesada y aumento del elemento de la pesada.",
+      "sourceIds": [
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-106"
+      ],
+      "reviewedAt": "2026-12-06",
+      "status": "orientativo-no-probado-en-juego"
+    },
+    {
+      "id": "w-boots",
+      "class": "hechicera",
+      "subclass": "Solar",
+      "exotic": "Botas del ensamblador",
+      "role": "Apoyo con grietas",
+      "setup": "Grieta curativa para distribuir apoyo; combinar con granada curativa, Touch of Flame y Pozo de Resplandor cuando sea seguro. Recolocar grieta si el encuentro obliga a desplazarse. No depende de un arma excepcional concreta.",
+      "stats": "Salud, Clase y Granada; Super para ventanas de apoyo.",
+      "mods": "Resistencias según amenazas, recuperación por orbes, generación de orbes, munición pesada y aumento de daño del elemento elegido.",
+      "sourceIds": [
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-109"
+      ],
+      "reviewedAt": "2026-12-06",
+      "status": "orientativo-no-probado-en-juego"
+    },
+    {
+      "id": "w-void",
+      "class": "hechicera",
+      "subclass": "Vacío",
+      "exotic": "Pecado de Nezarec",
+      "role": "Limpieza y supervivencia por Devorar",
+      "setup": "Feed the Void + Chaos Accelerant (nombres ingleses), granada de vórtice, grieta curativa y Bomba Nova. Conseguir bajas de habilidad para activar Devorar; usar armas de vacío para aprovechar el excepcional. No confiar en Devorar cuando no hay enemigos que eliminar.",
+      "stats": "Salud, Granada y Clase; Super o Armas según necesidad.",
+      "mods": "Generación de orbes con granadas o armas de vacío, resistencias de pecho, recuperación por orbes y munición pesada.",
+      "sourceIds": [
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-108"
+      ],
+      "reviewedAt": "2026-12-06",
+      "status": "orientativo-no-probado-en-juego"
+    },
+    {
+      "id": "h-solar",
+      "class": "cazadora",
+      "subclass": "Solar",
+      "exotic": "Conservar el excepcional solar habitual; no se presupone inventario",
+      "role": "Movilidad, precisión y daño",
+      "setup": "Conservar los aspectos y fragmentos actuales. Usar esquiva para mantener movilidad y recarga según la configuración. Si falta supervivencia, considerar granada curativa y orbes sin cambiar necesariamente el resto de la build.",
+      "stats": "Salud y la estadística que favorece la habilidad o arma utilizada; Super para daño puntual.",
+      "mods": "Resistencias según amenaza, recuperación por orbes, buscador y recuperador de pesada, aumento del elemento de la pesada.",
+      "sourceIds": [
+        "build-source-103",
+        "build-source-104",
+        "build-source-105"
+      ],
+      "reviewedAt": "2026-12-06",
+      "status": "orientativo-no-probado-en-juego"
+    },
+    {
+      "id": "h-void",
+      "class": "cazadora",
+      "subclass": "Vacío",
+      "exotic": "Gyrfalcon's Hauberk (nombre inglés) si está disponible",
+      "role": "Invisibilidad, debilitamiento y rescates",
+      "setup": "Vanishing Step + Stylish Executioner (nombres ingleses), esquiva, granada de vórtice; usar invisibilidad para reposicionarse, revivir o efectuar una interacción. Con arma de vacío, aprovechar volatilidad al salir de invisibilidad si el excepcional lo permite.",
+      "stats": "Salud y Clase; Granada o Super según configuración.",
+      "mods": "Orbes de arma de vacío, resistencia elemental y de área, curación por orbes y munición pesada.",
+      "sourceIds": [
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-112"
+      ],
+      "reviewedAt": "2026-12-06",
+      "status": "orientativo-no-probado-en-juego"
+    }
+  ]
 }

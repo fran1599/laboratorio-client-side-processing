@@ -18,3 +18,5 @@ La segunda ampliación vacía `hitoDirectory` al incorporar las referencias pend
 
 ## Catálogo comparativo v0.4
 `catalog.entries` centraliza fichas e indicadores por actividad con `activityId` nullable, que enlaza una guía existente sin exigirla. Los pasos se derivan del catálogo de guías. `catalog.categories` conserva contexto narrativo y alcance; las fuentes se relacionan por ID. `build.mjs` genera HTML de comparación accesible sin JavaScript, con `assets/catalog.js` para ordenar y filtrar y `assets/catalog.css` para vista de tabla y tarjetas móviles. No altera `guide.js` ni almacenamiento local. Las estimaciones se mantienen separadas de los datos oficiales y se explicita metodología y fecha de revisión.
+
+`classBuildProfiles` centraliza las configuraciones reutilizables; `equipment.classRecommendations` referencia perfiles principales y alternativos y conserva recomendaciones específicas por actividad. No modifica la persistencia de progreso. Validar integridad de clase y fuentes.

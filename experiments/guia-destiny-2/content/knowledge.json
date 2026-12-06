@@ -200,6 +200,210 @@
         "hito-source-43"
       ],
       "notes": "Operation: Seraph's Shield. Recompensa: Revision Zero (nombre inglés). Comprobar licencia y acceso de ambas cuentas en la carta estelar. En 9.7.0 fue trasladada a Operaciones hito. Recorrido original de consulta; terminología secundaria, secretos avanzados y variantes pendientes de validar en juego. Los enlaces externos son referencias, no imágenes copiadas."
+    },
+    {
+      "id": "despersonalizacion",
+      "name": "Despersonalización",
+      "type": "hito",
+      "path": "guias/hitos/despersonalizacion.html",
+      "legacyKey": "hito-legacy:despersonalizacion",
+      "legacyFieldKey": "hito-legacy-field:despersonalizacion",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-v2-source-61",
+        "hito-v2-source-62",
+        "hito-v2-source-63",
+        "hito-v2-source-64",
+        "hito-v2-source-65",
+        "hito-v2-source-66"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-v2-source-62"
+      ],
+      "notes": "Derealize. Recompensa: Díada del Túmulo. Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
+    },
+    {
+      "id": "caida-del-kell",
+      "name": "La caída del kell",
+      "type": "hito",
+      "path": "guias/hitos/caida-del-kell.html",
+      "legacyKey": "hito-legacy:caida-del-kell",
+      "legacyFieldKey": "hito-legacy-field:caida-del-kell",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-v2-source-61",
+        "hito-v2-source-62",
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-v2-source-62"
+      ],
+      "notes": "Kell’s Fall. Recompensa: Slayer’s Fang (nombre inglés). Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
+    },
+    {
+      "id": "heliostato",
+      "name": "Heliostato",
+      "type": "hito",
+      "path": "guias/hitos/heliostato.html",
+      "legacyKey": "hito-legacy:heliostato",
+      "legacyFieldKey": "hito-legacy-field:heliostato",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-v2-source-61",
+        "hito-v2-source-62",
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-v2-source-62"
+      ],
+      "notes": "Heliostat. Recompensa: Wolfsbane (nombre inglés). Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
+    },
+    {
+      "id": "bis",
+      "name": "Bis",
+      "type": "hito",
+      "path": "guias/hitos/bis.html",
+      "legacyKey": "hito-legacy:bis",
+      "legacyFieldKey": "hito-legacy-field:bis",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-v2-source-61",
+        "hito-v2-source-62",
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-v2-source-62"
+      ],
+      "notes": "Encore. Recompensa: Choir of One (nombre inglés). Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
+    },
+    {
+      "id": "estrellas-errantes",
+      "name": "Estrellas errantes",
+      "type": "hito",
+      "path": "guias/hitos/estrellas-errantes.html",
+      "legacyKey": "hito-legacy:estrellas-errantes",
+      "legacyFieldKey": "hito-legacy-field:estrellas-errantes",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-v2-source-61",
+        "hito-v2-source-62",
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-v2-source-62"
+      ],
+      "notes": "Starcrossed. Recompensa: Wish-Keeper (nombre inglés). Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
+    },
+    {
+      "id": "vox-obscura",
+      "name": "Vox Obscura",
+      "type": "hito",
+      "path": "guias/hitos/vox-obscura.html",
+      "legacyKey": "hito-legacy:vox-obscura",
+      "legacyFieldKey": "hito-legacy-field:vox-obscura",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-v2-source-61",
+        "hito-v2-source-62",
+        "hito-v2-source-83",
+        "hito-v2-source-84",
+        "hito-v2-source-85"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-v2-source-62"
+      ],
+      "notes": "Vox Obscura. Recompensa: Dead Messenger (nombre inglés). Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
+    },
+    {
+      "id": "avalon",
+      "name": "//NODE.OVRD.AVALON//",
+      "type": "hito",
+      "path": "guias/hitos/avalon.html",
+      "legacyKey": "hito-legacy:avalon",
+      "legacyFieldKey": "hito-legacy-field:avalon",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-v2-source-61",
+        "hito-v2-source-62",
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-v2-source-62"
+      ],
+      "notes": "Avalon. Recompensa: Vexcalibur. Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
+    },
+    {
+      "id": "ofrenda",
+      "name": "Ofrenda (trilogía)",
+      "type": "hito",
+      "path": "guias/hitos/ofrenda.html",
+      "legacyKey": "hito-legacy:ofrenda",
+      "legacyFieldKey": "hito-legacy-field:ofrenda",
+      "legacyMode": "none",
+      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-06",
+      "sourceIds": [
+        "hito-source-40",
+        "hito-v2-source-61",
+        "hito-v2-source-62",
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ],
+      "preparationSourceIds": [
+        "hito-source-40",
+        "hito-v2-source-62",
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92"
+      ],
+      "notes": "Oblation: Bloodline / Soulfed / Immolation. Recompensa: Cull’s Shadow (nombre inglés). Cadena oculta de la Luna; la primera misión requiere desbloqueo con un Arma del Dolor. Las tres partes se agrupan en esta guía. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
     }
   ],
   "encounters": [
@@ -480,6 +684,198 @@
       "order": 2,
       "title": "Jefe y salida",
       "subtitle": "Jefe y salida",
+      "flow": []
+    },
+    {
+      "id": "despersonalizacion:e0",
+      "activityId": "despersonalizacion",
+      "order": 0,
+      "title": "Entrada y Vrhiisk",
+      "subtitle": "Entrada y Vrhiisk",
+      "flow": []
+    },
+    {
+      "id": "despersonalizacion:e1",
+      "activityId": "despersonalizacion",
+      "order": 1,
+      "title": "Runas y tránsito",
+      "subtitle": "Runas y tránsito",
+      "flow": []
+    },
+    {
+      "id": "despersonalizacion:e2",
+      "activityId": "despersonalizacion",
+      "order": 2,
+      "title": "Xir-Kuur y salida",
+      "subtitle": "Xir-Kuur y salida",
+      "flow": []
+    },
+    {
+      "id": "caida-del-kell:e0",
+      "activityId": "caida-del-kell",
+      "order": 0,
+      "title": "Fortaleza y espejos",
+      "subtitle": "Fortaleza y espejos",
+      "flow": []
+    },
+    {
+      "id": "caida-del-kell:e1",
+      "activityId": "caida-del-kell",
+      "order": 1,
+      "title": "Encuentros",
+      "subtitle": "Encuentros",
+      "flow": []
+    },
+    {
+      "id": "caida-del-kell:e2",
+      "activityId": "caida-del-kell",
+      "order": 2,
+      "title": "Trono",
+      "subtitle": "Trono",
+      "flow": []
+    },
+    {
+      "id": "heliostato:e0",
+      "activityId": "heliostato",
+      "order": 0,
+      "title": "Acceso",
+      "subtitle": "Acceso",
+      "flow": []
+    },
+    {
+      "id": "heliostato:e1",
+      "activityId": "heliostato",
+      "order": 1,
+      "title": "Mecanismos",
+      "subtitle": "Mecanismos",
+      "flow": []
+    },
+    {
+      "id": "heliostato:e2",
+      "activityId": "heliostato",
+      "order": 2,
+      "title": "Jefe",
+      "subtitle": "Jefe",
+      "flow": []
+    },
+    {
+      "id": "bis:e0",
+      "activityId": "bis",
+      "order": 0,
+      "title": "Conexión",
+      "subtitle": "Conexión",
+      "flow": []
+    },
+    {
+      "id": "bis:e1",
+      "activityId": "bis",
+      "order": 1,
+      "title": "Portales y combate",
+      "subtitle": "Portales y combate",
+      "flow": []
+    },
+    {
+      "id": "bis:e2",
+      "activityId": "bis",
+      "order": 2,
+      "title": "Mente coral",
+      "subtitle": "Mente coral",
+      "flow": []
+    },
+    {
+      "id": "estrellas-errantes:e0",
+      "activityId": "estrellas-errantes",
+      "order": 0,
+      "title": "Jardín y símbolos",
+      "subtitle": "Jardín y símbolos",
+      "flow": []
+    },
+    {
+      "id": "estrellas-errantes:e1",
+      "activityId": "estrellas-errantes",
+      "order": 1,
+      "title": "Niebla",
+      "subtitle": "Niebla",
+      "flow": []
+    },
+    {
+      "id": "estrellas-errantes:e2",
+      "activityId": "estrellas-errantes",
+      "order": 2,
+      "title": "Akardon",
+      "subtitle": "Akardon",
+      "flow": []
+    },
+    {
+      "id": "vox-obscura:e0",
+      "activityId": "vox-obscura",
+      "order": 0,
+      "title": "Aeródromo",
+      "subtitle": "Aeródromo",
+      "flow": []
+    },
+    {
+      "id": "vox-obscura:e1",
+      "activityId": "vox-obscura",
+      "order": 1,
+      "title": "Búnker y Qabix",
+      "subtitle": "Búnker y Qabix",
+      "flow": []
+    },
+    {
+      "id": "avalon:e0",
+      "activityId": "avalon",
+      "order": 0,
+      "title": "Red vex",
+      "subtitle": "Red vex",
+      "flow": []
+    },
+    {
+      "id": "avalon:e1",
+      "activityId": "avalon",
+      "order": 1,
+      "title": "Datos corruptos",
+      "subtitle": "Datos corruptos",
+      "flow": []
+    },
+    {
+      "id": "avalon:e2",
+      "activityId": "avalon",
+      "order": 2,
+      "title": "Brakion",
+      "subtitle": "Brakion",
+      "flow": []
+    },
+    {
+      "id": "ofrenda:e0",
+      "activityId": "ofrenda",
+      "order": 0,
+      "title": "Desbloqueo lunar",
+      "subtitle": "Desbloqueo lunar",
+      "flow": []
+    },
+    {
+      "id": "ofrenda:e1",
+      "activityId": "ofrenda",
+      "order": 1,
+      "title": "I · Bloodline",
+      "subtitle": "I · Bloodline",
+      "flow": []
+    },
+    {
+      "id": "ofrenda:e2",
+      "activityId": "ofrenda",
+      "order": 2,
+      "title": "II · Soulfed",
+      "subtitle": "II · Soulfed",
+      "flow": []
+    },
+    {
+      "id": "ofrenda:e3",
+      "activityId": "ofrenda",
+      "order": 3,
+      "title": "III · Immolation",
+      "subtitle": "III · Immolation",
       "flow": []
     }
   ],
@@ -5418,6 +5814,3383 @@
         "hito-source-59",
         "hito-source-60"
       ]
+    },
+    {
+      "id": "despersonalizacion:ojos",
+      "activityId": "despersonalizacion",
+      "encounterId": "despersonalizacion:e0",
+      "order": 0,
+      "legacyId": "ojos",
+      "title": "Cruzar el Acorazado",
+      "objective": "Busquen cobertura cuando suba el indicador. Limpien el corredor.",
+      "context": "Eviten la mirada de los ojos flotantes: acumula terror.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Busquen cobertura cuando suba el indicador",
+          "legacyKey": "ojos-0"
+        },
+        {
+          "id": "a1",
+          "text": "Limpien el corredor",
+          "legacyKey": "ojos-1"
+        },
+        {
+          "id": "a2",
+          "text": "Derroten al subyugador que bloquea el portal",
+          "legacyKey": "ojos-2"
+        }
+      ],
+      "look": "Ojos e indicador de terror",
+      "success": "Portal abierto",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Derealize",
+          "Despersonalización"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64",
+        "hito-v2-source-65",
+        "hito-v2-source-66"
+      ]
+    },
+    {
+      "id": "despersonalizacion:vrhiisk",
+      "activityId": "despersonalizacion",
+      "encounterId": "despersonalizacion:e0",
+      "order": 1,
+      "legacyId": "vrhiisk",
+      "title": "Romper la inmunidad de Vrhiisk",
+      "objective": "Eliminen los ogros. Recojan una reliquia y cárguenla con bajas.",
+      "context": "Al protegerse el jefe, los ogros entregan reliquias necesarias para quitarle el escudo.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Eliminen los ogros",
+          "legacyKey": "vrhiisk-0"
+        },
+        {
+          "id": "a1",
+          "text": "Recojan una reliquia y cárguenla con bajas",
+          "legacyKey": "vrhiisk-1"
+        },
+        {
+          "id": "a2",
+          "text": "Deposítenla en la corrupción indicada",
+          "legacyKey": "vrhiisk-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan con la segunda y terminen al jefe",
+          "legacyKey": "vrhiisk-3"
+        }
+      ],
+      "look": "Orbes poseídos y corrupción",
+      "success": "Vrhiisk derrotado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Derealize",
+          "Despersonalización"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64",
+        "hito-v2-source-65",
+        "hito-v2-source-66"
+      ]
+    },
+    {
+      "id": "despersonalizacion:runas",
+      "activityId": "despersonalizacion",
+      "encounterId": "despersonalizacion:e1",
+      "order": 2,
+      "legacyId": "runas",
+      "title": "Resolver No Escape",
+      "objective": "Anoten las cuatro runas de izquierda a derecha. Párense en la placa.",
+      "context": "La secuencia de cuatro runas de la pared determina el orden. La placa revela una runa y una flecha.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Anoten las cuatro runas de izquierda a derecha",
+          "legacyKey": "runas-0"
+        },
+        {
+          "id": "a1",
+          "text": "Párense en la placa",
+          "legacyKey": "runas-1"
+        },
+        {
+          "id": "a2",
+          "text": "Si la runa coincide con la siguiente, salgan en dirección de la flecha",
+          "legacyKey": "runas-2"
+        },
+        {
+          "id": "a3",
+          "text": "Si no coincide, permanezcan en la placa hasta el traslado",
+          "legacyKey": "runas-3"
+        },
+        {
+          "id": "a4",
+          "text": "Repitan las cuatro",
+          "legacyKey": "runas-4"
+        }
+      ],
+      "look": "Placa circular, runa frontal y flecha",
+      "success": "Encierro disuelto",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Derealize",
+          "Despersonalización"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64",
+        "hito-v2-source-65",
+        "hito-v2-source-66"
+      ]
+    },
+    {
+      "id": "despersonalizacion:cristales",
+      "activityId": "despersonalizacion",
+      "encounterId": "despersonalizacion:e1",
+      "order": 3,
+      "legacyId": "cristales",
+      "title": "Cruzar pistones y cristales",
+      "objective": "Esperen los huecos de los pistones. Localicen cristales a ambos lados del abismo.",
+      "context": "Los pistones bloquean pasos y tres cristales mantienen el campo de fuerza.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Esperen los huecos de los pistones",
+          "legacyKey": "cristales-0"
+        },
+        {
+          "id": "a1",
+          "text": "Localicen cristales a ambos lados del abismo",
+          "legacyKey": "cristales-1"
+        },
+        {
+          "id": "a2",
+          "text": "Destruyan los tres",
+          "legacyKey": "cristales-2"
+        }
+      ],
+      "look": "Cristales de Colmena y campo de fuerza",
+      "success": "Barrera desactivada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Derealize",
+          "Despersonalización"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64",
+        "hito-v2-source-65",
+        "hito-v2-source-66"
+      ]
+    },
+    {
+      "id": "despersonalizacion:xir",
+      "activityId": "despersonalizacion",
+      "encounterId": "despersonalizacion:e2",
+      "order": 4,
+      "legacyId": "xir",
+      "title": "Alternar realidades",
+      "objective": "Recojan el arma del altar si aparece. Dañen al caballero material.",
+      "context": "La copia material del caballero es vulnerable; las corrupciones permiten regresar del plano poseído.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Recojan el arma del altar si aparece",
+          "legacyKey": "xir-0"
+        },
+        {
+          "id": "a1",
+          "text": "Dañen al caballero material",
+          "legacyKey": "xir-1"
+        },
+        {
+          "id": "a2",
+          "text": "Al cambiar de plano rompan las corrupciones",
+          "legacyKey": "xir-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan evitando la energía del suelo",
+          "legacyKey": "xir-3"
+        }
+      ],
+      "look": "Caballero material y copia etérea",
+      "success": "Versión vulnerable derrotada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Derealize",
+          "Despersonalización"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64",
+        "hito-v2-source-65",
+        "hito-v2-source-66"
+      ]
+    },
+    {
+      "id": "despersonalizacion:escape",
+      "activityId": "despersonalizacion",
+      "encounterId": "despersonalizacion:e2",
+      "order": 5,
+      "legacyId": "escape",
+      "title": "Sellar la salida",
+      "objective": "Sigan el objetivo de escape. Reúnanse sobre la placa de la puerta.",
+      "context": "La secuencia final puede exigir escapar de la forma colosal, no combatirla.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Sigan el objetivo de escape",
+          "legacyKey": "escape-0"
+        },
+        {
+          "id": "a1",
+          "text": "Reúnanse sobre la placa de la puerta",
+          "legacyKey": "escape-1"
+        },
+        {
+          "id": "a2",
+          "text": "Confirmen compleción y recompensa",
+          "legacyKey": "escape-2"
+        }
+      ],
+      "look": "Placa de salida y puerta",
+      "success": "Misión registrada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Derealize",
+          "Despersonalización"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64",
+        "hito-v2-source-65",
+        "hito-v2-source-66"
+      ]
+    },
+    {
+      "id": "caida-del-kell:araskes",
+      "activityId": "caida-del-kell",
+      "encounterId": "caida-del-kell:e0",
+      "order": 0,
+      "legacyId": "araskes",
+      "title": "Ahuyentar a Araskes",
+      "objective": "Recorran las cornisas. Dañen a Araskes cuando se detenga.",
+      "context": "La jefa cambia de posición a medida que recibe daño.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Recorran las cornisas",
+          "legacyKey": "araskes-0"
+        },
+        {
+          "id": "a1",
+          "text": "Dañen a Araskes cuando se detenga",
+          "legacyKey": "araskes-1"
+        },
+        {
+          "id": "a2",
+          "text": "Comprueben el portón",
+          "legacyKey": "araskes-2"
+        }
+      ],
+      "look": "Jefa móvil y portón",
+      "success": "Fortaleza abierta",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Kell’s Fall",
+          "La caída del kell"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ]
+    },
+    {
+      "id": "caida-del-kell:espejos",
+      "activityId": "caida-del-kell",
+      "encounterId": "caida-del-kell:e0",
+      "order": 1,
+      "legacyId": "espejos",
+      "title": "Atravesar los espejos",
+      "objective": "Enciendan el brasero de acceso. Cruzen por el espejo.",
+      "context": "Arcos agrietados comunican el plano material y el alternativo. La refracción tiene límite de tiempo.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Enciendan el brasero de acceso",
+          "legacyKey": "espejos-0"
+        },
+        {
+          "id": "a1",
+          "text": "Cruzen por el espejo",
+          "legacyKey": "espejos-1"
+        },
+        {
+          "id": "a2",
+          "text": "Enciendan los braseros que falten",
+          "legacyKey": "espejos-2"
+        },
+        {
+          "id": "a3",
+          "text": "Regresen antes del fin del efecto",
+          "legacyKey": "espejos-3"
+        }
+      ],
+      "look": "Arco reflectante, braseros y temporizador",
+      "success": "Puerta siguiente abierta",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Kell’s Fall",
+          "La caída del kell"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ]
+    },
+    {
+      "id": "caida-del-kell:kaniks",
+      "activityId": "caida-del-kell",
+      "encounterId": "caida-del-kell:e1",
+      "order": 2,
+      "legacyId": "kaniks",
+      "title": "Kaniks: acumular esencia",
+      "objective": "Cruzen al espejo. Eliminen portadores de esencia hasta diez acumulaciones.",
+      "context": "Diez acumulaciones de esencia en el plano alternativo permiten quitar inmunidades en el material.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Cruzen al espejo",
+          "legacyKey": "kaniks-0"
+        },
+        {
+          "id": "a1",
+          "text": "Eliminen portadores de esencia hasta diez acumulaciones",
+          "legacyKey": "kaniks-1"
+        },
+        {
+          "id": "a2",
+          "text": "Regresen",
+          "legacyKey": "kaniks-2"
+        },
+        {
+          "id": "a3",
+          "text": "Quiten escudos a los dos guardianes del foso",
+          "legacyKey": "kaniks-3"
+        },
+        {
+          "id": "a4",
+          "text": "Venzan a Kaniks",
+          "legacyKey": "kaniks-4"
+        }
+      ],
+      "look": "Contador de esencia y guardianes protegidos",
+      "success": "Foso superado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Kell’s Fall",
+          "La caída del kell"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ]
+    },
+    {
+      "id": "caida-del-kell:hiraks",
+      "activityId": "caida-del-kell",
+      "encounterId": "caida-del-kell:e1",
+      "order": 3,
+      "legacyId": "hiraks",
+      "title": "Hiraks: tres braseros",
+      "objective": "Dañen mientras sea vulnerable. Enciendan el brasero material.",
+      "context": "El jefe se protege entre fases; hay braseros en ambos planos.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Dañen mientras sea vulnerable",
+          "legacyKey": "hiraks-0"
+        },
+        {
+          "id": "a1",
+          "text": "Enciendan el brasero material",
+          "legacyKey": "hiraks-1"
+        },
+        {
+          "id": "a2",
+          "text": "Activen los dos del espejo",
+          "legacyKey": "hiraks-2"
+        },
+        {
+          "id": "a3",
+          "text": "Regresen antes de agotar refracción",
+          "legacyKey": "hiraks-3"
+        },
+        {
+          "id": "a4",
+          "text": "Repitan",
+          "legacyKey": "hiraks-4"
+        }
+      ],
+      "look": "Braseros apagados y espejo",
+      "success": "Hiraks derrotado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Kell’s Fall",
+          "La caída del kell"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ]
+    },
+    {
+      "id": "caida-del-kell:escalera",
+      "activityId": "caida-del-kell",
+      "encounterId": "caida-del-kell:e1",
+      "order": 4,
+      "legacyId": "escalera",
+      "title": "Volver a enfrentar a Araskes",
+      "objective": "Suban la escalera. Dañen en cada posición.",
+      "context": "La jefa bloquea distintas posiciones al subir.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Suban la escalera",
+          "legacyKey": "escalera-0"
+        },
+        {
+          "id": "a1",
+          "text": "Dañen en cada posición",
+          "legacyKey": "escalera-1"
+        },
+        {
+          "id": "a2",
+          "text": "Limpien explosivos y continúen",
+          "legacyKey": "escalera-2"
+        }
+      ],
+      "look": "Escalera y jefa",
+      "success": "Salón del trono alcanzado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Kell’s Fall",
+          "La caída del kell"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ]
+    },
+    {
+      "id": "caida-del-kell:trono",
+      "activityId": "caida-del-kell",
+      "encounterId": "caida-del-kell:e2",
+      "order": 5,
+      "legacyId": "trono",
+      "title": "Evitar la descarga de Fikrul",
+      "objective": "Limpien tótems de inmunidad. Crucen el espejo al comenzar la descarga.",
+      "context": "Cuando cargue el bastón, el espejo ofrece refugio y permite reunir esencia.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Limpien tótems de inmunidad",
+          "legacyKey": "trono-0"
+        },
+        {
+          "id": "a1",
+          "text": "Crucen el espejo al comenzar la descarga",
+          "legacyKey": "trono-1"
+        },
+        {
+          "id": "a2",
+          "text": "Reúnan diez acumulaciones",
+          "legacyKey": "trono-2"
+        },
+        {
+          "id": "a3",
+          "text": "Regresen para quitar inmunidad",
+          "legacyKey": "trono-3"
+        }
+      ],
+      "look": "Bastón, espejo y contador",
+      "success": "Ventana de daño",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Kell’s Fall",
+          "La caída del kell"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ]
+    },
+    {
+      "id": "caida-del-kell:final",
+      "activityId": "caida-del-kell",
+      "encounterId": "caida-del-kell:e2",
+      "order": 6,
+      "legacyId": "final",
+      "title": "Terminar la variante",
+      "objective": "Identifiquen el jefe indicado. Completen la mecánica de inmunidad.",
+      "context": "Reflection, Distortion y Diffraction tienen diferentes finales; en Diffraction puede ser necesario disparar al espejo para aturdir a Fikrul.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Identifiquen el jefe indicado",
+          "legacyKey": "final-0"
+        },
+        {
+          "id": "a1",
+          "text": "Completen la mecánica de inmunidad",
+          "legacyKey": "final-1"
+        },
+        {
+          "id": "a2",
+          "text": "Dañen durante la ventana",
+          "legacyKey": "final-2"
+        },
+        {
+          "id": "a3",
+          "text": "Recojan el botín",
+          "legacyKey": "final-3"
+        }
+      ],
+      "look": "Jefe vulnerable y objetivo",
+      "success": "Misión completada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Kell’s Fall",
+          "La caída del kell"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ]
+    },
+    {
+      "id": "heliostato:decima",
+      "activityId": "heliostato",
+      "encounterId": "heliostato:e0",
+      "order": 0,
+      "legacyId": "decima",
+      "title": "Conseguir Protección psiónica",
+      "objective": "Interactúen en el círculo blanco. Reciban la protección.",
+      "context": "Decima brinda protección contra radiación en los círculos de llamada.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Interactúen en el círculo blanco",
+          "legacyKey": "decima-0"
+        },
+        {
+          "id": "a1",
+          "text": "Reciban la protección",
+          "legacyKey": "decima-1"
+        },
+        {
+          "id": "a2",
+          "text": "Avancen al próximo refugio",
+          "legacyKey": "decima-2"
+        },
+        {
+          "id": "a3",
+          "text": "Renueven antes de agotar el tiempo",
+          "legacyKey": "decima-3"
+        }
+      ],
+      "look": "Círculo blanco, burbuja y temporizador",
+      "success": "Ambos llegan al refugio",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Heliostat",
+          "Heliostato"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ]
+    },
+    {
+      "id": "heliostato:nodos",
+      "activityId": "heliostato",
+      "encounterId": "heliostato:e0",
+      "order": 1,
+      "legacyId": "nodos",
+      "title": "Abrir el búnker",
+      "objective": "Revisen las habitaciones conectadas. Destruyan cuatro nodos.",
+      "context": "Cuatro nodos de seguridad bloquean el paso.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Revisen las habitaciones conectadas",
+          "legacyKey": "nodos-0"
+        },
+        {
+          "id": "a1",
+          "text": "Destruyan cuatro nodos",
+          "legacyKey": "nodos-1"
+        },
+        {
+          "id": "a2",
+          "text": "Sigan al ascensor",
+          "legacyKey": "nodos-2"
+        }
+      ],
+      "look": "Nodos luminosos",
+      "success": "Acceso abierto",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Heliostat",
+          "Heliostato"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ]
+    },
+    {
+      "id": "heliostato:ascensor",
+      "activityId": "heliostato",
+      "encounterId": "heliostato:e1",
+      "order": 2,
+      "legacyId": "ascensor",
+      "title": "Descender entre barreras",
+      "objective": "Lean los símbolos visibles. Identifiquen los nodos correspondientes.",
+      "context": "Los nodos vex desactivan temporalmente barreras eléctricas.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Lean los símbolos visibles",
+          "legacyKey": "ascensor-0"
+        },
+        {
+          "id": "a1",
+          "text": "Identifiquen los nodos correspondientes",
+          "legacyKey": "ascensor-1"
+        },
+        {
+          "id": "a2",
+          "text": "Disparen en orden y crucen",
+          "legacyKey": "ascensor-2"
+        }
+      ],
+      "look": "Símbolos y nodos brillantes",
+      "success": "Nivel inferior alcanzado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Heliostat",
+          "Heliostato"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ]
+    },
+    {
+      "id": "heliostato:quicksilver",
+      "activityId": "heliostato",
+      "encounterId": "heliostato:e1",
+      "order": 3,
+      "legacyId": "quicksilver",
+      "title": "Retirar bloqueos con Thysaeuc",
+      "objective": "Derroten portadores de radiolaria. Comprueben la carga.",
+      "context": "La psión necesita radiolaria de minotauros para despejar obstáculos.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Derroten portadores de radiolaria",
+          "legacyKey": "quicksilver-0"
+        },
+        {
+          "id": "a1",
+          "text": "Comprueben la carga",
+          "legacyKey": "quicksilver-1"
+        },
+        {
+          "id": "a2",
+          "text": "Invoquen a Thysaeuc",
+          "legacyKey": "quicksilver-2"
+        },
+        {
+          "id": "a3",
+          "text": "Avancen por puertas de luz blanca o azul",
+          "legacyKey": "quicksilver-3"
+        }
+      ],
+      "look": "Carga y puertas iluminadas",
+      "success": "Obstáculo retirado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Heliostat",
+          "Heliostato"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ]
+    },
+    {
+      "id": "heliostato:nuajes",
+      "activityId": "heliostato",
+      "encounterId": "heliostato:e1",
+      "order": 4,
+      "legacyId": "nuajes",
+      "title": "Resolver observación central",
+      "objective": "Identifiquen monitores de referencia. Comparen símbolos de los tres edificios.",
+      "context": "Nuajes activa terminales de acuerdo con los símbolos de las pantallas.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Identifiquen monitores de referencia",
+          "legacyKey": "nuajes-0"
+        },
+        {
+          "id": "a1",
+          "text": "Comparen símbolos de los tres edificios",
+          "legacyKey": "nuajes-1"
+        },
+        {
+          "id": "a2",
+          "text": "Soliciten hackeo de las terminales correctas",
+          "legacyKey": "nuajes-2"
+        }
+      ],
+      "look": "Pantallas y terminales",
+      "success": "Siguiente objetivo habilitado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Heliostat",
+          "Heliostato"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ]
+    },
+    {
+      "id": "heliostato:gravlift",
+      "activityId": "heliostato",
+      "encounterId": "heliostato:e1",
+      "order": 5,
+      "legacyId": "gravlift",
+      "title": "Alcanzar el control del satélite",
+      "objective": "Busquen el próximo apoyo y refugio. Renueven protección.",
+      "context": "El recorrido combina radiación, agua letal y plataformas.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Busquen el próximo apoyo y refugio",
+          "legacyKey": "gravlift-0"
+        },
+        {
+          "id": "a1",
+          "text": "Renueven protección",
+          "legacyKey": "gravlift-1"
+        },
+        {
+          "id": "a2",
+          "text": "Crucen de a uno",
+          "legacyKey": "gravlift-2"
+        },
+        {
+          "id": "a3",
+          "text": "Accionen el elevador indicado",
+          "legacyKey": "gravlift-3"
+        }
+      ],
+      "look": "Plataformas y refugios",
+      "success": "Arena alcanzada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Heliostat",
+          "Heliostato"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ]
+    },
+    {
+      "id": "heliostato:valus",
+      "activityId": "heliostato",
+      "encounterId": "heliostato:e2",
+      "order": 6,
+      "legacyId": "valus",
+      "title": "Derrotar al Valus Thuun",
+      "objective": "Dañen al jefe. Eliminen la wyvern al aparecer.",
+      "context": "Cuando sea inmune, una wyvern mantiene atrapados a los psiónicos aliados.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Dañen al jefe",
+          "legacyKey": "valus-0"
+        },
+        {
+          "id": "a1",
+          "text": "Eliminen la wyvern al aparecer",
+          "legacyKey": "valus-1"
+        },
+        {
+          "id": "a2",
+          "text": "Confirmen la liberación de aliados",
+          "legacyKey": "valus-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan",
+          "legacyKey": "valus-3"
+        }
+      ],
+      "look": "Wyvern y escudo",
+      "success": "Valus derrotado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Heliostat",
+          "Heliostato"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ]
+    },
+    {
+      "id": "heliostato:satellite",
+      "activityId": "heliostato",
+      "encounterId": "heliostato:e2",
+      "order": 7,
+      "legacyId": "satellite",
+      "title": "Detener el lanzamiento",
+      "objective": "Interactúen en el círculo central. Disparen al satélite.",
+      "context": "La muerte del jefe no completa por sí sola el objetivo.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Interactúen en el círculo central",
+          "legacyKey": "satellite-0"
+        },
+        {
+          "id": "a1",
+          "text": "Disparen al satélite",
+          "legacyKey": "satellite-1"
+        },
+        {
+          "id": "a2",
+          "text": "Usen el aviso de interacción final",
+          "legacyKey": "satellite-2"
+        },
+        {
+          "id": "a3",
+          "text": "Comprueben recompensa",
+          "legacyKey": "satellite-3"
+        }
+      ],
+      "look": "Satélite y círculo central",
+      "success": "Misión completada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Heliostat",
+          "Heliostato"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ]
+    },
+    {
+      "id": "bis:entrada",
+      "activityId": "bis",
+      "encounterId": "bis:e0",
+      "order": 0,
+      "legacyId": "entrada",
+      "title": "Descender al núcleo de Nessus",
+      "objective": "Suban la rampa vex lateral. Entren al tubo.",
+      "context": "El paso comienza por estructuras laterales y plataformas móviles.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Suban la rampa vex lateral",
+          "legacyKey": "entrada-0"
+        },
+        {
+          "id": "a1",
+          "text": "Entren al tubo",
+          "legacyKey": "entrada-1"
+        },
+        {
+          "id": "a2",
+          "text": "Sigan las plataformas iluminadas",
+          "legacyKey": "entrada-2"
+        },
+        {
+          "id": "a3",
+          "text": "Bajen por la abertura violeta",
+          "legacyKey": "entrada-3"
+        }
+      ],
+      "look": "Luces azules y abertura violeta",
+      "success": "Sala de módulos alcanzada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Encore",
+          "Bis"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ]
+    },
+    {
+      "id": "bis:puentes",
+      "activityId": "bis",
+      "encounterId": "bis:e0",
+      "order": 1,
+      "legacyId": "puentes",
+      "title": "Activar las tres agujas",
+      "objective": "Muevan verde al centro y activen la primera aguja. Llévenlo al puente lateral y activen la segunda.",
+      "context": "Verde (Conexión) forma puentes; amarillo (Partición) elimina paredes; azul (Acceso) abre portales. Solo se lleva un módulo por persona.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Muevan verde al centro y activen la primera aguja",
+          "legacyKey": "puentes-0"
+        },
+        {
+          "id": "a1",
+          "text": "Llévenlo al puente lateral y activen la segunda",
+          "legacyKey": "puentes-1"
+        },
+        {
+          "id": "a2",
+          "text": "Llévenlo al puente inferior y derroten al portador amarillo",
+          "legacyKey": "puentes-2"
+        },
+        {
+          "id": "a3",
+          "text": "Instalen amarillo para abrir pared y recuperen verde desde el otro lado",
+          "legacyKey": "puentes-3"
+        },
+        {
+          "id": "a4",
+          "text": "Coloquen verde junto al amarillo y activen tercera aguja",
+          "legacyKey": "puentes-4"
+        }
+      ],
+      "look": "Módulos y agujas",
+      "success": "Tres agujas activadas",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Encore",
+          "Bis"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ]
+    },
+    {
+      "id": "bis:muro",
+      "activityId": "bis",
+      "encounterId": "bis:e0",
+      "order": 2,
+      "legacyId": "muro",
+      "title": "Escapar del muro de eliminación",
+      "objective": "Sigan el acceso central hasta el segundo verde. Regresen al puente de entrada.",
+      "context": "El corredor posterior contiene un segundo módulo verde y un muro que persigue.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Sigan el acceso central hasta el segundo verde",
+          "legacyKey": "muro-0"
+        },
+        {
+          "id": "a1",
+          "text": "Regresen al puente de entrada",
+          "legacyKey": "muro-1"
+        },
+        {
+          "id": "a2",
+          "text": "Instalen segundo verde y recuperen el primero",
+          "legacyKey": "muro-2"
+        },
+        {
+          "id": "a3",
+          "text": "Crucen y coloquen el primero en el borde del acantilado",
+          "legacyKey": "muro-3"
+        }
+      ],
+      "look": "Muro, puentes y nodos verdes",
+      "success": "Salida abierta",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Encore",
+          "Bis"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ]
+    },
+    {
+      "id": "bis:portales",
+      "activityId": "bis",
+      "encounterId": "bis:e1",
+      "order": 3,
+      "legacyId": "portales",
+      "title": "Resolver los portales de acceso",
+      "objective": "Tras eliminar la pared amarilla, instalen azul en portal inicial. Limpien arena circular y consigan segundo azul.",
+      "context": "Mantengan siempre un portal de retorno al retirar módulos azules.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Tras eliminar la pared amarilla, instalen azul en portal inicial",
+          "legacyKey": "portales-0"
+        },
+        {
+          "id": "a1",
+          "text": "Limpien arena circular y consigan segundo azul",
+          "legacyKey": "portales-1"
+        },
+        {
+          "id": "a2",
+          "text": "Abran portal derecho para mantener retorno y recuperen el primero",
+          "legacyKey": "portales-2"
+        },
+        {
+          "id": "a3",
+          "text": "Instalen primer azul en portal de pared",
+          "legacyKey": "portales-3"
+        },
+        {
+          "id": "a4",
+          "text": "Trasladen verde por ese portal a su nodo",
+          "legacyKey": "portales-4"
+        },
+        {
+          "id": "a5",
+          "text": "Recuperen segundo azul e instálenlo sobre el nuevo puente",
+          "legacyKey": "portales-5"
+        }
+      ],
+      "look": "Arena circular, puentes y portales",
+      "success": "Portal al combate doble",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Encore",
+          "Bis"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ]
+    },
+    {
+      "id": "bis:duo",
+      "activityId": "bis",
+      "encounterId": "bis:e1",
+      "order": 4,
+      "legacyId": "duo",
+      "title": "Eexonios e Iziira",
+      "objective": "Dañen a Eexonios hasta que se retire. Abran portal con azul.",
+      "context": "Los jefes se alternan y sueltan módulos para perseguirlos.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Dañen a Eexonios hasta que se retire",
+          "legacyKey": "duo-0"
+        },
+        {
+          "id": "a1",
+          "text": "Abran portal con azul",
+          "legacyKey": "duo-1"
+        },
+        {
+          "id": "a2",
+          "text": "Rompan hombros de Iziira y dañen el pecho",
+          "legacyKey": "duo-2"
+        },
+        {
+          "id": "a3",
+          "text": "Usen el siguiente azul",
+          "legacyKey": "duo-3"
+        },
+        {
+          "id": "a4",
+          "text": "Cuando coincidan prioricen Eexonios y después Iziira",
+          "legacyKey": "duo-4"
+        }
+      ],
+      "look": "Subyugador y atormentador",
+      "success": "Ambos jefes derrotados",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Encore",
+          "Bis"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ]
+    },
+    {
+      "id": "bis:selva",
+      "activityId": "bis",
+      "encounterId": "bis:e1",
+      "order": 5,
+      "legacyId": "selva",
+      "title": "Cruzar la selva",
+      "objective": "Limpien vex mayores. Localicen cascadas.",
+      "context": "Las cascadas gemelas indican la ruta de ascenso.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Limpien vex mayores",
+          "legacyKey": "selva-0"
+        },
+        {
+          "id": "a1",
+          "text": "Localicen cascadas",
+          "legacyKey": "selva-1"
+        },
+        {
+          "id": "a2",
+          "text": "Suban las losas de roca",
+          "legacyKey": "selva-2"
+        }
+      ],
+      "look": "Cascadas y losas",
+      "success": "Arena final alcanzada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Encore",
+          "Bis"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ]
+    },
+    {
+      "id": "bis:parodos",
+      "activityId": "bis",
+      "encounterId": "bis:e2",
+      "order": 6,
+      "legacyId": "parodos",
+      "title": "Abrir daño a Parodos",
+      "objective": "Derroten portador verde. Depositen en el nodo central.",
+      "context": "La hidra se protege y cambia de lado; los módulos verdes habilitan puentes y mecanismos de exposición.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Derroten portador verde",
+          "legacyKey": "parodos-0"
+        },
+        {
+          "id": "a1",
+          "text": "Depositen en el nodo central",
+          "legacyKey": "parodos-1"
+        },
+        {
+          "id": "a2",
+          "text": "Activen placa y destruyan el punto débil expuesto",
+          "legacyKey": "parodos-2"
+        },
+        {
+          "id": "a3",
+          "text": "Dañen a la hidra",
+          "legacyKey": "parodos-3"
+        },
+        {
+          "id": "a4",
+          "text": "Repitan en el lado al que se mueva",
+          "legacyKey": "parodos-4"
+        }
+      ],
+      "look": "Hidra, placa y punto débil",
+      "success": "Salud del jefe reducida",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Encore",
+          "Bis"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ]
+    },
+    {
+      "id": "bis:paredes",
+      "activityId": "bis",
+      "encounterId": "bis:e2",
+      "order": 7,
+      "legacyId": "paredes",
+      "title": "Reabrir la arena dividida",
+      "objective": "Eliminen portadores azules. Abran portal requerido.",
+      "context": "Los módulos azules permiten atravesar las divisiones de la arena.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Eliminen portadores azules",
+          "legacyKey": "paredes-0"
+        },
+        {
+          "id": "a1",
+          "text": "Abran portal requerido",
+          "legacyKey": "paredes-1"
+        },
+        {
+          "id": "a2",
+          "text": "Reúnanse",
+          "legacyKey": "paredes-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan la mecánica verde hasta vencer",
+          "legacyKey": "paredes-3"
+        },
+        {
+          "id": "a4",
+          "text": "Recojan cofre",
+          "legacyKey": "paredes-4"
+        }
+      ],
+      "look": "Paredes y portales",
+      "success": "Misión completada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Encore",
+          "Bis"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ]
+    },
+    {
+      "id": "estrellas-errantes:ramas",
+      "activityId": "estrellas-errantes",
+      "encounterId": "estrellas-errantes:e0",
+      "order": 0,
+      "legacyId": "ramas",
+      "title": "Cruzar el Jardín Negro",
+      "objective": "Sigan ramas con musgo. Disparen brotes.",
+      "context": "Los brotes ovalados generan apoyos temporales.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Sigan ramas con musgo",
+          "legacyKey": "ramas-0"
+        },
+        {
+          "id": "a1",
+          "text": "Disparen brotes",
+          "legacyKey": "ramas-1"
+        },
+        {
+          "id": "a2",
+          "text": "Crucen antes de que desaparezcan los apoyos",
+          "legacyKey": "ramas-2"
+        }
+      ],
+      "look": "Brotes y plataformas",
+      "success": "Primera barrera alcanzada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Starcrossed",
+          "Estrellas errantes"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ]
+    },
+    {
+      "id": "estrellas-errantes:azul",
+      "activityId": "estrellas-errantes",
+      "encounterId": "estrellas-errantes:e0",
+      "order": 1,
+      "legacyId": "azul",
+      "title": "Leer símbolos con el efecto azul",
+      "objective": "Pisen flor azul. Comparen símbolo de puerta con enemigo.",
+      "context": "El efecto de la flor azul permite ver símbolos y dañar falanges protegidas.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Pisen flor azul",
+          "legacyKey": "azul-0"
+        },
+        {
+          "id": "a1",
+          "text": "Comparen símbolo de puerta con enemigo",
+          "legacyKey": "azul-1"
+        },
+        {
+          "id": "a2",
+          "text": "Derroten solo la falange correspondiente",
+          "legacyKey": "azul-2"
+        }
+      ],
+      "look": "Círculo azul y símbolo",
+      "success": "Barrera abierta",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Starcrossed",
+          "Estrellas errantes"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ]
+    },
+    {
+      "id": "estrellas-errantes:tres",
+      "activityId": "estrellas-errantes",
+      "encounterId": "estrellas-errantes:e0",
+      "order": 2,
+      "legacyId": "tres",
+      "title": "Abrir la puerta de tres símbolos",
+      "objective": "Anoten los símbolos de arriba abajo. Renueven azul.",
+      "context": "El panel de la puerta indica la secuencia, no la posición de los enemigos.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Anoten los símbolos de arriba abajo",
+          "legacyKey": "tres-0"
+        },
+        {
+          "id": "a1",
+          "text": "Renueven azul",
+          "legacyKey": "tres-1"
+        },
+        {
+          "id": "a2",
+          "text": "Eliminen falanges en orden",
+          "legacyKey": "tres-2"
+        }
+      ],
+      "look": "Tres símbolos de puerta",
+      "success": "Puerta abierta",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Starcrossed",
+          "Estrellas errantes"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ]
+    },
+    {
+      "id": "estrellas-errantes:naranja",
+      "activityId": "estrellas-errantes",
+      "encounterId": "estrellas-errantes:e1",
+      "order": 3,
+      "legacyId": "naranja",
+      "title": "Cruzar la niebla naranja",
+      "objective": "Pisen flor naranja. Comprueben temporizador.",
+      "context": "El segundo efecto protege del daño ambiental.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Pisen flor naranja",
+          "legacyKey": "naranja-0"
+        },
+        {
+          "id": "a1",
+          "text": "Comprueben temporizador",
+          "legacyKey": "naranja-1"
+        },
+        {
+          "id": "a2",
+          "text": "Crucen hacia el próximo mecanismo",
+          "legacyKey": "naranja-2"
+        }
+      ],
+      "look": "Flor naranja y neblina",
+      "success": "Zona atravesada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Starcrossed",
+          "Estrellas errantes"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ]
+    },
+    {
+      "id": "estrellas-errantes:transito",
+      "activityId": "estrellas-errantes",
+      "encounterId": "estrellas-errantes:e1",
+      "order": 4,
+      "legacyId": "transito",
+      "title": "Activar tres estaciones",
+      "objective": "Mantengan efecto naranja. Derroten la wyvern de una estación.",
+      "context": "Cada estación requiere limpiar una wyvern y activar el mecanismo.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Mantengan efecto naranja",
+          "legacyKey": "transito-0"
+        },
+        {
+          "id": "a1",
+          "text": "Derroten la wyvern de una estación",
+          "legacyKey": "transito-1"
+        },
+        {
+          "id": "a2",
+          "text": "Activen la estación",
+          "legacyKey": "transito-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan tres veces",
+          "legacyKey": "transito-3"
+        }
+      ],
+      "look": "Estaciones y wyverns",
+      "success": "Transporte habilitado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Starcrossed",
+          "Estrellas errantes"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ]
+    },
+    {
+      "id": "estrellas-errantes:combinado",
+      "activityId": "estrellas-errantes",
+      "encounterId": "estrellas-errantes:e1",
+      "order": 5,
+      "legacyId": "combinado",
+      "title": "Combinar azul y naranja",
+      "objective": "Pisen ambos círculos. Comprueben efecto combinado.",
+      "context": "Los dos efectos juntos permiten cruzar niebla y dañar falanges; se renuevan en cualquiera de las flores.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Pisen ambos círculos",
+          "legacyKey": "combinado-0"
+        },
+        {
+          "id": "a1",
+          "text": "Comprueben efecto combinado",
+          "legacyKey": "combinado-1"
+        },
+        {
+          "id": "a2",
+          "text": "Derroten tres falanges según el orden",
+          "legacyKey": "combinado-2"
+        },
+        {
+          "id": "a3",
+          "text": "Renueven antes de entrar al jefe",
+          "legacyKey": "combinado-3"
+        }
+      ],
+      "look": "Flores azul y naranja",
+      "success": "Barrera retirada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Starcrossed",
+          "Estrellas errantes"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ]
+    },
+    {
+      "id": "estrellas-errantes:akardon",
+      "activityId": "estrellas-errantes",
+      "encounterId": "estrellas-errantes:e2",
+      "order": 6,
+      "legacyId": "akardon",
+      "title": "Quitar las defensas de Akardon",
+      "objective": "Mantengan efecto combinado. Eliminen las dos falanges.",
+      "context": "Dos falanges laterales protegen a la hidra; la niebla sigue activa.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Mantengan efecto combinado",
+          "legacyKey": "akardon-0"
+        },
+        {
+          "id": "a1",
+          "text": "Eliminen las dos falanges",
+          "legacyKey": "akardon-1"
+        },
+        {
+          "id": "a2",
+          "text": "Limpien buscadores que encierran",
+          "legacyKey": "akardon-2"
+        },
+        {
+          "id": "a3",
+          "text": "Dañen a Akardon",
+          "legacyKey": "akardon-3"
+        },
+        {
+          "id": "a4",
+          "text": "Renueven y repitan",
+          "legacyKey": "akardon-4"
+        }
+      ],
+      "look": "Hidra, falanges y flores",
+      "success": "Akardon derrotado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Starcrossed",
+          "Estrellas errantes"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ]
+    },
+    {
+      "id": "estrellas-errantes:huevo",
+      "activityId": "estrellas-errantes",
+      "encounterId": "estrellas-errantes:e2",
+      "order": 7,
+      "legacyId": "huevo",
+      "title": "Recuperar huevo y cofre",
+      "objective": "Crucen la nueva abertura. Lleguen al huevo.",
+      "context": "El objetivo final se encuentra más allá de la arena.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Crucen la nueva abertura",
+          "legacyKey": "huevo-0"
+        },
+        {
+          "id": "a1",
+          "text": "Lleguen al huevo",
+          "legacyKey": "huevo-1"
+        },
+        {
+          "id": "a2",
+          "text": "Recojan recompensa",
+          "legacyKey": "huevo-2"
+        }
+      ],
+      "look": "Huevo y cofre",
+      "success": "Misión completada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Starcrossed",
+          "Estrellas errantes"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ]
+    },
+    {
+      "id": "vox-obscura:hangar",
+      "activityId": "vox-obscura",
+      "encounterId": "vox-obscura:e0",
+      "order": 0,
+      "legacyId": "hangar",
+      "title": "Tomar un interceptor",
+      "objective": "Limpien defensores prioritarios. Tomen interceptor.",
+      "context": "El primer tanque bloquea el avance desde el hangar.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Limpien defensores prioritarios",
+          "legacyKey": "hangar-0"
+        },
+        {
+          "id": "a1",
+          "text": "Tomen interceptor",
+          "legacyKey": "hangar-1"
+        },
+        {
+          "id": "a2",
+          "text": "Destruyan primer Goliat",
+          "legacyKey": "hangar-2"
+        }
+      ],
+      "look": "Interceptor y Goliat",
+      "success": "Primer tanque destruido",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Vox Obscura",
+          "Vox Obscura"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84",
+        "hito-v2-source-85"
+      ]
+    },
+    {
+      "id": "vox-obscura:tanques",
+      "activityId": "vox-obscura",
+      "encounterId": "vox-obscura:e0",
+      "order": 1,
+      "legacyId": "tanques",
+      "title": "Usar el Drake",
+      "objective": "Recojan Drake cuando se habilite. Destruyan dos Goliat restantes.",
+      "context": "El vehículo pesado permite destruir los tanques que patrullan.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Recojan Drake cuando se habilite",
+          "legacyKey": "tanques-0"
+        },
+        {
+          "id": "a1",
+          "text": "Destruyan dos Goliat restantes",
+          "legacyKey": "tanques-1"
+        },
+        {
+          "id": "a2",
+          "text": "Confirmen progreso",
+          "legacyKey": "tanques-2"
+        }
+      ],
+      "look": "Drake y Goliat",
+      "success": "Torres accesibles",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Vox Obscura",
+          "Vox Obscura"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84",
+        "hito-v2-source-85"
+      ]
+    },
+    {
+      "id": "vox-obscura:torres",
+      "activityId": "vox-obscura",
+      "encounterId": "vox-obscura:e0",
+      "order": 2,
+      "legacyId": "torres",
+      "title": "Destruir tres torres",
+      "objective": "Localicen tres torres. Rompan generadores luminosos.",
+      "context": "Los generadores protegen el núcleo de cada torre.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Localicen tres torres",
+          "legacyKey": "torres-0"
+        },
+        {
+          "id": "a1",
+          "text": "Rompan generadores luminosos",
+          "legacyKey": "torres-1"
+        },
+        {
+          "id": "a2",
+          "text": "Destruyan cada núcleo",
+          "legacyKey": "torres-2"
+        },
+        {
+          "id": "a3",
+          "text": "Accedan al búnker",
+          "legacyKey": "torres-3"
+        }
+      ],
+      "look": "Generadores y núcleo",
+      "success": "Tres torres destruidas",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Vox Obscura",
+          "Vox Obscura"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84",
+        "hito-v2-source-85"
+      ]
+    },
+    {
+      "id": "vox-obscura:terminales",
+      "activityId": "vox-obscura",
+      "encounterId": "vox-obscura:e1",
+      "order": 3,
+      "legacyId": "terminales",
+      "title": "Hackear tres terminales",
+      "objective": "Reabastezcan en bandera si aparece. Entren a cada sala.",
+      "context": "El psión dentro del campo sostiene el escudo del miniboss.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Reabastezcan en bandera si aparece",
+          "legacyKey": "terminales-0"
+        },
+        {
+          "id": "a1",
+          "text": "Entren a cada sala",
+          "legacyKey": "terminales-1"
+        },
+        {
+          "id": "a2",
+          "text": "Eliminen al psión dentro del campo con cuerpo a cuerpo",
+          "legacyKey": "terminales-2"
+        },
+        {
+          "id": "a3",
+          "text": "Derroten miniboss y hackeen",
+          "legacyKey": "terminales-3"
+        },
+        {
+          "id": "a4",
+          "text": "Repitan hasta tres",
+          "legacyKey": "terminales-4"
+        }
+      ],
+      "look": "Campos psiónicos y consolas",
+      "success": "Tres terminales hackeadas",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Vox Obscura",
+          "Vox Obscura"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84",
+        "hito-v2-source-85"
+      ]
+    },
+    {
+      "id": "vox-obscura:qabix",
+      "activityId": "vox-obscura",
+      "encounterId": "vox-obscura:e1",
+      "order": 4,
+      "legacyId": "qabix",
+      "title": "Vencer a Qabix",
+      "objective": "Dañen a Qabix. Eliminen tres psiones protegidos al aparecer inmunidad.",
+      "context": "Los psiones laterales sostienen las inmunidades del jefe.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Dañen a Qabix",
+          "legacyKey": "qabix-0"
+        },
+        {
+          "id": "a1",
+          "text": "Eliminen tres psiones protegidos al aparecer inmunidad",
+          "legacyKey": "qabix-1"
+        },
+        {
+          "id": "a2",
+          "text": "Si quedan encerrados en cúpula, disparen orbes brillantes",
+          "legacyKey": "qabix-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan hasta vencer",
+          "legacyKey": "qabix-3"
+        }
+      ],
+      "look": "Campos laterales y cúpula",
+      "success": "Qabix derrotado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Vox Obscura",
+          "Vox Obscura"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84",
+        "hito-v2-source-85"
+      ]
+    },
+    {
+      "id": "vox-obscura:botin",
+      "activityId": "vox-obscura",
+      "encounterId": "vox-obscura:e1",
+      "order": 5,
+      "legacyId": "botin",
+      "title": "Confirmar recompensa",
+      "objective": "Recojan el botín. Confirmen misión registrada y mejoras.",
+      "context": "El reloj y el objetivo final determinan el cierre.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Recojan el botín",
+          "legacyKey": "botin-0"
+        },
+        {
+          "id": "a1",
+          "text": "Confirmen misión registrada y mejoras",
+          "legacyKey": "botin-1"
+        },
+        {
+          "id": "a2",
+          "text": "Salgan solo después del éxito",
+          "legacyKey": "botin-2"
+        }
+      ],
+      "look": "Indicador y recompensa",
+      "success": "Misión completada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Vox Obscura",
+          "Vox Obscura"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84",
+        "hito-v2-source-85"
+      ]
+    },
+    {
+      "id": "avalon:red",
+      "activityId": "avalon",
+      "encounterId": "avalon:e0",
+      "order": 0,
+      "legacyId": "red",
+      "title": "Entrar a la simulación",
+      "objective": "Sigan conductos. Crucen huecos de plataforma.",
+      "context": "Conductos y plataformas llevan a las torres geométricas.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Sigan conductos",
+          "legacyKey": "red-0"
+        },
+        {
+          "id": "a1",
+          "text": "Crucen huecos de plataforma",
+          "legacyKey": "red-1"
+        },
+        {
+          "id": "a2",
+          "text": "Localicen torre de figuras",
+          "legacyKey": "red-2"
+        }
+      ],
+      "look": "Torre vex",
+      "success": "Sala de códigos alcanzada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Avalon",
+          "//NODE.OVRD.AVALON//"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ]
+    },
+    {
+      "id": "avalon:codigo",
+      "activityId": "avalon",
+      "encounterId": "avalon:e0",
+      "order": 1,
+      "legacyId": "codigo",
+      "title": "Introducir códigos de formas",
+      "objective": "Lean la columna de formas. Anoten el orden.",
+      "context": "El código se lee de arriba abajo: cubo, pirámide y octaedro son figuras distintas.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Lean la columna de formas",
+          "legacyKey": "codigo-0"
+        },
+        {
+          "id": "a1",
+          "text": "Anoten el orden",
+          "legacyKey": "codigo-1"
+        },
+        {
+          "id": "a2",
+          "text": "Disparen a la figura correspondiente cuando aparezca",
+          "legacyKey": "codigo-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan cada secuencia",
+          "legacyKey": "codigo-3"
+        }
+      ],
+      "look": "Columna y figuras flotantes",
+      "success": "Barrera abierta",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Avalon",
+          "//NODE.OVRD.AVALON//"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ]
+    },
+    {
+      "id": "avalon:datos",
+      "activityId": "avalon",
+      "encounterId": "avalon:e1",
+      "order": 2,
+      "legacyId": "datos",
+      "title": "Depositar datos y refugiarse",
+      "objective": "Eliminen portadores corruptos. Recojan fragmentos rosas hasta la cantidad indicada.",
+      "context": "El borrado mata fuera del pozo central. La cantidad requerida aparece en el objetivo.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Eliminen portadores corruptos",
+          "legacyKey": "datos-0"
+        },
+        {
+          "id": "a1",
+          "text": "Recojan fragmentos rosas hasta la cantidad indicada",
+          "legacyKey": "datos-1"
+        },
+        {
+          "id": "a2",
+          "text": "Deposítenlos en la torre",
+          "legacyKey": "datos-2"
+        },
+        {
+          "id": "a3",
+          "text": "Entren ambos al pozo antes de cero",
+          "legacyKey": "datos-3"
+        }
+      ],
+      "look": "Fragmentos, conflux y pozo",
+      "success": "Borrado superado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Avalon",
+          "//NODE.OVRD.AVALON//"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ]
+    },
+    {
+      "id": "avalon:nullifier",
+      "activityId": "avalon",
+      "encounterId": "avalon:e1",
+      "order": 3,
+      "legacyId": "nullifier",
+      "title": "Derrotar al anulador",
+      "objective": "Completen rondas de datos. Dañen hidra cuando aparezca.",
+      "context": "La hidra aparece tras varias rondas de datos y se oculta al perder salud.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Completen rondas de datos",
+          "legacyKey": "nullifier-0"
+        },
+        {
+          "id": "a1",
+          "text": "Dañen hidra cuando aparezca",
+          "legacyKey": "nullifier-1"
+        },
+        {
+          "id": "a2",
+          "text": "Al retirarse repitan recolección y refugio",
+          "legacyKey": "nullifier-2"
+        },
+        {
+          "id": "a3",
+          "text": "Terminen el jefe",
+          "legacyKey": "nullifier-3"
+        }
+      ],
+      "look": "Hidra y contador",
+      "success": "Ruta abierta",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Avalon",
+          "//NODE.OVRD.AVALON//"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ]
+    },
+    {
+      "id": "avalon:brakion1",
+      "activityId": "avalon",
+      "encounterId": "avalon:e2",
+      "order": 4,
+      "legacyId": "brakion1",
+      "title": "Primera arena",
+      "objective": "Busquen cobertura. Dañen a Brakion.",
+      "context": "Daño directo hasta que el jefe se retire.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Busquen cobertura",
+          "legacyKey": "brakion1-0"
+        },
+        {
+          "id": "a1",
+          "text": "Dañen a Brakion",
+          "legacyKey": "brakion1-1"
+        },
+        {
+          "id": "a2",
+          "text": "Cruzen portal al finalizar tramo",
+          "legacyKey": "brakion1-2"
+        }
+      ],
+      "look": "Brakion y portal",
+      "success": "Segunda arena",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Avalon",
+          "//NODE.OVRD.AVALON//"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ]
+    },
+    {
+      "id": "avalon:brakion2",
+      "activityId": "avalon",
+      "encounterId": "avalon:e2",
+      "order": 5,
+      "legacyId": "brakion2",
+      "title": "Segunda arena: código bajo el suelo",
+      "objective": "Limpien amenazas. Busquen triángulo izquierdo o derecho.",
+      "context": "El código se ve bajo el triángulo transparente de uno de los lados de la arena.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Limpien amenazas",
+          "legacyKey": "brakion2-0"
+        },
+        {
+          "id": "a1",
+          "text": "Busquen triángulo izquierdo o derecho",
+          "legacyKey": "brakion2-1"
+        },
+        {
+          "id": "a2",
+          "text": "Lean columna activa",
+          "legacyKey": "brakion2-2"
+        },
+        {
+          "id": "a3",
+          "text": "Disparen figuras en orden",
+          "legacyKey": "brakion2-3"
+        },
+        {
+          "id": "a4",
+          "text": "Dañen y repitan",
+          "legacyKey": "brakion2-4"
+        }
+      ],
+      "look": "Triángulo transparente y barrera",
+      "success": "Tercera arena",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Avalon",
+          "//NODE.OVRD.AVALON//"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ]
+    },
+    {
+      "id": "avalon:brakion3",
+      "activityId": "avalon",
+      "encounterId": "avalon:e2",
+      "order": 6,
+      "legacyId": "brakion3",
+      "title": "Tercera arena",
+      "objective": "Mantengan distancia. Alternen atraer al jefe y dañarlo.",
+      "context": "El jefe persigue al jugador y hay poca cobertura.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Mantengan distancia",
+          "legacyKey": "brakion3-0"
+        },
+        {
+          "id": "a1",
+          "text": "Alternen atraer al jefe y dañarlo",
+          "legacyKey": "brakion3-1"
+        },
+        {
+          "id": "a2",
+          "text": "Venzan",
+          "legacyKey": "brakion3-2"
+        },
+        {
+          "id": "a3",
+          "text": "Recojan recompensa tras resolver objetivos opcionales",
+          "legacyKey": "brakion3-3"
+        }
+      ],
+      "look": "Jefe y cofre",
+      "success": "Misión completada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Avalon",
+          "//NODE.OVRD.AVALON//"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ]
+    },
+    {
+      "id": "ofrenda:fortaleza",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e0",
+      "order": 0,
+      "legacyId": "fortaleza",
+      "title": "Abrir puerta de la Fortaleza Escarlata",
+      "objective": "Equipen el arma requerida. Lleguen a la sala final.",
+      "context": "El acceso comienza en la sala de Hashladûn del asalto, con un Arma del Dolor equipada.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Equipen el arma requerida",
+          "legacyKey": "fortaleza-0"
+        },
+        {
+          "id": "a1",
+          "text": "Lleguen a la sala final",
+          "legacyKey": "fortaleza-1"
+        },
+        {
+          "id": "a2",
+          "text": "Lean tres runas de reja detrás del jefe",
+          "legacyKey": "fortaleza-2"
+        },
+        {
+          "id": "a3",
+          "text": "Disparen discos en orden de arriba abajo",
+          "legacyKey": "fortaleza-3"
+        },
+        {
+          "id": "a4",
+          "text": "Entren y activen cristal",
+          "legacyKey": "fortaleza-4"
+        }
+      ],
+      "look": "Reja, runas y cristal",
+      "success": "Cuatro zonas de búsqueda activadas",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:zonas",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e0",
+      "order": 1,
+      "legacyId": "zonas",
+      "title": "Activar cuatro cristales de la Luna",
+      "objective": "Anchor of Light → Temple of Crota. Archer’s Line → Shrine of Oryx.",
+      "context": "Los cadáveres cabal verdes y la frecuencia señalan destinos. Se conservan los nombres ingleses como referencia.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Anchor of Light → Temple of Crota",
+          "legacyKey": "zonas-0"
+        },
+        {
+          "id": "a1",
+          "text": "Archer’s Line → Shrine of Oryx",
+          "legacyKey": "zonas-1"
+        },
+        {
+          "id": "a2",
+          "text": "Hellmouth → Chamber of Night",
+          "legacyKey": "zonas-2"
+        },
+        {
+          "id": "a3",
+          "text": "Sorrow’s Harbor → sector perdido K1 Revelation",
+          "legacyKey": "zonas-3"
+        },
+        {
+          "id": "a4",
+          "text": "En cada destino limpien, resuelvan runas según puerta y activen cristal",
+          "legacyKey": "zonas-4"
+        }
+      ],
+      "look": "Cadáveres verdes y frecuencia",
+      "success": "Cuatro cristales activos",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:lanzar",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e0",
+      "order": 2,
+      "legacyId": "lanzar",
+      "title": "Encontrar la entrada Bloodline",
+      "objective": "Sigan marcador lunar. Bajen al lado derecho del puente al aproximarse a la fortaleza.",
+      "context": "La entrada se encuentra debajo del puente hacia la Fortaleza Escarlata.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Sigan marcador lunar",
+          "legacyKey": "lanzar-0"
+        },
+        {
+          "id": "a1",
+          "text": "Bajen al lado derecho del puente al aproximarse a la fortaleza",
+          "legacyKey": "lanzar-1"
+        },
+        {
+          "id": "a2",
+          "text": "Interactúen con puerta inferior",
+          "legacyKey": "lanzar-2"
+        }
+      ],
+      "look": "Abertura bajo puente",
+      "success": "Bloodline iniciada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:taladro",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e1",
+      "order": 3,
+      "legacyId": "taladro",
+      "title": "Sabotear perforación",
+      "objective": "Hablen con Aunor y desciendan. Eliminen centurión y activen control.",
+      "context": "La seguridad expone fusibles y respiraderos de refrigeración que solo se abren por momentos.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Hablen con Aunor y desciendan",
+          "legacyKey": "taladro-0"
+        },
+        {
+          "id": "a1",
+          "text": "Eliminen centurión y activen control",
+          "legacyKey": "taladro-1"
+        },
+        {
+          "id": "a2",
+          "text": "Rompan tres fusibles",
+          "legacyKey": "taladro-2"
+        },
+        {
+          "id": "a3",
+          "text": "Disparen cuatro respiraderos calientes del primer pilar",
+          "legacyKey": "taladro-3"
+        },
+        {
+          "id": "a4",
+          "text": "Usen impulsor y repitan con otros dos pilares",
+          "legacyKey": "taladro-4"
+        },
+        {
+          "id": "a5",
+          "text": "Sobrecarguen taladro desde sala de control",
+          "legacyKey": "taladro-5"
+        }
+      ],
+      "look": "Fusibles azules y respiraderos rojos",
+      "success": "Taladro apagado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:ascenso",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e1",
+      "order": 4,
+      "legacyId": "ascenso",
+      "title": "Subir a la barrera",
+      "objective": "Sigan apoyos ascendentes. Crucen faroles y sarcófagos.",
+      "context": "Las cornisas, faroles y sarcófagos conducen a una grieta junto a escaleras.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Sigan apoyos ascendentes",
+          "legacyKey": "ascenso-0"
+        },
+        {
+          "id": "a1",
+          "text": "Crucen faroles y sarcófagos",
+          "legacyKey": "ascenso-1"
+        },
+        {
+          "id": "a2",
+          "text": "Busquen habitación roja y grieta en escalera",
+          "legacyKey": "ascenso-2"
+        },
+        {
+          "id": "a3",
+          "text": "Bajen a barrera",
+          "legacyKey": "ascenso-3"
+        }
+      ],
+      "look": "Sarcófagos y habitación roja",
+      "success": "Barrera alcanzada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:braseros",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e1",
+      "order": 5,
+      "legacyId": "braseros",
+      "title": "Extinguir la barrera de fuego",
+      "objective": "Derroten a la maga. Consigan carga del portador.",
+      "context": "Los portadores entregan carga de fuego de alma al rematarlos según el aviso.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Derroten a la maga",
+          "legacyKey": "braseros-0"
+        },
+        {
+          "id": "a1",
+          "text": "Consigan carga del portador",
+          "legacyKey": "braseros-1"
+        },
+        {
+          "id": "a2",
+          "text": "Depositen en pira apagada",
+          "legacyKey": "braseros-2"
+        },
+        {
+          "id": "a3",
+          "text": "Repitan hasta encender tres",
+          "legacyKey": "braseros-3"
+        }
+      ],
+      "look": "Carga y tres piras",
+      "success": "Barrera desactivada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:tau",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e1",
+      "order": 6,
+      "legacyId": "tau",
+      "title": "Valus Tau’rig",
+      "objective": "Dañen en primera fase. Al aparecer inmunidad busquen magas y portadores laterales.",
+      "context": "En la segunda fase se alimenta de braseros; interrumpir la fuente lo expone.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Dañen en primera fase",
+          "legacyKey": "tau-0"
+        },
+        {
+          "id": "a1",
+          "text": "Al aparecer inmunidad busquen magas y portadores laterales",
+          "legacyKey": "tau-1"
+        },
+        {
+          "id": "a2",
+          "text": "Consigan carga",
+          "legacyKey": "tau-2"
+        },
+        {
+          "id": "a3",
+          "text": "Deposítenla en brasero del que se alimenta",
+          "legacyKey": "tau-3"
+        },
+        {
+          "id": "a4",
+          "text": "Dañen y repitan",
+          "legacyKey": "tau-4"
+        }
+      ],
+      "look": "Brasero activo e inmunidad",
+      "success": "Cull’s Shadow obtenida; no salir aún",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:soulfed-unlock",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e1",
+      "order": 7,
+      "legacyId": "soulfed-unlock",
+      "title": "Conseguir Succor y abrir Soulfed",
+      "objective": "Equipen Cull’s Shadow. Busquen grimorio en estructuras rojas junto a sala de cargas.",
+      "context": "El libro y la puerta de runas desbloquean el siguiente tramo. No abandonar tras vencer.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Equipen Cull’s Shadow",
+          "legacyKey": "soulfed-unlock-0"
+        },
+        {
+          "id": "a1",
+          "text": "Busquen grimorio en estructuras rojas junto a sala de cargas",
+          "legacyKey": "soulfed-unlock-1"
+        },
+        {
+          "id": "a2",
+          "text": "Interactúen",
+          "legacyKey": "soulfed-unlock-2"
+        },
+        {
+          "id": "a3",
+          "text": "Lean runas de puerta y disparen discos correspondientes",
+          "legacyKey": "soulfed-unlock-3"
+        },
+        {
+          "id": "a4",
+          "text": "Confirmen Succor y acceso Soulfed",
+          "legacyKey": "soulfed-unlock-4"
+        }
+      ],
+      "look": "Grimorio y puerta",
+      "success": "Soulfed desbloqueada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:gusanos",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e2",
+      "order": 8,
+      "legacyId": "gusanos",
+      "title": "Activar primeros dos cristales",
+      "objective": "Desciendan por cilindros. Derroten caballero portador.",
+      "context": "Una carga depositada genera gusanos que explotan al agotar su tiempo.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Desciendan por cilindros",
+          "legacyKey": "gusanos-0"
+        },
+        {
+          "id": "a1",
+          "text": "Derroten caballero portador",
+          "legacyKey": "gusanos-1"
+        },
+        {
+          "id": "a2",
+          "text": "Depositen carga en brasero",
+          "legacyKey": "gusanos-2"
+        },
+        {
+          "id": "a3",
+          "text": "Lancen gusano al cristal sobre puerta",
+          "legacyKey": "gusanos-3"
+        },
+        {
+          "id": "a4",
+          "text": "Recojan otro y activen cristal que sella pozo anterior",
+          "legacyKey": "gusanos-4"
+        }
+      ],
+      "look": "Gusanos, cristales verdes",
+      "success": "Fuego del pozo apagado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:cuatro",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e2",
+      "order": 9,
+      "legacyId": "cuatro",
+      "title": "Localizar cuatro cristales",
+      "objective": "Activen brasero de la siguiente sala. Busquen cristal en cueva sobre foso y otro en pared lejana.",
+      "context": "Los cristales se activan con gusanos, no disparos normales.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Activen brasero de la siguiente sala",
+          "legacyKey": "cuatro-0"
+        },
+        {
+          "id": "a1",
+          "text": "Busquen cristal en cueva sobre foso y otro en pared lejana",
+          "legacyKey": "cuatro-1"
+        },
+        {
+          "id": "a2",
+          "text": "Busquen tercero junto a rueda giratoria",
+          "legacyKey": "cuatro-2"
+        },
+        {
+          "id": "a3",
+          "text": "Suban a sarcófagos para cuarto junto a tubería",
+          "legacyKey": "cuatro-3"
+        },
+        {
+          "id": "a4",
+          "text": "Sigan conducto al apagar fuego",
+          "legacyKey": "cuatro-4"
+        }
+      ],
+      "look": "Rueda, cueva y tubería",
+      "success": "Conducto abierto",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:tres-y-boton",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e2",
+      "order": 10,
+      "legacyId": "tres-y-boton",
+      "title": "Activar cristales y botón oculto",
+      "objective": "Activen cristal en plataforma principal. Activen cristal detrás del sarcófago elevado.",
+      "context": "El botón amarillo abre una celda con libro imprescindible para Immolation.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Activen cristal en plataforma principal",
+          "legacyKey": "tres-y-boton-0"
+        },
+        {
+          "id": "a1",
+          "text": "Activen cristal detrás del sarcófago elevado",
+          "legacyKey": "tres-y-boton-1"
+        },
+        {
+          "id": "a2",
+          "text": "Lleven gusano a través de chorros y activen cristal al otro lado",
+          "legacyKey": "tres-y-boton-2"
+        },
+        {
+          "id": "a3",
+          "text": "Retrocedan al inicio del pasaje y miren bajo la plataforma",
+          "legacyKey": "tres-y-boton-3"
+        },
+        {
+          "id": "a4",
+          "text": "Activen botón amarillo sujeto por garra",
+          "legacyKey": "tres-y-boton-4"
+        }
+      ],
+      "look": "Garra amarilla, estatuas y fuego",
+      "success": "Celda abierta y ruta despejada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:libro",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e2",
+      "order": 11,
+      "legacyId": "libro",
+      "title": "Leer libro de la celda",
+      "objective": "Desciendan al siguiente pozo. Entren en celda que abrió el botón.",
+      "context": "Se necesita el libro para el desbloqueo final.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Desciendan al siguiente pozo",
+          "legacyKey": "libro-0"
+        },
+        {
+          "id": "a1",
+          "text": "Entren en celda que abrió el botón",
+          "legacyKey": "libro-1"
+        },
+        {
+          "id": "a2",
+          "text": "Equipen Cull’s Shadow y lean libro",
+          "legacyKey": "libro-2"
+        },
+        {
+          "id": "a3",
+          "text": "Crucen sarcófagos",
+          "legacyKey": "libro-3"
+        }
+      ],
+      "look": "Celda y tomo flotante",
+      "success": "Libro registrado",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:trio",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e2",
+      "order": 12,
+      "legacyId": "trio",
+      "title": "Vencer a tres jefes",
+      "objective": "Obtengan cargas y generen gusanos. Rompan cristales de escudo.",
+      "context": "Los tres jefes son inmunes mientras sus cristales estén activos.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Obtengan cargas y generen gusanos",
+          "legacyKey": "trio-0"
+        },
+        {
+          "id": "a1",
+          "text": "Rompan cristales de escudo",
+          "legacyKey": "trio-1"
+        },
+        {
+          "id": "a2",
+          "text": "Dañen jefes vulnerables",
+          "legacyKey": "trio-2"
+        },
+        {
+          "id": "a3",
+          "text": "Eviten jaulas y repitan",
+          "legacyKey": "trio-3"
+        },
+        {
+          "id": "a4",
+          "text": "Busquen tomo posterior",
+          "legacyKey": "trio-4"
+        }
+      ],
+      "look": "Cristales y jaulas",
+      "success": "Trío derrotado; no salir",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:seis",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e2",
+      "order": 13,
+      "legacyId": "seis",
+      "title": "Leer seis runas de Cull’s Shadow",
+      "objective": "Interactúen con tomo posterior al combate. Inspeccionen arma y anoten runas del cargador de arriba abajo.",
+      "context": "El modelo del arma muestra las seis runas del siguiente desbloqueo.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Interactúen con tomo posterior al combate",
+          "legacyKey": "seis-0"
+        },
+        {
+          "id": "a1",
+          "text": "Inspeccionen arma y anoten runas del cargador de arriba abajo",
+          "legacyKey": "seis-1"
+        },
+        {
+          "id": "a2",
+          "text": "Disparen discos en ese orden",
+          "legacyKey": "seis-2"
+        },
+        {
+          "id": "a3",
+          "text": "Confirmen Zeal y acceso Immolation",
+          "legacyKey": "seis-3"
+        }
+      ],
+      "look": "Runas del cargador y discos",
+      "success": "Immolation desbloqueada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:plataformas",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e3",
+      "order": 14,
+      "legacyId": "plataformas",
+      "title": "Alcanzar los fuelles",
+      "objective": "Desciendan inicialmente y sigan pared. Cruzen sarcófagos móviles.",
+      "context": "Los sarcófagos móviles y chorros de fuego marcan el ascenso.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Desciendan inicialmente y sigan pared",
+          "legacyKey": "plataformas-0"
+        },
+        {
+          "id": "a1",
+          "text": "Cruzen sarcófagos móviles",
+          "legacyKey": "plataformas-1"
+        },
+        {
+          "id": "a2",
+          "text": "Eliminen enemigos",
+          "legacyKey": "plataformas-2"
+        },
+        {
+          "id": "a3",
+          "text": "Avancen a habitaciones circulares",
+          "legacyKey": "plataformas-3"
+        }
+      ],
+      "look": "Sarcófagos y chorros",
+      "success": "Arena de fuelles",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:fuelles",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e3",
+      "order": 15,
+      "legacyId": "fuelles",
+      "title": "Redirigir tres flujos de fuego",
+      "objective": "Dañen hasta que se retire. Localicen placa encendida.",
+      "context": "Al retirar una porción de salud al guardián, se activa una placa; el ciclo ocurre tres veces.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Dañen hasta que se retire",
+          "legacyKey": "fuelles-0"
+        },
+        {
+          "id": "a1",
+          "text": "Localicen placa encendida",
+          "legacyKey": "fuelles-1"
+        },
+        {
+          "id": "a2",
+          "text": "Eliminen maga",
+          "legacyKey": "fuelles-2"
+        },
+        {
+          "id": "a3",
+          "text": "Ocupen borde seguro hasta llenar indicador",
+          "legacyKey": "fuelles-3"
+        },
+        {
+          "id": "a4",
+          "text": "Repitan tres rondas",
+          "legacyKey": "fuelles-4"
+        }
+      ],
+      "look": "Placa y progreso de redirección",
+      "success": "Barrera final retirada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:irgohl",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e3",
+      "order": 16,
+      "legacyId": "irgohl",
+      "title": "Ir Gohl: protección inicial",
+      "objective": "Localicen tres piras. Eliminen las magas.",
+      "context": "Tres magas alimentan braseros que sostienen inmunidad.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Localicen tres piras",
+          "legacyKey": "irgohl-0"
+        },
+        {
+          "id": "a1",
+          "text": "Eliminen las magas",
+          "legacyKey": "irgohl-1"
+        },
+        {
+          "id": "a2",
+          "text": "Dañen al jefe cuando pierda protección",
+          "legacyKey": "irgohl-2"
+        }
+      ],
+      "look": "Magas y braseros",
+      "success": "Fase central iniciada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
+    },
+    {
+      "id": "ofrenda:cristales-final",
+      "activityId": "ofrenda",
+      "encounterId": "ofrenda:e3",
+      "order": 17,
+      "legacyId": "cristales-final",
+      "title": "Ir Gohl: romper dos cristales",
+      "objective": "Aléjense del centro durante la carga. Localicen brasero activo.",
+      "context": "La esfera central explota; el brasero activo rota y produce gusanos.",
+      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "actions": [
+        {
+          "id": "a0",
+          "text": "Aléjense del centro durante la carga",
+          "legacyKey": "cristales-final-0"
+        },
+        {
+          "id": "a1",
+          "text": "Localicen brasero activo",
+          "legacyKey": "cristales-final-1"
+        },
+        {
+          "id": "a2",
+          "text": "Lancen gusano a cada cristal lateral",
+          "legacyKey": "cristales-final-2"
+        },
+        {
+          "id": "a3",
+          "text": "Dañen al jefe expuesto",
+          "legacyKey": "cristales-final-3"
+        },
+        {
+          "id": "a4",
+          "text": "Repitan y comprueben Soulfire Skewer",
+          "legacyKey": "cristales-final-4"
+        }
+      ],
+      "look": "Esfera, brasero y dos cristales",
+      "success": "Trilogía completada",
+      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "optional": false,
+      "terms": [
+        [
+          "Oblation: Bloodline / Soulfed / Immolation",
+          "Ofrenda (trilogía)"
+        ]
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ]
     }
   ],
   "preparation": [
@@ -5504,6 +9277,38 @@
     {
       "id": "escudo-de-serafin:prep",
       "text": "Comprobar licencia y acceso de ambas cuentas en la carta estelar. En 9.7.0 fue trasladada a Operaciones hito. Recompensa conocida: Revision Zero (nombre inglés). Si buscan catalizador o secretos, revisen los requisitos actuales y consulten las referencias de esta guía antes de iniciar."
+    },
+    {
+      "id": "despersonalizacion:prep",
+      "text": "Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Recompensa: Díada del Túmulo."
+    },
+    {
+      "id": "caida-del-kell:prep",
+      "text": "Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Recompensa: Slayer’s Fang (nombre inglés)."
+    },
+    {
+      "id": "heliostato:prep",
+      "text": "Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Recompensa: Wolfsbane (nombre inglés)."
+    },
+    {
+      "id": "bis:prep",
+      "text": "Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Recompensa: Choir of One (nombre inglés)."
+    },
+    {
+      "id": "estrellas-errantes:prep",
+      "text": "Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Recompensa: Wish-Keeper (nombre inglés)."
+    },
+    {
+      "id": "vox-obscura:prep",
+      "text": "Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Recompensa: Dead Messenger (nombre inglés)."
+    },
+    {
+      "id": "avalon:prep",
+      "text": "Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Recompensa: Vexcalibur."
+    },
+    {
+      "id": "ofrenda:prep",
+      "text": "Cadena oculta de la Luna; la primera misión requiere desbloqueo con un Arma del Dolor. Las tres partes se agrupan en esta guía. Recompensa: Cull’s Shadow (nombre inglés)."
     }
   ],
   "activityPreparation": [
@@ -5720,6 +9525,150 @@
     {
       "activityId": "escudo-de-serafin",
       "preparationId": "escudo-de-serafin:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "despersonalizacion",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "despersonalizacion",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "despersonalizacion",
+      "preparationId": "despersonalizacion:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "caida-del-kell",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "caida-del-kell",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "caida-del-kell",
+      "preparationId": "caida-del-kell:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "heliostato",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "heliostato",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "heliostato",
+      "preparationId": "heliostato:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "bis",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "bis",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "bis",
+      "preparationId": "bis:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "estrellas-errantes",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "estrellas-errantes",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "estrellas-errantes",
+      "preparationId": "estrellas-errantes:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "vox-obscura",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "vox-obscura",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "vox-obscura",
+      "preparationId": "vox-obscura:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "avalon",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "avalon",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "avalon",
+      "preparationId": "avalon:prep",
+      "legacyKey": "prep-2",
+      "order": 2
+    },
+    {
+      "activityId": "ofrenda",
+      "preparationId": "hito-prep-director",
+      "legacyKey": "prep-0",
+      "order": 0
+    },
+    {
+      "activityId": "ofrenda",
+      "preparationId": "hito-prep-reward",
+      "legacyKey": "prep-1",
+      "order": 1
+    },
+    {
+      "activityId": "ofrenda",
+      "preparationId": "ofrenda:prep",
       "legacyKey": "prep-2",
       "order": 2
     }
@@ -6207,6 +10156,161 @@
         "hito-source-60"
       ],
       "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "despersonalizacion:secret-0",
+      "activityId": "despersonalizacion",
+      "stepId": "despersonalizacion:escape",
+      "title": "Mejoras del arma",
+      "instructions": "Consultar recompensas vigentes y objetivos de catalizadores de Díada del Túmulo; los requisitos del episodio antiguo pueden haber cambiado.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64",
+        "hito-v2-source-65",
+        "hito-v2-source-66"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "caida-del-kell:secret-0",
+      "activityId": "caida-del-kell",
+      "stepId": "caida-del-kell:espejos",
+      "title": "Órgano opcional",
+      "instructions": "En Diffraction se documenta la secuencia 10-4-6-1-11-4-8-1 para el encuentro Scorned Organist. Confirmar numeración y teclas disponibles en la referencia antes de introducirla.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68",
+        "hito-v2-source-69",
+        "hito-v2-source-70"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "heliostato:secret-0",
+      "activityId": "heliostato",
+      "stepId": "heliostato:nuajes",
+      "title": "Mejoras de Wolfsbane",
+      "instructions": "Consultar los dispositivos de datos y terminales correspondientes al refit elegido en la referencia de Antewise. Cobertura de secretos no exhaustiva.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72",
+        "hito-v2-source-73",
+        "hito-v2-source-74"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "bis:secret-0",
+      "activityId": "bis",
+      "stepId": "bis:selva",
+      "title": "Cofres e intrínsecos",
+      "instructions": "Consultar las referencias de Shacknews y D2 Wiki para las ramificaciones de módulos y mejoras de Choir of One. Verificar requisitos actuales antes de desviarse.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76",
+        "hito-v2-source-77",
+        "hito-v2-source-78"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "estrellas-errantes:secret-0",
+      "activityId": "estrellas-errantes",
+      "stepId": "estrellas-errantes:ramas",
+      "title": "Cofres y constelaciones",
+      "instructions": "D2 Wiki documenta una cavidad bajo una rama próxima al inicio. Consultar el resto de ubicaciones y los requisitos actuales de constelaciones antes de repetir.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80",
+        "hito-v2-source-81",
+        "hito-v2-source-82"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "vox-obscura:secret-0",
+      "activityId": "vox-obscura",
+      "stepId": "vox-obscura:botin",
+      "title": "Catalizador",
+      "instructions": "Comprobar en la tarjeta la dificultad y objetivos que otorgan mejoras; no se han identificado secretos obligatorios del recorrido.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84",
+        "hito-v2-source-85"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "avalon:secret-0",
+      "activityId": "avalon",
+      "stepId": "avalon:brakion3",
+      "title": "Recuperación de datos",
+      "instructions": "Algunos cofres requieren Vexcalibur y no abrir el cofre principal antes del secreto. Consultar PC Gamer para las ubicaciones y verificar vigencia.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87",
+        "hito-v2-source-88",
+        "hito-v2-source-89"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "ofrenda:secret-0",
+      "activityId": "ofrenda",
+      "stepId": "ofrenda:soulfed-unlock",
+      "title": "Desbloqueos imprescindibles",
+      "instructions": "Bloodline: libro, Succor y runas antes de salir. Soulfed: botón amarillo, libro de celda, tomo final y seis runas. Immolation: último catalizador. Estos pasos son obligatorios para la trilogía, aunque opcionales para obtener solo el arma base.",
+      "legacyKey": "secret-0",
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ],
+      "reviewStatus": "orientacion-no-exhaustiva"
+    },
+    {
+      "id": "ofrenda:secret-1",
+      "activityId": "ofrenda",
+      "stepId": "ofrenda:tres-y-boton",
+      "title": "Botón para Immolation",
+      "instructions": "Activar botón amarillo antes de salir y leer el tomo de la celda.",
+      "legacyKey": "secret-1",
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ],
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:secret-2",
+      "activityId": "ofrenda",
+      "stepId": "ofrenda:seis",
+      "title": "Seis runas de Zeal",
+      "instructions": "Leer los símbolos del cargador del arma y completar el desbloqueo antes de abandonar Soulfed.",
+      "legacyKey": "secret-2",
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91",
+        "hito-v2-source-92",
+        "hito-v2-source-93",
+        "hito-v2-source-94",
+        "hito-v2-source-95"
+      ],
+      "reviewStatus": "pendiente-validacion-en-juego"
     }
   ],
   "visuals": [
@@ -6617,6 +10721,1101 @@
       "svg": null,
       "rights": "external-link-only",
       "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "despersonalizacion:ojos:visual",
+      "title": "Qué reconocer · Cruzar el Acorazado",
+      "description": "Ojos e indicador de terror",
+      "objects": [
+        "Ojos e indicador de terror"
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "despersonalizacion:vrhiisk:visual",
+      "title": "Qué reconocer · Romper la inmunidad de Vrhiisk",
+      "description": "Orbes poseídos y corrupción",
+      "objects": [
+        "Orbes poseídos",
+        "corrupción"
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "despersonalizacion:runas:visual",
+      "title": "Qué reconocer · Resolver No Escape",
+      "description": "Placa circular, runa frontal y flecha",
+      "objects": [
+        "Placa circular",
+        "runa frontal",
+        "flecha"
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "despersonalizacion:cristales:visual",
+      "title": "Qué reconocer · Cruzar pistones y cristales",
+      "description": "Cristales de Colmena y campo de fuerza",
+      "objects": [
+        "Cristales de Colmena",
+        "campo de fuerza"
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "despersonalizacion:xir:visual",
+      "title": "Qué reconocer · Alternar realidades",
+      "description": "Caballero material y copia etérea",
+      "objects": [
+        "Caballero material",
+        "copia etérea"
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "despersonalizacion:escape:visual",
+      "title": "Qué reconocer · Sellar la salida",
+      "description": "Placa de salida y puerta",
+      "objects": [
+        "Placa de salida",
+        "puerta"
+      ],
+      "sourceIds": [
+        "hito-v2-source-63",
+        "hito-v2-source-64"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "caida-del-kell:araskes:visual",
+      "title": "Qué reconocer · Ahuyentar a Araskes",
+      "description": "Jefa móvil y portón",
+      "objects": [
+        "Jefa móvil",
+        "portón"
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "caida-del-kell:espejos:visual",
+      "title": "Qué reconocer · Atravesar los espejos",
+      "description": "Arco reflectante, braseros y temporizador",
+      "objects": [
+        "Arco reflectante",
+        "braseros",
+        "temporizador"
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "caida-del-kell:kaniks:visual",
+      "title": "Qué reconocer · Kaniks: acumular esencia",
+      "description": "Contador de esencia y guardianes protegidos",
+      "objects": [
+        "Contador de esencia",
+        "guardianes protegidos"
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "caida-del-kell:hiraks:visual",
+      "title": "Qué reconocer · Hiraks: tres braseros",
+      "description": "Braseros apagados y espejo",
+      "objects": [
+        "Braseros apagados",
+        "espejo"
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "caida-del-kell:escalera:visual",
+      "title": "Qué reconocer · Volver a enfrentar a Araskes",
+      "description": "Escalera y jefa",
+      "objects": [
+        "Escalera",
+        "jefa"
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "caida-del-kell:trono:visual",
+      "title": "Qué reconocer · Evitar la descarga de Fikrul",
+      "description": "Bastón, espejo y contador",
+      "objects": [
+        "Bastón",
+        "espejo",
+        "contador"
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "caida-del-kell:final:visual",
+      "title": "Qué reconocer · Terminar la variante",
+      "description": "Jefe vulnerable y objetivo",
+      "objects": [
+        "Jefe vulnerable",
+        "objetivo"
+      ],
+      "sourceIds": [
+        "hito-v2-source-67",
+        "hito-v2-source-68"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "heliostato:decima:visual",
+      "title": "Qué reconocer · Conseguir Protección psiónica",
+      "description": "Círculo blanco, burbuja y temporizador",
+      "objects": [
+        "Círculo blanco",
+        "burbuja",
+        "temporizador"
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "heliostato:nodos:visual",
+      "title": "Qué reconocer · Abrir el búnker",
+      "description": "Nodos luminosos",
+      "objects": [
+        "Nodos luminosos"
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "heliostato:ascensor:visual",
+      "title": "Qué reconocer · Descender entre barreras",
+      "description": "Símbolos y nodos brillantes",
+      "objects": [
+        "Símbolos",
+        "nodos brillantes"
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "heliostato:quicksilver:visual",
+      "title": "Qué reconocer · Retirar bloqueos con Thysaeuc",
+      "description": "Carga y puertas iluminadas",
+      "objects": [
+        "Carga",
+        "puertas iluminadas"
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "heliostato:nuajes:visual",
+      "title": "Qué reconocer · Resolver observación central",
+      "description": "Pantallas y terminales",
+      "objects": [
+        "Pantallas",
+        "terminales"
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "heliostato:gravlift:visual",
+      "title": "Qué reconocer · Alcanzar el control del satélite",
+      "description": "Plataformas y refugios",
+      "objects": [
+        "Plataformas",
+        "refugios"
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "heliostato:valus:visual",
+      "title": "Qué reconocer · Derrotar al Valus Thuun",
+      "description": "Wyvern y escudo",
+      "objects": [
+        "Wyvern",
+        "escudo"
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "heliostato:satellite:visual",
+      "title": "Qué reconocer · Detener el lanzamiento",
+      "description": "Satélite y círculo central",
+      "objects": [
+        "Satélite",
+        "círculo central"
+      ],
+      "sourceIds": [
+        "hito-v2-source-71",
+        "hito-v2-source-72"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "bis:entrada:visual",
+      "title": "Qué reconocer · Descender al núcleo de Nessus",
+      "description": "Luces azules y abertura violeta",
+      "objects": [
+        "Luces azules",
+        "abertura violeta"
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "bis:puentes:visual",
+      "title": "Qué reconocer · Activar las tres agujas",
+      "description": "Módulos y agujas",
+      "objects": [
+        "Módulos",
+        "agujas"
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "bis:muro:visual",
+      "title": "Qué reconocer · Escapar del muro de eliminación",
+      "description": "Muro, puentes y nodos verdes",
+      "objects": [
+        "Muro",
+        "puentes",
+        "nodos verdes"
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "bis:portales:visual",
+      "title": "Qué reconocer · Resolver los portales de acceso",
+      "description": "Arena circular, puentes y portales",
+      "objects": [
+        "Arena circular",
+        "puentes",
+        "portales"
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "bis:duo:visual",
+      "title": "Qué reconocer · Eexonios e Iziira",
+      "description": "Subyugador y atormentador",
+      "objects": [
+        "Subyugador",
+        "atormentador"
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "bis:selva:visual",
+      "title": "Qué reconocer · Cruzar la selva",
+      "description": "Cascadas y losas",
+      "objects": [
+        "Cascadas",
+        "losas"
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "bis:parodos:visual",
+      "title": "Qué reconocer · Abrir daño a Parodos",
+      "description": "Hidra, placa y punto débil",
+      "objects": [
+        "Hidra",
+        "placa",
+        "punto débil"
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "bis:paredes:visual",
+      "title": "Qué reconocer · Reabrir la arena dividida",
+      "description": "Paredes y portales",
+      "objects": [
+        "Paredes",
+        "portales"
+      ],
+      "sourceIds": [
+        "hito-v2-source-75",
+        "hito-v2-source-76"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "estrellas-errantes:ramas:visual",
+      "title": "Qué reconocer · Cruzar el Jardín Negro",
+      "description": "Brotes y plataformas",
+      "objects": [
+        "Brotes",
+        "plataformas"
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "estrellas-errantes:azul:visual",
+      "title": "Qué reconocer · Leer símbolos con el efecto azul",
+      "description": "Círculo azul y símbolo",
+      "objects": [
+        "Círculo azul",
+        "símbolo"
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "estrellas-errantes:tres:visual",
+      "title": "Qué reconocer · Abrir la puerta de tres símbolos",
+      "description": "Tres símbolos de puerta",
+      "objects": [
+        "Tres símbolos de puerta"
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "estrellas-errantes:naranja:visual",
+      "title": "Qué reconocer · Cruzar la niebla naranja",
+      "description": "Flor naranja y neblina",
+      "objects": [
+        "Flor naranja",
+        "neblina"
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "estrellas-errantes:transito:visual",
+      "title": "Qué reconocer · Activar tres estaciones",
+      "description": "Estaciones y wyverns",
+      "objects": [
+        "Estaciones",
+        "wyverns"
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "estrellas-errantes:combinado:visual",
+      "title": "Qué reconocer · Combinar azul y naranja",
+      "description": "Flores azul y naranja",
+      "objects": [
+        "Flores azul",
+        "naranja"
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "estrellas-errantes:akardon:visual",
+      "title": "Qué reconocer · Quitar las defensas de Akardon",
+      "description": "Hidra, falanges y flores",
+      "objects": [
+        "Hidra",
+        "falanges",
+        "flores"
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "estrellas-errantes:huevo:visual",
+      "title": "Qué reconocer · Recuperar huevo y cofre",
+      "description": "Huevo y cofre",
+      "objects": [
+        "Huevo",
+        "cofre"
+      ],
+      "sourceIds": [
+        "hito-v2-source-79",
+        "hito-v2-source-80"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "vox-obscura:hangar:visual",
+      "title": "Qué reconocer · Tomar un interceptor",
+      "description": "Interceptor y Goliat",
+      "objects": [
+        "Interceptor",
+        "Goliat"
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "vox-obscura:tanques:visual",
+      "title": "Qué reconocer · Usar el Drake",
+      "description": "Drake y Goliat",
+      "objects": [
+        "Drake",
+        "Goliat"
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "vox-obscura:torres:visual",
+      "title": "Qué reconocer · Destruir tres torres",
+      "description": "Generadores y núcleo",
+      "objects": [
+        "Generadores",
+        "núcleo"
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "vox-obscura:terminales:visual",
+      "title": "Qué reconocer · Hackear tres terminales",
+      "description": "Campos psiónicos y consolas",
+      "objects": [
+        "Campos psiónicos",
+        "consolas"
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "vox-obscura:qabix:visual",
+      "title": "Qué reconocer · Vencer a Qabix",
+      "description": "Campos laterales y cúpula",
+      "objects": [
+        "Campos laterales",
+        "cúpula"
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "vox-obscura:botin:visual",
+      "title": "Qué reconocer · Confirmar recompensa",
+      "description": "Indicador y recompensa",
+      "objects": [
+        "Indicador",
+        "recompensa"
+      ],
+      "sourceIds": [
+        "hito-v2-source-83",
+        "hito-v2-source-84"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "avalon:red:visual",
+      "title": "Qué reconocer · Entrar a la simulación",
+      "description": "Torre vex",
+      "objects": [
+        "Torre vex"
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "avalon:codigo:visual",
+      "title": "Qué reconocer · Introducir códigos de formas",
+      "description": "Columna y figuras flotantes",
+      "objects": [
+        "Columna",
+        "figuras flotantes"
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "avalon:datos:visual",
+      "title": "Qué reconocer · Depositar datos y refugiarse",
+      "description": "Fragmentos, conflux y pozo",
+      "objects": [
+        "Fragmentos",
+        "conflux",
+        "pozo"
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "avalon:nullifier:visual",
+      "title": "Qué reconocer · Derrotar al anulador",
+      "description": "Hidra y contador",
+      "objects": [
+        "Hidra",
+        "contador"
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "avalon:brakion1:visual",
+      "title": "Qué reconocer · Primera arena",
+      "description": "Brakion y portal",
+      "objects": [
+        "Brakion",
+        "portal"
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "avalon:brakion2:visual",
+      "title": "Qué reconocer · Segunda arena: código bajo el suelo",
+      "description": "Triángulo transparente y barrera",
+      "objects": [
+        "Triángulo transparente",
+        "barrera"
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "avalon:brakion3:visual",
+      "title": "Qué reconocer · Tercera arena",
+      "description": "Jefe y cofre",
+      "objects": [
+        "Jefe",
+        "cofre"
+      ],
+      "sourceIds": [
+        "hito-v2-source-86",
+        "hito-v2-source-87"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:fortaleza:visual",
+      "title": "Qué reconocer · Abrir puerta de la Fortaleza Escarlata",
+      "description": "Reja, runas y cristal",
+      "objects": [
+        "Reja",
+        "runas",
+        "cristal"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:zonas:visual",
+      "title": "Qué reconocer · Activar cuatro cristales de la Luna",
+      "description": "Cadáveres verdes y frecuencia",
+      "objects": [
+        "Cadáveres verdes",
+        "frecuencia"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:lanzar:visual",
+      "title": "Qué reconocer · Encontrar la entrada Bloodline",
+      "description": "Abertura bajo puente",
+      "objects": [
+        "Abertura bajo puente"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:taladro:visual",
+      "title": "Qué reconocer · Sabotear perforación",
+      "description": "Fusibles azules y respiraderos rojos",
+      "objects": [
+        "Fusibles azules",
+        "respiraderos rojos"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:ascenso:visual",
+      "title": "Qué reconocer · Subir a la barrera",
+      "description": "Sarcófagos y habitación roja",
+      "objects": [
+        "Sarcófagos",
+        "habitación roja"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:braseros:visual",
+      "title": "Qué reconocer · Extinguir la barrera de fuego",
+      "description": "Carga y tres piras",
+      "objects": [
+        "Carga",
+        "tres piras"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:tau:visual",
+      "title": "Qué reconocer · Valus Tau’rig",
+      "description": "Brasero activo e inmunidad",
+      "objects": [
+        "Brasero activo e inmunidad"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:soulfed-unlock:visual",
+      "title": "Qué reconocer · Conseguir Succor y abrir Soulfed",
+      "description": "Grimorio y puerta",
+      "objects": [
+        "Grimorio",
+        "puerta"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:gusanos:visual",
+      "title": "Qué reconocer · Activar primeros dos cristales",
+      "description": "Gusanos, cristales verdes",
+      "objects": [
+        "Gusanos",
+        "cristales verdes"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:cuatro:visual",
+      "title": "Qué reconocer · Localizar cuatro cristales",
+      "description": "Rueda, cueva y tubería",
+      "objects": [
+        "Rueda",
+        "cueva",
+        "tubería"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:tres-y-boton:visual",
+      "title": "Qué reconocer · Activar cristales y botón oculto",
+      "description": "Garra amarilla, estatuas y fuego",
+      "objects": [
+        "Garra amarilla",
+        "estatuas",
+        "fuego"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:libro:visual",
+      "title": "Qué reconocer · Leer libro de la celda",
+      "description": "Celda y tomo flotante",
+      "objects": [
+        "Celda",
+        "tomo flotante"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:trio:visual",
+      "title": "Qué reconocer · Vencer a tres jefes",
+      "description": "Cristales y jaulas",
+      "objects": [
+        "Cristales",
+        "jaulas"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:seis:visual",
+      "title": "Qué reconocer · Leer seis runas de Cull’s Shadow",
+      "description": "Runas del cargador y discos",
+      "objects": [
+        "Runas del cargador",
+        "discos"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:plataformas:visual",
+      "title": "Qué reconocer · Alcanzar los fuelles",
+      "description": "Sarcófagos y chorros",
+      "objects": [
+        "Sarcófagos",
+        "chorros"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:fuelles:visual",
+      "title": "Qué reconocer · Redirigir tres flujos de fuego",
+      "description": "Placa y progreso de redirección",
+      "objects": [
+        "Placa",
+        "progreso de redirección"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:irgohl:visual",
+      "title": "Qué reconocer · Ir Gohl: protección inicial",
+      "description": "Magas y braseros",
+      "objects": [
+        "Magas",
+        "braseros"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
+    },
+    {
+      "id": "ofrenda:cristales-final:visual",
+      "title": "Qué reconocer · Ir Gohl: romper dos cristales",
+      "description": "Esfera, brasero y dos cristales",
+      "objects": [
+        "Esfera",
+        "brasero",
+        "dos cristales"
+      ],
+      "sourceIds": [
+        "hito-v2-source-90",
+        "hito-v2-source-91"
+      ],
+      "svg": null,
+      "rights": "external-link-only",
+      "reviewStatus": "pendiente-validacion-en-juego"
     }
   ],
   "stepVisuals": [
@@ -6819,6 +12018,278 @@
     {
       "stepId": "escudo-de-serafin:scanner",
       "visualId": "escudo-de-serafin:visual-0"
+    },
+    {
+      "stepId": "despersonalizacion:ojos",
+      "visualId": "despersonalizacion:ojos:visual"
+    },
+    {
+      "stepId": "despersonalizacion:vrhiisk",
+      "visualId": "despersonalizacion:vrhiisk:visual"
+    },
+    {
+      "stepId": "despersonalizacion:runas",
+      "visualId": "despersonalizacion:runas:visual"
+    },
+    {
+      "stepId": "despersonalizacion:cristales",
+      "visualId": "despersonalizacion:cristales:visual"
+    },
+    {
+      "stepId": "despersonalizacion:xir",
+      "visualId": "despersonalizacion:xir:visual"
+    },
+    {
+      "stepId": "despersonalizacion:escape",
+      "visualId": "despersonalizacion:escape:visual"
+    },
+    {
+      "stepId": "caida-del-kell:araskes",
+      "visualId": "caida-del-kell:araskes:visual"
+    },
+    {
+      "stepId": "caida-del-kell:espejos",
+      "visualId": "caida-del-kell:espejos:visual"
+    },
+    {
+      "stepId": "caida-del-kell:kaniks",
+      "visualId": "caida-del-kell:kaniks:visual"
+    },
+    {
+      "stepId": "caida-del-kell:hiraks",
+      "visualId": "caida-del-kell:hiraks:visual"
+    },
+    {
+      "stepId": "caida-del-kell:escalera",
+      "visualId": "caida-del-kell:escalera:visual"
+    },
+    {
+      "stepId": "caida-del-kell:trono",
+      "visualId": "caida-del-kell:trono:visual"
+    },
+    {
+      "stepId": "caida-del-kell:final",
+      "visualId": "caida-del-kell:final:visual"
+    },
+    {
+      "stepId": "heliostato:decima",
+      "visualId": "heliostato:decima:visual"
+    },
+    {
+      "stepId": "heliostato:nodos",
+      "visualId": "heliostato:nodos:visual"
+    },
+    {
+      "stepId": "heliostato:ascensor",
+      "visualId": "heliostato:ascensor:visual"
+    },
+    {
+      "stepId": "heliostato:quicksilver",
+      "visualId": "heliostato:quicksilver:visual"
+    },
+    {
+      "stepId": "heliostato:nuajes",
+      "visualId": "heliostato:nuajes:visual"
+    },
+    {
+      "stepId": "heliostato:gravlift",
+      "visualId": "heliostato:gravlift:visual"
+    },
+    {
+      "stepId": "heliostato:valus",
+      "visualId": "heliostato:valus:visual"
+    },
+    {
+      "stepId": "heliostato:satellite",
+      "visualId": "heliostato:satellite:visual"
+    },
+    {
+      "stepId": "bis:entrada",
+      "visualId": "bis:entrada:visual"
+    },
+    {
+      "stepId": "bis:puentes",
+      "visualId": "bis:puentes:visual"
+    },
+    {
+      "stepId": "bis:muro",
+      "visualId": "bis:muro:visual"
+    },
+    {
+      "stepId": "bis:portales",
+      "visualId": "bis:portales:visual"
+    },
+    {
+      "stepId": "bis:duo",
+      "visualId": "bis:duo:visual"
+    },
+    {
+      "stepId": "bis:selva",
+      "visualId": "bis:selva:visual"
+    },
+    {
+      "stepId": "bis:parodos",
+      "visualId": "bis:parodos:visual"
+    },
+    {
+      "stepId": "bis:paredes",
+      "visualId": "bis:paredes:visual"
+    },
+    {
+      "stepId": "estrellas-errantes:ramas",
+      "visualId": "estrellas-errantes:ramas:visual"
+    },
+    {
+      "stepId": "estrellas-errantes:azul",
+      "visualId": "estrellas-errantes:azul:visual"
+    },
+    {
+      "stepId": "estrellas-errantes:tres",
+      "visualId": "estrellas-errantes:tres:visual"
+    },
+    {
+      "stepId": "estrellas-errantes:naranja",
+      "visualId": "estrellas-errantes:naranja:visual"
+    },
+    {
+      "stepId": "estrellas-errantes:transito",
+      "visualId": "estrellas-errantes:transito:visual"
+    },
+    {
+      "stepId": "estrellas-errantes:combinado",
+      "visualId": "estrellas-errantes:combinado:visual"
+    },
+    {
+      "stepId": "estrellas-errantes:akardon",
+      "visualId": "estrellas-errantes:akardon:visual"
+    },
+    {
+      "stepId": "estrellas-errantes:huevo",
+      "visualId": "estrellas-errantes:huevo:visual"
+    },
+    {
+      "stepId": "vox-obscura:hangar",
+      "visualId": "vox-obscura:hangar:visual"
+    },
+    {
+      "stepId": "vox-obscura:tanques",
+      "visualId": "vox-obscura:tanques:visual"
+    },
+    {
+      "stepId": "vox-obscura:torres",
+      "visualId": "vox-obscura:torres:visual"
+    },
+    {
+      "stepId": "vox-obscura:terminales",
+      "visualId": "vox-obscura:terminales:visual"
+    },
+    {
+      "stepId": "vox-obscura:qabix",
+      "visualId": "vox-obscura:qabix:visual"
+    },
+    {
+      "stepId": "vox-obscura:botin",
+      "visualId": "vox-obscura:botin:visual"
+    },
+    {
+      "stepId": "avalon:red",
+      "visualId": "avalon:red:visual"
+    },
+    {
+      "stepId": "avalon:codigo",
+      "visualId": "avalon:codigo:visual"
+    },
+    {
+      "stepId": "avalon:datos",
+      "visualId": "avalon:datos:visual"
+    },
+    {
+      "stepId": "avalon:nullifier",
+      "visualId": "avalon:nullifier:visual"
+    },
+    {
+      "stepId": "avalon:brakion1",
+      "visualId": "avalon:brakion1:visual"
+    },
+    {
+      "stepId": "avalon:brakion2",
+      "visualId": "avalon:brakion2:visual"
+    },
+    {
+      "stepId": "avalon:brakion3",
+      "visualId": "avalon:brakion3:visual"
+    },
+    {
+      "stepId": "ofrenda:fortaleza",
+      "visualId": "ofrenda:fortaleza:visual"
+    },
+    {
+      "stepId": "ofrenda:zonas",
+      "visualId": "ofrenda:zonas:visual"
+    },
+    {
+      "stepId": "ofrenda:lanzar",
+      "visualId": "ofrenda:lanzar:visual"
+    },
+    {
+      "stepId": "ofrenda:taladro",
+      "visualId": "ofrenda:taladro:visual"
+    },
+    {
+      "stepId": "ofrenda:ascenso",
+      "visualId": "ofrenda:ascenso:visual"
+    },
+    {
+      "stepId": "ofrenda:braseros",
+      "visualId": "ofrenda:braseros:visual"
+    },
+    {
+      "stepId": "ofrenda:tau",
+      "visualId": "ofrenda:tau:visual"
+    },
+    {
+      "stepId": "ofrenda:soulfed-unlock",
+      "visualId": "ofrenda:soulfed-unlock:visual"
+    },
+    {
+      "stepId": "ofrenda:gusanos",
+      "visualId": "ofrenda:gusanos:visual"
+    },
+    {
+      "stepId": "ofrenda:cuatro",
+      "visualId": "ofrenda:cuatro:visual"
+    },
+    {
+      "stepId": "ofrenda:tres-y-boton",
+      "visualId": "ofrenda:tres-y-boton:visual"
+    },
+    {
+      "stepId": "ofrenda:libro",
+      "visualId": "ofrenda:libro:visual"
+    },
+    {
+      "stepId": "ofrenda:trio",
+      "visualId": "ofrenda:trio:visual"
+    },
+    {
+      "stepId": "ofrenda:seis",
+      "visualId": "ofrenda:seis:visual"
+    },
+    {
+      "stepId": "ofrenda:plataformas",
+      "visualId": "ofrenda:plataformas:visual"
+    },
+    {
+      "stepId": "ofrenda:fuelles",
+      "visualId": "ofrenda:fuelles:visual"
+    },
+    {
+      "stepId": "ofrenda:irgohl",
+      "visualId": "ofrenda:irgohl:visual"
+    },
+    {
+      "stepId": "ofrenda:cristales-final",
+      "visualId": "ofrenda:cristales-final:visual"
     }
   ],
   "sources": [
@@ -7202,6 +12673,251 @@
       "label": "Pro Game Guides · mecanismos",
       "reviewStatus": "consultado-2026-12-06",
       "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-61",
+      "url": "https://help.bungie.net/hc/es/articles/4408041224852-A%C3%B1os-de-Destiny",
+      "label": "Bungie · Años de Destiny",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-62",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/",
+      "label": "ThePsychDr · Índice de misiones excepcionales",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-63",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/derealize",
+      "label": "ThePsychDr · recorrido",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-64",
+      "url": "https://www.dualshockers.com/destiny-2-derealize-exotic-mission-guide/",
+      "label": "Referencia independiente · mecánicas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-65",
+      "url": "https://game.antewise.com/guides/d2-derealize-escape/",
+      "label": "Referencia adicional · detalles",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-66",
+      "url": "https://www.bungie.net/7/es/News/Article/twid_03_20_2025",
+      "label": "Referencia complementaria",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-67",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/kells-fall",
+      "label": "ThePsychDr · recorrido",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-68",
+      "url": "https://d2.destinygamewiki.com/wiki/Kell%27s_Fall",
+      "label": "Referencia independiente · mecánicas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-69",
+      "url": "https://www.destinypedia.com/Kell%27s_Fall",
+      "label": "Referencia adicional · detalles",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-70",
+      "url": "https://www.bungie.net/7/es/News/Article/destiny_update_9_7_0_1",
+      "label": "Referencia complementaria",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-71",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/heliostat",
+      "label": "ThePsychDr · recorrido",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-72",
+      "url": "https://game.antewise.com/guides/d2-heliostat-mission-guide/",
+      "label": "Referencia independiente · mecánicas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-73",
+      "url": "https://www.destinypedia.com/Heliostat",
+      "label": "Referencia adicional · detalles",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-74",
+      "url": "https://www.bungie.net/7/es/News/Article/destiny_update_9_5_0_5",
+      "label": "Referencia complementaria",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-75",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/encore",
+      "label": "ThePsychDr · recorrido",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-76",
+      "url": "https://d2.destinygamewiki.com/wiki/Encore",
+      "label": "Referencia independiente · mecánicas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-77",
+      "url": "https://arcader.org/news/how-to-complete-the-encore-exotic-mission-and-earn-choir-of-one-in-destiny-2/",
+      "label": "Referencia adicional · detalles",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-78",
+      "url": "https://canary.shacknews.com/article/141186/encore-exotic-mission-destiny-2",
+      "label": "Referencia complementaria",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-79",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/starcrossed",
+      "label": "ThePsychDr · recorrido",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-80",
+      "url": "https://d2.destinygamewiki.com/wiki/Starcrossed",
+      "label": "Referencia independiente · mecánicas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-81",
+      "url": "https://canary.shacknews.com/article/138173/starcrossed-wish-keeper-mission-destiny-2",
+      "label": "Referencia adicional · detalles",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-82",
+      "url": "https://press.bungie.com/New-Destiny-2-Exotic-Mission-Starcrossed-Now-Available",
+      "label": "Referencia complementaria",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-83",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/vox-obscura",
+      "label": "ThePsychDr · recorrido",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-84",
+      "url": "https://d2.destinygamewiki.com/wiki/Vox_Obscura",
+      "label": "Referencia independiente · mecánicas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-85",
+      "url": "https://progameguides.com/destiny/how-to-complete-vox-obscura-in-destiny-2/",
+      "label": "Referencia adicional · detalles",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-86",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/node-avalon",
+      "label": "ThePsychDr · recorrido",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-87",
+      "url": "https://www.gamesradar.com/destiny-2-vexcalibur-avalon-the-variable-exotic-quest/",
+      "label": "Referencia independiente · mecánicas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-88",
+      "url": "https://www.pcgamer.com/destiny-2-avalon-secrets/",
+      "label": "Referencia adicional · detalles",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-89",
+      "url": "https://www.destiny.wiki/wiki/Variant_Stalker_Brakion",
+      "label": "Referencia complementaria",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-90",
+      "url": "https://thepsychdr.com/destiny/pinnacle-ops/oblation",
+      "label": "ThePsychDr · recorrido",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-91",
+      "url": "https://www.gamesradar.com/games/destiny/destiny-2-oblation-culls-shadow-exotic-quest/",
+      "label": "Referencia independiente · mecánicas",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-92",
+      "url": "https://game.antewise.com/guides/d2-culls-shadow-unlock/",
+      "label": "Referencia adicional · detalles",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-93",
+      "url": "https://www.shacknews.com/article/149588/how-to-complete-the-oblation-bloodline-exotic-mission-in-destiny-2",
+      "label": "Referencia complementaria",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-94",
+      "url": "https://www.shacknews.com/article/149612/how-to-complete-the-oblation-soulfed-exotic-mission-in-destiny-2",
+      "label": "Shacknews · Soulfed",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "hito-v2-source-95",
+      "url": "https://game.antewise.com/guides/d2-oblation-immolation-guide/",
+      "label": "Antewise · Immolation",
+      "reviewStatus": "consultado-2026-12-06",
+      "verifiedAt": "2026-12-06"
     }
   ],
   "equipment": [
@@ -7244,6 +12960,46 @@
       "id": "escudo-de-serafin:equipment",
       "activityId": "escudo-de-serafin",
       "text": "Arma primaria de buena precisión para paneles, especial de limpieza y pesada contra brigadas y jefe. Resistencia al elemento de amenaza y a área, munición pesada, curación por orbes. Priorizar supervivencia en salas sin reaparición. Conservar solar actual."
+    },
+    {
+      "id": "despersonalizacion:equipment",
+      "activityId": "despersonalizacion",
+      "text": "Arma de limpieza, especial contra ogros y pesada para ventanas de daño. No activar Trascendencia con un orbe poseído. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+    },
+    {
+      "id": "caida-del-kell:equipment",
+      "activityId": "caida-del-kell",
+      "text": "Arma de limpieza de repugnantes y pesada de ráfaga para ventanas breves. Evitar explosivos cercanos. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+    },
+    {
+      "id": "heliostato:equipment",
+      "activityId": "heliostato",
+      "text": "Arma de precisión para nodos, especial contra minotauros y wyverns, pesada para el Valus. La resistencia no sustituye la Protección psiónica. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+    },
+    {
+      "id": "bis:equipment",
+      "activityId": "bis",
+      "text": "Precisión para hombros y pecho del atormentador; limpieza vex y pesada contra la hidra. Coordinar los módulos entre ambos. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+    },
+    {
+      "id": "estrellas-errantes:equipment",
+      "activityId": "estrellas-errantes",
+      "text": "Precisión contra falanges, especial contra wyverns, pesada a distancia para la hidra. Renovar los efectos de misión: no se sustituyen con armadura. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+    },
+    {
+      "id": "vox-obscura:equipment",
+      "activityId": "vox-obscura",
+      "text": "Arma de distancia y limpieza para búnker; pesada contra Qabix. Revisar campeones y reloj según dificultad. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+    },
+    {
+      "id": "avalon:equipment",
+      "activityId": "avalon",
+      "text": "Primaria precisa para códigos, especial contra vex y pesada para Brakion. Evitar daño explosivo cerca de formas incorrectas. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
+    },
+    {
+      "id": "ofrenda:equipment",
+      "activityId": "ofrenda",
+      "text": "Arma del Dolor (por ejemplo Thorn) para desbloqueo y runas; luego Cull’s Shadow para sus libros y runas. Movilidad y pesada de ráfaga. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable."
     }
   ],
   "reminders": [
@@ -7288,62 +13044,5 @@
       "stepIds": []
     }
   ],
-  "hitoDirectory": [
-    {
-      "id": "hito-pending-0",
-      "name": "Derealize",
-      "reward": "Barrow-Dyad",
-      "status": "pendiente-guia-propia",
-      "sourceId": "hito-source-42",
-      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
-    },
-    {
-      "id": "hito-pending-1",
-      "name": "Kell’s Fall",
-      "reward": "Slayer’s Fang",
-      "status": "pendiente-guia-propia",
-      "sourceId": "hito-source-42",
-      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
-    },
-    {
-      "id": "hito-pending-2",
-      "name": "Oblation (Ofrenda; tres partes)",
-      "reward": "Cull's Shadow",
-      "status": "pendiente-guia-propia",
-      "sourceId": "hito-source-42",
-      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
-    },
-    {
-      "id": "hito-pending-3",
-      "name": "Heliostat",
-      "reward": "Wolfsbane",
-      "status": "pendiente-guia-propia",
-      "sourceId": "hito-source-42",
-      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
-    },
-    {
-      "id": "hito-pending-4",
-      "name": "Encore",
-      "reward": "Choir of One",
-      "status": "pendiente-guia-propia",
-      "sourceId": "hito-source-42",
-      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
-    },
-    {
-      "id": "hito-pending-5",
-      "name": "Estrellas errantes (Starcrossed)",
-      "reward": "Wish-Keeper",
-      "status": "pendiente-guia-propia",
-      "sourceId": "hito-source-42",
-      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
-    },
-    {
-      "id": "hito-pending-6",
-      "name": "Vox Obscura",
-      "reward": "Dead Messenger",
-      "status": "pendiente-guia-propia",
-      "sourceId": "hito-source-42",
-      "referenceUrl": "https://thepsychdr.com/destiny/pinnacle-ops/"
-    }
-  ]
+  "hitoDirectory": []
 }

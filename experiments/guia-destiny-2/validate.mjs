@@ -30,7 +30,9 @@ const catalog=JSON.parse(fs.readFileSync(new URL("../../site/experiments.json",r
 console.log(db.activities.length+" activities, "+db.steps.length+" steps, "+db.secrets.length+" secrets, "+db.visuals.length+" visuals, relational integrity, migration and publication parity OK.");
 
 assert.ok(Array.isArray(db.hitoDirectory));
-const hitoIds=new Set(db.activities.filter(a=>a.type==="hito").map(a=>a.id));for(const id of ["hora-cero","el-susurro","presagio","escudo-de-serafin"])assert.ok(hitoIds.has(id));
-assert.equal(db.hitoDirectory.length,7);for(const p of db.hitoDirectory){has("sources",p.sourceId);assert.equal(new URL(p.referenceUrl).protocol,"https:");assert.equal(p.status,"pendiente-guia-propia")}
+const hitoIds=new Set(db.activities.filter(a=>a.type==="hito").map(a=>a.id));for(const id of ["hora-cero","el-susurro","presagio","escudo-de-serafin","despersonalizacion","caida-del-kell","heliostato","bis","estrellas-errantes","vox-obscura","avalon","ofrenda"])assert.ok(hitoIds.has(id));
+assert.equal(db.hitoDirectory.length,0);for(const p of db.hitoDirectory){has("sources",p.sourceId);assert.equal(new URL(p.referenceUrl).protocol,"https:");assert.equal(p.status,"pendiente-guia-propia")}
 assert.equal(read("guias/hitos/index.html"),read("guias/hitos/index.html",pub));
 assert.match(read("guias/index.html"),/Operaciones hito/);assert.match(read("guias/hitos/index.html"),/hora-cero\.html/);
+
+assert.equal(hitoIds.size,12);for(const a of db.activities.filter(a=>a.type==='hito'))assert.ok(read('guias/hitos/index.html').includes(a.id+'.html'));const ofrenda=db.steps.filter(s=>s.activityId==='ofrenda');assert.ok(ofrenda.some(s=>s.legacyId==='soulfed-unlock')&&ofrenda.some(s=>s.legacyId==='seis')&&ofrenda.some(s=>s.legacyId==='cristales-final'));

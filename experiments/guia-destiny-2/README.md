@@ -108,3 +108,7 @@ Fuente canónica: `content/knowledge.json`; presentación: `assets/guide.css` y 
 ## Operaciones hito — primera ampliación (6 de diciembre de 2026)
 
 Cuatro recorridos iniciales (Hora cero, El susurro, Presagio y Operación: Escudo de serafín) y siete referencias de catálogo pendientes. Se conserva íntegramente el contenido de mazmorras. La categoría `hito` usa el mismo motor y plantilla; `hitoDirectory` distingue las referencias externas de las guías disponibles. Fuentes y enlaces en el JSON. Sin imágenes ajenas ni datos de inventario; pendiente prueba en juego y verificación de secretos avanzados. Abrir desde `guias/hitos/`.
+
+## Operaciones hito — segunda ampliación (6 de diciembre de 2026)
+
+Ocho guías nuevas, 68 pasos: Despersonalización, La caída del kell, Heliostato, Bis, Estrellas errantes, Vox Obscura, Avalon y Ofrenda (desbloqueo y tres misiones). Se corrige la omisión de Avalon al contrastar el catálogo. Doce guías de hitos y cuatro mazmorras. Recorridos iniciales, pendientes de validación en juego, localización secundaria y secretos exhaustivos. Se preservan las guías anteriores.

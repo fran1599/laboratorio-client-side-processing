@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-06",
+  "reviewedAt": "2026-12-08",
   "activities": [
     {
       "id": "equilibrio",
@@ -209,8 +209,8 @@
       "legacyKey": "hito-legacy:despersonalizacion",
       "legacyFieldKey": "hito-legacy-field:despersonalizacion",
       "legacyMode": "none",
-      "reviewStatus": "guia-inicial-pendiente-validacion-en-juego",
-      "reviewedAt": "2026-12-06",
+      "reviewStatus": "guia-general-y-conquista-maestra-pendiente-validacion-en-juego",
+      "reviewedAt": "2026-12-08",
       "sourceIds": [
         "hito-source-40",
         "hito-v2-source-61",
@@ -218,13 +218,25 @@
         "hito-v2-source-63",
         "hito-v2-source-64",
         "hito-v2-source-65",
-        "hito-v2-source-66"
+        "hito-v2-source-66",
+        "hito-v2-source-74",
+        "derealize-master-forum",
+        "derealize-master-community",
+        "derealize-master-rank",
+        "derealize-master-solo",
+        "derealize-master-wiki",
+        "derealize-master-archetypes",
+        "derealize-master-hunter-video"
       ],
       "preparationSourceIds": [
         "hito-source-40",
-        "hito-v2-source-62"
+        "hito-v2-source-62",
+        "hito-v2-source-74",
+        "derealize-master-forum",
+        "derealize-master-community",
+        "derealize-master-rank"
       ],
-      "notes": "Derealize. Recompensa: Díada del Túmulo. Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Síntesis inicial, no probada en juego. Nombres secundarios y secretos pendientes de verificación; comprobar variantes y recompensas."
+      "notes": "Derealize: misión excepcional de Herejía en el Acorazado, donde dos planos de realidad se superponen. La variante Conquista maestra es distinta de una Operación hito configurada en Maestro: para rango de guardián 8, seleccionar la entrada de Conquistas y verificar progreso en Viaje. Dificultad editorial de la conquista: 5/5; se aconsejan tres guardianes si el dúo tiene dificultades. Los seis pasos cubren ambas variantes; las advertencias de reloj, Haste y reanimaciones son específicas de conquista según testimonios de junio-noviembre de 2026. Bungie amplió el reloj en enero; 30 min reportados en noviembre, no verificados en cliente. Consultar lista exacta de modificadores, poder y disponibilidad antes del lanzamiento. Recompensa de la misión: Díada del Túmulo. No se certifica recompensa de cada intento de conquista. No desviarse por secretos en la conquista. Nombres secundarios provisionales cuando no consta localización oficial."
     },
     {
       "id": "caida-del-kell",
@@ -5822,29 +5834,29 @@
       "order": 0,
       "legacyId": "ojos",
       "title": "Cruzar el Acorazado",
-      "objective": "Busquen cobertura cuando suba el indicador. Limpien el corredor.",
-      "context": "Eviten la mirada de los ojos flotantes: acumula terror.",
-      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "objective": "Atravesar el Acorazado y abrir el portal sin agotar reanimaciones.",
+      "context": "Los ojos flotantes acumulan un perjuicio al exponerse a su mirada; rompan la línea de visión. En conquista se reportan tormentos, enemigos de barrera voladores y daño por inmovilidad. No confundir la seguridad de una cobertura con quedarse quieto indefinidamente.",
+      "roles": "A controla ojos y campeones; B concentra fuego de precisión en tormentos. Ambos avanzan juntos; alternar atención a enemigos menores y jefes.",
       "actions": [
         {
           "id": "a0",
-          "text": "Busquen cobertura cuando suba el indicador",
+          "text": "Corten línea de visión con los ojos y muévanse dentro de cobertura.",
           "legacyKey": "ojos-0"
         },
         {
           "id": "a1",
-          "text": "Limpien el corredor",
+          "text": "Aturdan barreras cuando levanten escudo; a los tormentos, rompan puntos débiles de hombros y luego pecho. No usar daño explosivo como única respuesta.",
           "legacyKey": "ojos-1"
         },
         {
           "id": "a2",
-          "text": "Derroten al subyugador que bloquea el portal",
+          "text": "Derroten al subyugador que bloquea el portal; eviten encuentros no obligatorios únicamente si la ruta queda abierta.",
           "legacyKey": "ojos-2"
         }
       ],
-      "look": "Ojos e indicador de terror",
-      "success": "Portal abierto",
-      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "look": "Ojos flotantes, indicadores de perjuicio, puntos brillantes del tormento y escudos de campeón.",
+      "success": "Portal disponible y ambos vivos.",
+      "tip": "Conquista: no gasten toda la pesada en enemigos menores. Si hay Haste, no se queden estáticos; salgan de la trayectoria de embestidas y agarres antes de activar la súper.",
       "optional": false,
       "terms": [
         [
@@ -5856,7 +5868,12 @@
         "hito-v2-source-63",
         "hito-v2-source-64",
         "hito-v2-source-65",
-        "hito-v2-source-66"
+        "hito-v2-source-66",
+        "derealize-master-forum",
+        "derealize-master-community",
+        "derealize-master-rank",
+        "derealize-master-solo",
+        "derealize-master-wiki"
       ]
     },
     {
@@ -5866,34 +5883,34 @@
       "order": 1,
       "legacyId": "vrhiisk",
       "title": "Romper la inmunidad de Vrhiisk",
-      "objective": "Eliminen los ogros. Recojan una reliquia y cárguenla con bajas.",
-      "context": "Al protegerse el jefe, los ogros entregan reliquias necesarias para quitarle el escudo.",
-      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "objective": "Quitar las inmunidades de Vrhiisk y derrotarlo.",
+      "context": "El subyugador se protege y aparecen ogros. La reliquia poseída se carga con bajas y se deposita en la corrupción indicada. Se necesitan dos ciclos de reliquia. Algunos testimonios de conquista hablan de 15 bajas por carga; verificar el medidor, no asumir que el número es fijo.",
+      "roles": "A recoge y carga la reliquia con enemigos débiles; B elimina amenazas fuertes, protege a A y reserva enemigos menores para que A complete las bajas. Intercambiar en la segunda reliquia si conviene.",
       "actions": [
         {
           "id": "a0",
-          "text": "Eliminen los ogros",
+          "text": "Eliminen ogros y localicen las reliquias; no recojan ambas por reflejo.",
           "legacyKey": "vrhiisk-0"
         },
         {
           "id": "a1",
-          "text": "Recojan una reliquia y cárguenla con bajas",
+          "text": "Quien porta la reliquia mata enemigos débiles con ella hasta que se confirme la carga; el compañero controla enemigos peligrosos sin robar bajas necesarias.",
           "legacyKey": "vrhiisk-1"
         },
         {
           "id": "a2",
-          "text": "Deposítenla en la corrupción indicada",
+          "text": "Depositen la carga en el punto marcado por el objetivo.",
           "legacyKey": "vrhiisk-2"
         },
         {
           "id": "a3",
-          "text": "Repitan con la segunda y terminen al jefe",
+          "text": "Repitan con la segunda reliquia; ataquen al jefe cuando pierda inmunidad. Reserven una súper de daño para terminarlo si es seguro.",
           "legacyKey": "vrhiisk-3"
         }
       ],
-      "look": "Orbes poseídos y corrupción",
-      "success": "Vrhiisk derrotado",
-      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "look": "Orbe poseído, indicador de carga, corrupción marcada, escudo del jefe.",
+      "success": "Vrhiisk derrotado y ruta siguiente abierta.",
+      "tip": "No activar Trascendencia mientras se porta una reliquia. Si el indicador no avanza, confirmar que las bajas las hace el portador; no malgastar pesada contra el escudo.",
       "optional": false,
       "terms": [
         [
@@ -5905,7 +5922,12 @@
         "hito-v2-source-63",
         "hito-v2-source-64",
         "hito-v2-source-65",
-        "hito-v2-source-66"
+        "hito-v2-source-66",
+        "derealize-master-forum",
+        "derealize-master-community",
+        "derealize-master-rank",
+        "derealize-master-solo",
+        "derealize-master-wiki"
       ]
     },
     {
@@ -5915,39 +5937,39 @@
       "order": 2,
       "legacyId": "runas",
       "title": "Resolver No Escape",
-      "objective": "Anoten las cuatro runas de izquierda a derecha. Párense en la placa.",
-      "context": "La secuencia de cuatro runas de la pared determina el orden. La placa revela una runa y una flecha.",
-      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "objective": "Salir del bucle entrando las cuatro runas en orden.",
+      "context": "La pared muestra cuatro símbolos que constituyen la secuencia; la placa permite viajar entre salas. La flecha indica hacia dónde salir para confirmar la runa actual. En conquista Haste puede castigar la espera; llegar con curación y vida alta.",
+      "roles": "A lee la secuencia en voz alta y lleva el conteo; B confirma flecha y símbolo. No salgan de la placa en direcciones aleatorias.",
       "actions": [
         {
           "id": "a0",
-          "text": "Anoten las cuatro runas de izquierda a derecha",
+          "text": "Memoricen o anoten los cuatro símbolos de la pared de izquierda a derecha, usando nombres propios.",
           "legacyKey": "runas-0"
         },
         {
           "id": "a1",
-          "text": "Párense en la placa",
+          "text": "Párense sobre la placa y lean la runa actual y flecha del suelo.",
           "legacyKey": "runas-1"
         },
         {
           "id": "a2",
-          "text": "Si la runa coincide con la siguiente, salgan en dirección de la flecha",
+          "text": "Si la runa es la que toca, salgan de la placa exactamente hacia la flecha.",
           "legacyKey": "runas-2"
         },
         {
           "id": "a3",
-          "text": "Si no coincide, permanezcan en la placa hasta el traslado",
+          "text": "Si no corresponde, permanezcan sobre la placa hasta el transporte automático. Si Haste está activo, prueben desplazamiento corto sin salir del área y usen curación si es preciso; no está validado en cliente.",
           "legacyKey": "runas-3"
         },
         {
           "id": "a4",
-          "text": "Repitan las cuatro",
+          "text": "Repitan hasta ingresar las cuatro runas en el orden correcto.",
           "legacyKey": "runas-4"
         }
       ],
-      "look": "Placa circular, runa frontal y flecha",
-      "success": "Encierro disuelto",
-      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "look": "Cuatro runas en pared, placa circular, flecha y símbolo de la sala.",
+      "success": "La barrera desaparece y se abre el camino.",
+      "tip": "No memorizar un código de otro vídeo como universal. La solución es el orden observado, no el orden de las salas. Practicar este tramo sin reloj.",
       "optional": false,
       "terms": [
         [
@@ -5959,7 +5981,12 @@
         "hito-v2-source-63",
         "hito-v2-source-64",
         "hito-v2-source-65",
-        "hito-v2-source-66"
+        "hito-v2-source-66",
+        "derealize-master-forum",
+        "derealize-master-community",
+        "derealize-master-rank",
+        "derealize-master-solo",
+        "derealize-master-wiki"
       ]
     },
     {
@@ -5969,29 +5996,29 @@
       "order": 3,
       "legacyId": "cristales",
       "title": "Cruzar pistones y cristales",
-      "objective": "Esperen los huecos de los pistones. Localicen cristales a ambos lados del abismo.",
-      "context": "Los pistones bloquean pasos y tres cristales mantienen el campo de fuerza.",
-      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "objective": "Superar el salto con pistones y desactivar la barrera.",
+      "context": "El muro alterna aberturas y obstáculos letales; tres cristales de Colmena sostienen la barrera. Orientación aproximada mirando hacia la salida: uno a la izquierda y dos a la derecha; confirmar visualmente.",
+      "roles": "A hace primero los saltos y avisa cuándo aparece una abertura; B sigue y busca cristales, evitando saltar encima de A.",
       "actions": [
         {
           "id": "a0",
-          "text": "Esperen los huecos de los pistones",
+          "text": "Esperen la abertura de los pistones; usen saltos controlados y aterricen en superficies seguras.",
           "legacyKey": "cristales-0"
         },
         {
           "id": "a1",
-          "text": "Localicen cristales a ambos lados del abismo",
+          "text": "Busquen cristales en ambos lados del abismo desde plataformas estables.",
           "legacyKey": "cristales-1"
         },
         {
           "id": "a2",
-          "text": "Destruyan los tres",
+          "text": "Destruyan los tres cristales y comprueben que la barrera se retira antes de saltar.",
           "legacyKey": "cristales-2"
         }
       ],
-      "look": "Cristales de Colmena y campo de fuerza",
-      "success": "Barrera desactivada",
-      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "look": "Cristales brillantes, muros con pistones, huecos y campo de fuerza.",
+      "success": "Barrera desactivada y paso abierto.",
+      "tip": "Perder una reanimación por apuro es peor que esperar un ciclo de pistón. Mantengan movimiento seguro si Haste está activo; no apuren saltos ciegos.",
       "optional": false,
       "terms": [
         [
@@ -6003,7 +6030,12 @@
         "hito-v2-source-63",
         "hito-v2-source-64",
         "hito-v2-source-65",
-        "hito-v2-source-66"
+        "hito-v2-source-66",
+        "derealize-master-forum",
+        "derealize-master-community",
+        "derealize-master-rank",
+        "derealize-master-solo",
+        "derealize-master-wiki"
       ]
     },
     {
@@ -6013,34 +6045,34 @@
       "order": 4,
       "legacyId": "xir",
       "title": "Alternar realidades",
-      "objective": "Recojan el arma del altar si aparece. Dañen al caballero material.",
-      "context": "La copia material del caballero es vulnerable; las corrupciones permiten regresar del plano poseído.",
-      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "objective": "Derrotar a Xir-Kuur alternando planos.",
+      "context": "Dos caballeros representan las dos realidades. Ataquen el objetivo vulnerable del plano actual. Las corrupciones de la dimensión poseída controlan el retorno o la fase; además, la energía del suelo obliga a desplazarse.",
+      "roles": "A identifica al caballero vulnerable y canta cada cambio de fase; B elimina enemigos cercanos y corrupciones. Ambos se concentran en el jefe durante la ventana de daño.",
       "actions": [
         {
           "id": "a0",
-          "text": "Recojan el arma del altar si aparece",
+          "text": "Recojan el arma del altar únicamente si aparece y si la mecánica lo pide.",
           "legacyKey": "xir-0"
         },
         {
           "id": "a1",
-          "text": "Dañen al caballero material",
+          "text": "Dañen al caballero material mientras sea vulnerable; guarden súper y pesada si está inmune.",
           "legacyKey": "xir-1"
         },
         {
           "id": "a2",
-          "text": "Al cambiar de plano rompan las corrupciones",
+          "text": "Cuando cambie el plano, destruyan las corrupciones correspondientes y ataquen al objetivo vulnerable; verifiquen el indicador.",
           "legacyKey": "xir-2"
         },
         {
           "id": "a3",
-          "text": "Repitan evitando la energía del suelo",
+          "text": "Repitan alternando objetivos y moviéndose hacia plataformas seguras si el suelo se cubre de energía.",
           "legacyKey": "xir-3"
         }
       ],
-      "look": "Caballero material y copia etérea",
-      "success": "Versión vulnerable derrotada",
-      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "look": "Caballero material, copia etérea, corrupciones y energía del suelo.",
+      "success": "Objetivo vulnerable derrotado y objetivo de escape visible.",
+      "tip": "No quedarse inmóvil en el Pozo o grieta si Haste o el suelo lo castigan. Evitar ráfagas largas si la fase está a punto de cambiar. Si se acaba el reloj, testimonios indican pérdida de reanimaciones: priorizar no morir y seguir solo si el juego permite continuar.",
       "optional": false,
       "terms": [
         [
@@ -6052,7 +6084,12 @@
         "hito-v2-source-63",
         "hito-v2-source-64",
         "hito-v2-source-65",
-        "hito-v2-source-66"
+        "hito-v2-source-66",
+        "derealize-master-forum",
+        "derealize-master-community",
+        "derealize-master-rank",
+        "derealize-master-solo",
+        "derealize-master-wiki"
       ]
     },
     {
@@ -6062,29 +6099,29 @@
       "order": 5,
       "legacyId": "escape",
       "title": "Sellar la salida",
-      "objective": "Sigan el objetivo de escape. Reúnanse sobre la placa de la puerta.",
-      "context": "La secuencia final puede exigir escapar de la forma colosal, no combatirla.",
-      "roles": "A coordina la mecánica y comunica el siguiente objetivo; B limpia enemigos, confirma indicadores y protege. Intercambien según la situación.",
+      "objective": "Escapar de la forma colosal y sellar la puerta.",
+      "context": "La aparición final no implica una fase de daño convencional: sigan el marcador de escape y ocupen la placa exterior para cerrar la sala.",
+      "roles": "A marca ruta de salida, B confirma que nadie queda atrás. Los dos se reúnen en la placa.",
       "actions": [
         {
           "id": "a0",
-          "text": "Sigan el objetivo de escape",
+          "text": "Cuando el objetivo indique escapar, abandonen la sala sin gastar munición en la forma colosal.",
           "legacyKey": "escape-0"
         },
         {
           "id": "a1",
-          "text": "Reúnanse sobre la placa de la puerta",
+          "text": "Mantengan la placa exterior ocupada hasta sellar la puerta; si hay daño por inmovilidad, curen y muévanse dentro del área si es posible.",
           "legacyKey": "escape-1"
         },
         {
           "id": "a2",
-          "text": "Confirmen compleción y recompensa",
+          "text": "Esperen la pantalla de finalización; en Viaje revisen que se registró la conquista.",
           "legacyKey": "escape-2"
         }
       ],
-      "look": "Placa de salida y puerta",
-      "success": "Misión registrada",
-      "tip": "Confirmen el indicador de éxito antes de avanzar. Si hay inmunidad, resuelvan primero la mecánica; si hay reloj, revisen el tiempo y manténganse juntos.",
+      "look": "Marcador de salida, puerta, placa exterior y pantalla de resultados.",
+      "success": "Misión completada y, si entraron por Conquistas, progreso del rango comprobado.",
+      "tip": "Si el rango no avanza, verificar que fue Conquista maestra y no Maestro de Operaciones hito. No afirmar que un fallo se arregla repitiendo sin comprobar.",
       "optional": false,
       "terms": [
         [
@@ -6096,7 +6133,12 @@
         "hito-v2-source-63",
         "hito-v2-source-64",
         "hito-v2-source-65",
-        "hito-v2-source-66"
+        "hito-v2-source-66",
+        "derealize-master-forum",
+        "derealize-master-community",
+        "derealize-master-rank",
+        "derealize-master-solo",
+        "derealize-master-wiki"
       ]
     },
     {
@@ -9280,7 +9322,7 @@
     },
     {
       "id": "despersonalizacion:prep",
-      "text": "Operaciones hito: comprobar dificultad, licencia y acceso en el Director. No asumir requisitos de la antigua campaña. Recompensa: Díada del Túmulo."
+      "text": "Para rango 8: entrar en Conquistas > Conquista maestra: Despersonalización, no en la misión hito Maestro. Revisar reloj, reanimaciones, amenaza elemental, incrementadores, campeones, restricciones y poder efectivo; preparar equipo antes de entrar. Testimonios recientes mencionan 30 minutos, Haste (daño por inmovilidad) y campeones de barrera; no se pudo confirmar la ficha exacta del cliente. Practicar recorrido normal antes. Evitar secretos en el intento de rango."
     },
     {
       "id": "caida-del-kell:prep",
@@ -13037,6 +13079,55 @@
       "label": "LFCARRY · configuraciones PvE 2026, referencia secundaria",
       "reviewStatus": "consultado-2026-12-06",
       "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "derealize-master-forum",
+      "url": "https://www.bungie.net/en/Forums/Post/265293506?page=0&sort=0",
+      "label": "Foro de Bungie · 23/06/2026, Haste y pérdida de reanimaciones (testimonio)",
+      "reviewStatus": "consultado-2026-12-08",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "derealize-master-community",
+      "url": "https://www.reddit.com/r/destiny2/comments/1vqxa7c/finally/",
+      "label": "Comunidad · agosto 2026, consejos de conquista, tormentos y reliquia (testimonio)",
+      "reviewStatus": "consultado-2026-12-08",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "derealize-master-rank",
+      "url": "https://www.reddit.com/r/destiny2/comments/1xy2h9n/im_stuck_on_my_current_guardian_rank/",
+      "label": "Comunidad · noviembre 2026, distinción de conquista y misión, reloj de 30 min reportado",
+      "reviewStatus": "consultado-2026-12-08",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "derealize-master-solo",
+      "url": "https://www.reddit.com/r/DestinyTheGame/comments/1ut6wee/after_a_ton_of_failure_finally_soloed_master/",
+      "label": "Comunidad · julio 2026, recorrido de conquista y rompecabezas",
+      "reviewStatus": "consultado-2026-12-08",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "derealize-master-wiki",
+      "url": "https://www.destinypedia.com/Exotic_Mission_%22Derealize%22",
+      "label": "Destinypedia · contexto y recorrido",
+      "reviewStatus": "consultado-2026-12-08",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "derealize-master-archetypes",
+      "url": "https://www.bungie.net/7/es/News/Article/twid_06_26_2025",
+      "label": "Bungie · arquetipos originales de armadura 3.0",
+      "reviewStatus": "consultado-2026-12-08",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "derealize-master-hunter-video",
+      "url": "https://www.youtube.com/watch?v=YpwV1bBAajU",
+      "label": "Vídeo de finalización individual Cazadora, 24/06/2026; no certifica balance actual",
+      "reviewStatus": "consultado-2026-12-08",
+      "verifiedAt": "2026-12-08"
     }
   ],
   "equipment": [
@@ -13243,25 +13334,25 @@
     {
       "id": "despersonalizacion:equipment",
       "activityId": "despersonalizacion",
-      "text": "Arma de limpieza, especial contra ogros y pesada para ventanas de daño. No activar Trascendencia con un orbe poseído. Mods orientativos: resistencia al elemento de amenaza, resistencia de área, recuperación de munición y curación por orbes. Mantener solar actual; no es una configuración DIM importable.",
+      "text": "CONQUISTA MAESTRA: prioridad de armas: 1) primaria de precisión o adaptable con icono Barrera (p. ej., pulso o explorador de armazón compatible; revisar icono), 2) especial de precisión como francotirador o fusión lineal especial si disponible, para hombros y pecho de tormentos; alternativa pistola con cohetes o lanzagranadas micromisiles (Imparable) para limpieza si el compañero cubre precisión, 3) pesada de precisión como fusión lineal de armazón adaptable (Barrera) o ametralladora de precisión si dispone de ella; lanzacohetes con rastreo para jefes sin puntos débiles, no a quemarropa. Excepcional alternativo: Arbalesta para barreras, o Microcosmos para daño sostenido si se dispone; comprobar icono y restricciones. Hoja práxica útil para bloquear proyectiles y movimiento si se domina, pero no sustituye el daño de precisión a tormentos. Cada jugador debería cubrir Barrera; repartir Imparable/Sobrecarga solo si el panel los exige. Desde 9.7.0 los anticampeones son intrínsecos al armazón, no al artefacto. Elegir artefacto por sinergia elemental, orbes, supervivencia y daño; no asumir incrementadores del hito normal. Set: cuatro piezas de Psique Rebelde, si ya se dispone, recuperan salud en movimiento (30 por segundo fuera del Crisol en 9.7.0); comprobar efecto vigente y no sacrificar estadísticas ni excepcional. Alternativa 2+2 solo si los efectos reales complementan curación/defensa. Mantener 1 excepcional de armadura; seleccionar piezas por arquetipo y tercera estadística. Reloj reportado 30 min (no validado): objetivos orientativos, no límites oficiales, portal y primer jefe antes de mitad de reloj, reservar margen amplio para jefe final. Recomendación dúo: Cazadora solar + Hechicera solar de curación; si caen demasiado, Cazadora vacío de rescates o tercer Titán. Sin inventario actualizado no hay DIM importable.",
       "classRecommendations": [
         {
           "class": "cazadora",
-          "primaryId": "h-solar",
-          "alternateId": "h-void",
-          "encounters": "Aplicar las armas y mecánicas de la recomendación compartida. Priorizar movimiento y supervivencia; invisibilidad alternativa para interacciones o rescates, no reemplaza mecánicas."
+          "primaryId": "derealize-h-solar",
+          "alternateId": "derealize-h-void",
+          "encounters": "Priorizar arma de precisión y Barrera en inicio; daño puntual cuando el jefe no esté inmune. Vacío facilita rescates y portador, pero no protege de Haste."
         },
         {
           "class": "titan",
-          "primaryId": "t-void",
-          "alternateId": "t-solar",
-          "encounters": "Cubrir a quien porta reliquia; proteger en refugios frente a terror. No interrumpir los pasos de la placa de runas."
+          "primaryId": "derealize-t-void",
+          "alternateId": "derealize-t-solar",
+          "encounters": "Proteger al portador de la reliquia y controlar enemigos; reservar sobreescudo y curación para placa y jefe final; evitar permanecer en una cúpula inmóvil."
         },
         {
           "class": "hechicera",
-          "primaryId": "w-solar",
-          "alternateId": "w-void",
-          "encounters": "Curación móvil para tránsito y portador de orbe; usar daño a distancia al caballero material, retirarse al cambiar de plano."
+          "primaryId": "derealize-w-solar",
+          "alternateId": "derealize-w-void",
+          "encounters": "Granada curativa durante traslados, carga de reliquia y placa; Pozo para una ventana segura, salir si el suelo o Haste lo exigen."
         }
       ]
     },
@@ -14286,6 +14377,124 @@
       ],
       "reviewedAt": "2026-12-06",
       "status": "orientativo-no-probado-en-juego"
+    },
+    {
+      "id": "derealize-h-solar",
+      "class": "cazadora",
+      "subclass": "Solar",
+      "exotic": "Conservar excepcional solar habitual; alternativa Halcón Celestial (Celestial Nighthawk) si usa Pistola dorada de precisión",
+      "role": "Daño puntual de precisión y movilidad",
+      "setup": "Conservar los aspectos, fragmentos, esquiva, cuerpo a cuerpo y súper habituales de Franco. Granada curativa opcional si falta curación. Con Halcón Celestial, usar Pistola dorada de precisión en ventanas sin inmunidad; no cambiar a esta alternativa si rompe su ciclo de supervivencia.",
+      "stats": "Salud + Armas + Súper. Mezclar Bastión (Salud/Clase), Rompedor de Asedios (Salud/Granada), Coloso (Súper/Salud) o Portento (Armas/Súper); objetivo orientativo Salud alrededor de 100 y luego la estadística de su ciclo, no umbral obligatorio.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Potencia de fuego o Manos a la obra según uso) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "sourceIds": [
+        "hito-source-40",
+        "derealize-master-archetypes",
+        "build-source-103",
+        "build-source-104",
+        "build-source-105"
+      ],
+      "reviewedAt": "2026-12-08",
+      "status": "orientativo-conquista-no-probado-en-juego"
+    },
+    {
+      "id": "derealize-h-void",
+      "class": "cazadora",
+      "subclass": "Vacío",
+      "exotic": "Omnioculus (rescate/apoyo); alternativa Gyrfalcon’s Hauberk (arma de vacío y limpieza)",
+      "role": "Invisibilidad para rescate, mecánica y debilitamiento",
+      "setup": "Paso de desaparición (Vanishing Step) + Emboscada del trampero (Trapper’s Ambush) con Omnioculus; esquiva del jugador, bomba de humo, granada de vórtice; Tiro en la sombra: Caída mortal (Deadfall). Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Obscurity y Echo of Starvation si hay ranuras suficientes; comprobar nombre español y coste. Con Gyrfalcon, cambiar Emboscada por Stylish Executioner y usar arma de vacío. Invisibilidad no elimina Haste ni peligros ambientales.",
+      "stats": "Salud y Clase; Granada secundaria. Bastión + Demoledor (Granada/Clase) o Rompedor de Asedios. Especialista si falta energía de esquiva/armas.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Potencia de fuego o Manos a la obra según uso) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "sourceIds": [
+        "hito-source-40",
+        "derealize-master-archetypes",
+        "build-source-103",
+        "build-source-104",
+        "build-source-105"
+      ],
+      "reviewedAt": "2026-12-08",
+      "status": "orientativo-conquista-no-probado-en-juego"
+    },
+    {
+      "id": "derealize-w-solar",
+      "class": "hechicera",
+      "subclass": "Solar",
+      "exotic": "Visión del Orador; alternativa Botas del ensamblador (grietas de apoyo)",
+      "role": "Curación en movimiento, protección del portador y apoyo de daño",
+      "setup": "Touch of Flame + Hellion; granada curativa, grieta curativa o descenso de fénix, Incinerator Snap (o Celestial Fire a distancia), Pozo de Resplandor. Fragmentos de trabajo: Ember of Benevolence, Ember of Solace, Ember of Torches, Ember of Empyrean según ranuras; confirmar traducción localizada. Con Botas, preferir grieta curativa, pero recolocarse; con Haste no permanecer inmóvil en el Pozo.",
+      "stats": "Salud y Granada, después Clase y Súper. Rompedor de Asedios + Demoledor + Granadero si falta súper, o Bastión para grieta.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Potencia de fuego o Manos a la obra según uso) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "sourceIds": [
+        "hito-source-40",
+        "derealize-master-archetypes",
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-106"
+      ],
+      "reviewedAt": "2026-12-08",
+      "status": "orientativo-conquista-no-probado-en-juego"
+    },
+    {
+      "id": "derealize-w-void",
+      "class": "hechicera",
+      "subclass": "Vacío",
+      "exotic": "Pecado de Nezarec (arma de vacío)",
+      "role": "Devorar, limpieza y daño a distancia",
+      "setup": "Feed the Void + Chaos Accelerant; granada de vórtice, grieta curativa, Pocket Singularity y Bomba Nova. Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Remnants y Echo of Starvation según ranuras. Activar Devorar con baja de habilidad; no depender de bajas si el jefe queda solo.",
+      "stats": "Salud y Granada, luego Clase. Rompedor de Asedios + Demoledor + Granadero. Priorizar arma de vacío si el excepcional requiere bajas de vacío.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Potencia de fuego o Manos a la obra según uso) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "sourceIds": [
+        "hito-source-40",
+        "derealize-master-archetypes",
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-106"
+      ],
+      "reviewedAt": "2026-12-08",
+      "status": "orientativo-conquista-no-probado-en-juego"
+    },
+    {
+      "id": "derealize-t-void",
+      "class": "titan",
+      "subclass": "Vacío",
+      "exotic": "Yelmo de San-14 (Saint-14) si se usa Guardia del Alba; alternativa Ursa Furiosa si se elige Escudo de Centinela",
+      "role": "Sobreescudos, protección de portador y rescates",
+      "setup": "Bastión + Baluarte ofensivo; barricada, lanzamiento de escudo, granada de vórtice; Guardia del Alba. Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Starvation y Echo of Expulsion según ranuras. No confiar en cúpula para anular Haste o suelo peligroso.",
+      "stats": "Salud y Clase, después Granada. Bastión + Rompedor de Asedios + Demoledor; Coloso si depende de la súper.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Potencia de fuego o Manos a la obra según uso) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "sourceIds": [
+        "hito-source-40",
+        "derealize-master-archetypes",
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-107"
+      ],
+      "reviewedAt": "2026-12-08",
+      "status": "orientativo-conquista-no-probado-en-juego"
+    },
+    {
+      "id": "derealize-t-solar",
+      "class": "titan",
+      "subclass": "Solar",
+      "exotic": "Corazón de Fuego Sagrado (Hallowfire Heart; confirmar localización)",
+      "role": "Restauración, control y supervivencia",
+      "setup": "Sol Invictus + Roaring Flames; martillo arrojadizo, granada curativa, barricada y Hammer of Sol. Fragmentos: Ember of Solace, Ember of Empyrean, Ember of Torches y Ember of Searing según ranuras. No perseguir martillo en zonas letales ni exponerse a agarres por activarlo.",
+      "stats": "Salud + Cuerpo a cuerpo + Granada. Camorrista, Rompedor de Asedios y Bastión; si se usa súper con frecuencia, Coloso.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Potencia de fuego o Manos a la obra según uso) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "sourceIds": [
+        "hito-source-40",
+        "derealize-master-archetypes",
+        "build-source-103",
+        "build-source-104",
+        "build-source-105",
+        "build-source-107"
+      ],
+      "reviewedAt": "2026-12-08",
+      "status": "orientativo-conquista-no-probado-en-juego"
     }
   ]
 }

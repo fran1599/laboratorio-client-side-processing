@@ -227,7 +227,13 @@
         "derealize-master-wiki",
         "derealize-master-archetypes",
         "derealize-master-hunter-video",
-        "derealize-master-set-trigger"
+        "derealize-master-set-trigger",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es",
+        "derealize-modifiers-manifest",
+        "derealize-modifiers-oct-guide"
       ],
       "preparationSourceIds": [
         "hito-source-40",
@@ -235,9 +241,15 @@
         "hito-v2-source-74",
         "derealize-master-forum",
         "derealize-master-community",
-        "derealize-master-rank"
+        "derealize-master-rank",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es",
+        "derealize-modifiers-manifest",
+        "derealize-modifiers-oct-guide"
       ],
-      "notes": "Derealize: misión excepcional de Herejía en el Acorazado, donde dos planos de realidad se superponen. La variante Conquista maestra es distinta de una Operación hito configurada en Maestro: para rango de guardián 8, seleccionar la entrada de Conquistas y verificar progreso en Viaje. Dificultad editorial de la conquista: 5/5; se aconsejan tres guardianes si el dúo tiene dificultades. Los seis pasos cubren ambas variantes; las advertencias de reloj, Haste y reanimaciones son específicas de conquista según testimonios de junio-noviembre de 2026. Bungie amplió el reloj en enero; 30 min reportados en noviembre, no verificados en cliente. Consultar lista exacta de modificadores, poder y disponibilidad antes del lanzamiento. Recompensa de la misión: Díada del Túmulo. No se certifica recompensa de cada intento de conquista. No desviarse por secretos en la conquista. Nombres secundarios provisionales cuando no consta localización oficial."
+      "notes": "Derealize: misión excepcional de Herejía en el Acorazado, donde dos planos de realidad se superponen. La variante Conquista maestra es distinta de una Operación hito configurada en Maestro: para rango de guardián 8, seleccionar la entrada de Conquistas y verificar progreso en Viaje. Dificultad editorial de la conquista: 5/5; se aconsejan tres guardianes si el dúo tiene dificultades. Los seis pasos cubren ambas variantes; las advertencias de reloj, Haste y reanimaciones son específicas de conquista según testimonios de junio-noviembre de 2026. Bungie amplió el reloj en enero; 30 min reportados en noviembre, no verificados en cliente. Consultar lista exacta de modificadores, poder y disponibilidad antes del lanzamiento. Recompensa de la misión: Díada del Túmulo. No se certifica recompensa de cada intento de conquista. No desviarse por secretos en la conquista. Nombres secundarios provisionales cuando no consta localización oficial. Revisión de modificadores: transcripción completa de enero contrastada con informes junio, octubre y noviembre 2026. El Manifest identifica la actividad (hash 2883193556, 1–3 jugadores, sin matchmaking, duración estimada 25–30 min) pero no ofrece la lista completa de modificadores efectivos. No se pudo certificar que todos los de enero sigan activos el 08/12. Alta confianza por reportes recientes: reanimaciones caducan al vencer reloj; Premura reportada en junio/julio; noviembre reporta reloj de 30 min, daño favorecido de cerca y posible bloqueo. No confundir duración estimada con reloj efectivo."
     },
     {
       "id": "caida-del-kell",
@@ -5857,7 +5869,7 @@
       ],
       "look": "Ojos flotantes, indicadores de perjuicio, puntos brillantes del tormento y escudos de campeón.",
       "success": "Portal disponible y ambos vivos.",
-      "tip": "Conquista: no gasten toda la pesada en enemigos menores. Si hay Haste, no se queden estáticos; salgan de la trayectoria de embestidas y agarres antes de activar la súper.",
+      "tip": "Conquista: no gasten toda la pesada en enemigos menores. Si hay Haste, no se queden estáticos; salgan de la trayectoria de embestidas y agarres antes de activar la súper. Sin radar: anuncien enemigos y ataques. Campeones Barrera e Imparable reportados; aturdir antes de acercarse.",
       "optional": false,
       "terms": [
         [
@@ -5874,7 +5886,11 @@
         "derealize-master-community",
         "derealize-master-rank",
         "derealize-master-solo",
-        "derealize-master-wiki"
+        "derealize-master-wiki",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es"
       ]
     },
     {
@@ -5928,7 +5944,11 @@
         "derealize-master-community",
         "derealize-master-rank",
         "derealize-master-solo",
-        "derealize-master-wiki"
+        "derealize-master-wiki",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es"
       ]
     },
     {
@@ -5970,7 +5990,7 @@
       ],
       "look": "Cuatro runas en pared, placa circular, flecha y símbolo de la sala.",
       "success": "La barrera desaparece y se abre el camino.",
-      "tip": "No memorizar un código de otro vídeo como universal. La solución es el orden observado, no el orden de las salas. Practicar este tramo sin reloj.",
+      "tip": "No memorizar un código de otro vídeo como universal. La solución es el orden observado, no el orden de las salas. Practicar este tramo sin reloj. Premura exige velocidad, caminar en círculos puede no ser suficiente; no abandonar la placa incorrecta. Preparar curación antes de esperar.",
       "optional": false,
       "terms": [
         [
@@ -5987,7 +6007,11 @@
         "derealize-master-community",
         "derealize-master-rank",
         "derealize-master-solo",
-        "derealize-master-wiki"
+        "derealize-master-wiki",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es"
       ]
     },
     {
@@ -6036,7 +6060,11 @@
         "derealize-master-community",
         "derealize-master-rank",
         "derealize-master-solo",
-        "derealize-master-wiki"
+        "derealize-master-wiki",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es"
       ]
     },
     {
@@ -6073,7 +6101,7 @@
       ],
       "look": "Caballero material, copia etérea, corrupciones y energía del suelo.",
       "success": "Objetivo vulnerable derrotado y objetivo de escape visible.",
-      "tip": "No quedarse inmóvil en el Pozo o grieta si Haste o el suelo lo castigan. Evitar ráfagas largas si la fase está a punto de cambiar. Si se acaba el reloj, testimonios indican pérdida de reanimaciones: priorizar no morir y seguir solo si el juego permite continuar.",
+      "tip": "No quedarse inmóvil en el Pozo o grieta si Haste o el suelo lo castigan. Evitar ráfagas largas si la fase está a punto de cambiar. Si se acaba el reloj, testimonios indican pérdida de reanimaciones: priorizar no morir y seguir solo si el juego permite continuar. Eviten charcos de Caltrops si aparecen; la bonificación de corta distancia no justifica entrar en una zona mortal.",
       "optional": false,
       "terms": [
         [
@@ -6090,7 +6118,11 @@
         "derealize-master-community",
         "derealize-master-rank",
         "derealize-master-solo",
-        "derealize-master-wiki"
+        "derealize-master-wiki",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es"
       ]
     },
     {
@@ -6139,7 +6171,11 @@
         "derealize-master-community",
         "derealize-master-rank",
         "derealize-master-solo",
-        "derealize-master-wiki"
+        "derealize-master-wiki",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es"
       ]
     },
     {
@@ -9323,7 +9359,7 @@
     },
     {
       "id": "despersonalizacion:prep",
-      "text": "Para rango 8: entrar en Conquistas > Conquista maestra: Despersonalización, no en la misión hito Maestro. Revisar reloj, reanimaciones, amenaza elemental, incrementadores, campeones, restricciones y poder efectivo; preparar equipo antes de entrar. Testimonios recientes mencionan 30 minutos, Haste (daño por inmovilidad) y campeones de barrera; no se pudo confirmar la ficha exacta del cliente. Practicar recorrido normal antes. Evitar secretos en el intento de rango."
+      "text": "Entrar por Mundo/Centro de temporada > Conquistas > Conquista maestra: Despersonalización, no por Operaciones hito Maestro. Verificar poder, elegibilidad y lista de modificadores antes de entrar; equipamiento bloqueado reportado, preparar los dos campeones y las resistencias. Practicar recorrido normal antes, evitar secretos en intento de rango."
     },
     {
       "id": "caida-del-kell:prep",
@@ -9352,6 +9388,22 @@
     {
       "id": "ofrenda:prep",
       "text": "Cadena oculta de la Luna; la primera misión requiere desbloqueo con un Arma del Dolor. Las tres partes se agrupan en esta guía. Recompensa: Cull’s Shadow (nombre inglés)."
+    },
+    {
+      "id": "despersonalizacion:master-mode",
+      "text": "Conquista maestra — modos reportados: bonificación por tiempo, sin radar, reanimaciones limitadas (ganar fichas con campeones, pierden vigencia al agotar reloj; sin incorporación en curso), equipo bloqueado, Premura (Haste Trade-Off: moverse rápido cura, quedarse quieto daña). Reanimaciones corroboradas 02/10; reloj de 30 min reportado 16/11; otros modos del panel de enero, no todos confirmados en diciembre."
+    },
+    {
+      "id": "despersonalizacion:master-enemies",
+      "text": "Panel de enero: campeones Barrera e Imparable, Scourge 2 (más enemigos con castigos), Galvanized 2 (más difíciles de aturdir), Rage (enemigos se fortalecen al perder salud), Caltrops (charcos dañinos), Battlefield Promotion (enemigos mejoran tras bajas), Taken: Denial (vándalos poseídos usan escudo más a menudo). Nombres ingleses cuando no hay localización verificada; persistencia actual no certificada."
+    },
+    {
+      "id": "despersonalizacion:master-distance",
+      "text": "Panel de enero: Close Danger Trade-Off, favorece daño a menos de 10 m y reduce daño a distancia; reporte de noviembre confirma ventaja de cerca. Compendium mide +30%/-30% para Close Combat Trade-Off, no se certifica equivalencia exacta de variante. Difficult Arc Threat: +50% daño de arco recibido en panel de enero, no confirmado en diciembre. Resistencias de arco y área primero, ajustar si panel difiere."
+    },
+    {
+      "id": "despersonalizacion:master-restriction",
+      "text": "Panel de enero incluía Avant-Garde (solo equipamiento nuevo). Actualización 9.7.0 retiró las bonificaciones de equipamiento nuevo, no demuestra que la restricción concreta siga o haya desaparecido. Verificar iconos de elegibilidad y bloqueo antes de lanzar; no prometer compatibilidad de exóticos antiguos. No usar valores de poder de enero como actuales."
     }
   ],
   "activityPreparation": [
@@ -9714,6 +9766,30 @@
       "preparationId": "ofrenda:prep",
       "legacyKey": "prep-2",
       "order": 2
+    },
+    {
+      "activityId": "despersonalizacion",
+      "preparationId": "despersonalizacion:master-mode",
+      "legacyKey": "master-prep-0",
+      "order": 3
+    },
+    {
+      "activityId": "despersonalizacion",
+      "preparationId": "despersonalizacion:master-enemies",
+      "legacyKey": "master-prep-1",
+      "order": 4
+    },
+    {
+      "activityId": "despersonalizacion",
+      "preparationId": "despersonalizacion:master-distance",
+      "legacyKey": "master-prep-2",
+      "order": 5
+    },
+    {
+      "activityId": "despersonalizacion",
+      "preparationId": "despersonalizacion:master-restriction",
+      "legacyKey": "master-prep-3",
+      "order": 6
     }
   ],
   "secrets": [
@@ -13136,6 +13212,48 @@
       "label": "Light.gg · Psique Rebelde, activación tras daño con súper",
       "reviewStatus": "consultado-2026-12-08",
       "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "derealize-modifiers-panel",
+      "url": "https://steamcommunity.com/app/1085660/discussions/0/686369880060031585/",
+      "label": "Steam · transcripción comunitaria del panel de conquista, enero 2026",
+      "verifiedAt": "2026-12-08",
+      "reviewStatus": "consultado-2026-12-08"
+    },
+    {
+      "id": "derealize-modifiers-oct",
+      "url": "https://www.bungie.net/en-us/Forums/Post/265349160?page=0&sort=0",
+      "label": "Foro Bungie · 02/10/2026, caducidad de fichas",
+      "verifiedAt": "2026-12-08",
+      "reviewStatus": "consultado-2026-12-08"
+    },
+    {
+      "id": "derealize-modifiers-data",
+      "url": "https://owlsector.net/mechanics",
+      "label": "Owl Sector / Destiny Data Compendium · mediciones de modificadores",
+      "verifiedAt": "2026-12-08",
+      "reviewStatus": "consultado-2026-12-08"
+    },
+    {
+      "id": "derealize-modifiers-es",
+      "url": "https://www.bungie.net/es/Forums/Post/265140537?page=0&sort=0",
+      "label": "Foro Bungie · Premura y placa, enero 2026",
+      "verifiedAt": "2026-12-08",
+      "reviewStatus": "consultado-2026-12-08"
+    },
+    {
+      "id": "derealize-modifiers-manifest",
+      "url": "https://www.light.gg/db/compare/943244",
+      "label": "Light.gg · Manifest, actividad 2883193556, no expone lista completa actual",
+      "verifiedAt": "2026-12-08",
+      "reviewStatus": "consultado-2026-12-08"
+    },
+    {
+      "id": "derealize-modifiers-oct-guide",
+      "url": "https://senseos.gg/guides/destiny-2/conquests/",
+      "label": "SenseOS · Conquistas, revisión 27/10/2026",
+      "verifiedAt": "2026-12-08",
+      "reviewStatus": "consultado-2026-12-08"
     }
   ],
   "equipment": [
@@ -13342,7 +13460,7 @@
     {
       "id": "despersonalizacion:equipment",
       "activityId": "despersonalizacion",
-      "text": "CONQUISTA MAESTRA: prioridad de armas: 1) primaria de precisión o adaptable con icono Barrera (p. ej., pulso o explorador de armazón compatible; revisar icono), 2) especial de precisión como francotirador o fusión lineal especial si disponible, para hombros y pecho de tormentos; alternativa pistola con cohetes o lanzagranadas micromisiles (Imparable) para limpieza si el compañero cubre precisión, 3) pesada de precisión como fusión lineal de armazón adaptable (Barrera) o ametralladora de precisión si dispone de ella; lanzacohetes con rastreo para jefes sin puntos débiles, no a quemarropa. Excepcional alternativo: Arbalesta para barreras, o Microcosmos para daño sostenido si se dispone; comprobar icono y restricciones. Hoja práxica útil para bloquear proyectiles y movimiento si se domina, pero no sustituye el daño de precisión a tormentos. Cada jugador debería cubrir Barrera; repartir Imparable/Sobrecarga solo si el panel los exige. Desde 9.7.0 los anticampeones son intrínsecos al armazón, no al artefacto. Elegir artefacto por sinergia elemental, orbes, supervivencia y daño; no asumir incrementadores del hito normal. Set: cuatro piezas de Psique Rebelde, si ya se dispone, activan regeneración de salud y escudos en movimiento después de infligir daño con la súper (30 de salud por segundo fuera del Crisol en 9.7.0). No es curación permanente: menos conveniente para Pozo o Guardia del Alba sin daño directo de súper; comprobar activación y no sacrificar estadísticas ni excepcional. Alternativa 2+2 solo si los efectos reales complementan curación/defensa. Mantener 1 excepcional de armadura; seleccionar piezas por arquetipo y tercera estadística. Reloj reportado 30 min (no validado): objetivos orientativos, no límites oficiales, portal y primer jefe antes de mitad de reloj, reservar margen amplio para jefe final. Recomendación dúo: Cazadora solar + Hechicera solar de curación; si caen demasiado, Cazadora vacío de rescates o tercer Titán. Sin inventario actualizado no hay DIM importable.",
+      "text": "CONQUISTA MAESTRA — prioridad: cubrir Barrera E Imparable entre ambos, idealmente ambos jugadores pueden romper barreras y al menos uno puede aturdir imparables de forma fiable; no equipar solo armas de precisión de larga distancia. Panel de enero reporta amenaza de arco (+50% recibido) y combate cercano (ventaja a menos de 10 m, penalización a distancia); combate cercano corroborado en noviembre, amenaza pendiente de confirmar. Primaria: automática adaptable o precisión compatible con Barrera, eficaz a corta/media distancia. Especial: escopeta de precisión (si icono Barrera), arma de precisión a distancia como francotirador para hombros y pecho de tormentos, o pistola con cohetes/lanzagranadas micromisiles con Imparable si icono lo confirma. Alternativa de Imparable: arma agresiva o alto impacto compatible; comprobar icono de cada arma, las excepcionales tienen excepciones. Pesada: ametralladora de precisión/adaptable para sostener daño y romper puntos débiles, o fusión lineal de precisión para tormentos desde distancia segura. No sacrificar seguridad por bonificación cercana; no usar explosivos cerca de la cara ni acercarse a tormentos activos. Hoja práxica opcional para bloqueo/movimiento si elegible y el compañero cubre el déficit de precisión y campeones. Anticampeones intrínsecos desde 9.7.0; el artefacto se usa para sinergia elemental, curación y daño. Avant-Garde fue reportado en enero; comprobar elegibilidad de todos los exóticos antes del lanzamiento (bonificaciones de equipo nuevo retiradas en junio, no certifica eliminación de restricción). Psique Rebelde 4 piezas: regeneración de salud/escudo en movimiento después de daño con súper, no curación permanente; no forzar con Pozo o Guardia del Alba. Pecho: resistencia de arco + resistencia de área; una tercera resistencia de arco si es compatible con energía y el panel confirma amenaza, o resistencia cuerpo a cuerpo según muertes. Granada curativa y descenso de fénix favorecen movilidad. Mantener un arma precisa por guardián y curación independiente. Reloj de 30 min reportado: alcanzar primer jefe antes de mitad del reloj como objetivo editorial, no requisito. Las fichas caducan al vencer el reloj; seguir si viven. No hay JSON DIM por falta de inventario actualizado.",
       "classRecommendations": [
         {
           "class": "cazadora",
@@ -13360,7 +13478,7 @@
           "class": "hechicera",
           "primaryId": "derealize-w-solar",
           "alternateId": "derealize-w-void",
-          "encounters": "Granada curativa durante traslados, carga de reliquia y placa; Pozo para una ventana segura, salir si el suelo o Haste lo exigen."
+          "encounters": "Granada curativa durante traslados, carga de reliquia y placa; Pozo para una ventana segura, salir si el suelo o Haste lo exigen. Preferir descenso de fénix y granada curativa a permanecer en grieta."
         }
       ]
     },
@@ -14392,15 +14510,21 @@
       "subclass": "Solar",
       "exotic": "Conservar excepcional solar habitual; alternativa Halcón Celestial (Celestial Nighthawk) si usa Pistola dorada de precisión",
       "role": "Daño puntual de precisión y movilidad",
-      "setup": "Conservar los aspectos, fragmentos, esquiva, cuerpo a cuerpo y súper habituales de Franco. Granada curativa opcional si falta curación. Con Halcón Celestial, usar Pistola dorada de precisión en ventanas sin inmunidad; no cambiar a esta alternativa si rompe su ciclo de supervivencia.",
+      "setup": "Conservar los aspectos, fragmentos, esquiva, cuerpo a cuerpo y súper habituales de Franco. Granada curativa opcional si falta curación. Con Halcón Celestial, usar Pistola dorada de precisión en ventanas sin inmunidad; no cambiar a esta alternativa si rompe su ciclo de supervivencia. Confirmar elegibilidad de excepcional si Avant-Garde aparece; preparar antes del bloqueo.",
       "stats": "Salud + Armas + Súper. Mezclar Bastión (Salud/Clase), Rompedor de Asedios (Salud/Granada), Coloso (Súper/Salud) o Portento (Armas/Súper); objetivo orientativo Salud alrededor de 100 y luego la estadística de su ciclo, no umbral obligatorio.",
-      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia de arco (amenaza reportada) + resistencia de área; tercera resistencia si cabe, ajustada al daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
       "sourceIds": [
         "hito-source-40",
         "derealize-master-archetypes",
         "build-source-103",
         "build-source-104",
-        "build-source-105"
+        "build-source-105",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es",
+        "derealize-modifiers-manifest",
+        "derealize-modifiers-oct-guide"
       ],
       "reviewedAt": "2026-12-08",
       "status": "orientativo-conquista-no-probado-en-juego"
@@ -14411,15 +14535,21 @@
       "subclass": "Vacío",
       "exotic": "Omnioculus (rescate/apoyo); alternativa Gyrfalcon’s Hauberk (arma de vacío y limpieza)",
       "role": "Invisibilidad para rescate, mecánica y debilitamiento",
-      "setup": "Paso de desaparición (Vanishing Step) + Emboscada del trampero (Trapper’s Ambush) con Omnioculus; esquiva del jugador, bomba de humo, granada de vórtice; Tiro en la sombra: Caída mortal (Deadfall). Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Obscurity y Echo of Starvation si hay ranuras suficientes; comprobar nombre español y coste. Con Gyrfalcon, cambiar Emboscada por Stylish Executioner y usar arma de vacío. Invisibilidad no elimina Haste ni peligros ambientales.",
+      "setup": "Paso de desaparición (Vanishing Step) + Emboscada del trampero (Trapper’s Ambush) con Omnioculus; esquiva del jugador, bomba de humo, granada de vórtice; Tiro en la sombra: Caída mortal (Deadfall). Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Obscurity y Echo of Starvation si hay ranuras suficientes; comprobar nombre español y coste. Con Gyrfalcon, cambiar Emboscada por Stylish Executioner y usar arma de vacío. Invisibilidad no elimina Haste ni peligros ambientales. Confirmar elegibilidad de excepcional si Avant-Garde aparece; preparar antes del bloqueo.",
       "stats": "Salud y Clase; Granada secundaria. Bastión + Demoledor (Granada/Clase) o Rompedor de Asedios. Especialista si falta energía de esquiva/armas.",
-      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia de arco (amenaza reportada) + resistencia de área; tercera resistencia si cabe, ajustada al daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
       "sourceIds": [
         "hito-source-40",
         "derealize-master-archetypes",
         "build-source-103",
         "build-source-104",
-        "build-source-105"
+        "build-source-105",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es",
+        "derealize-modifiers-manifest",
+        "derealize-modifiers-oct-guide"
       ],
       "reviewedAt": "2026-12-08",
       "status": "orientativo-conquista-no-probado-en-juego"
@@ -14430,16 +14560,22 @@
       "subclass": "Solar",
       "exotic": "Visión del Orador; alternativa Botas del ensamblador (grietas de apoyo)",
       "role": "Curación en movimiento, protección del portador y apoyo de daño",
-      "setup": "Touch of Flame + Hellion; granada curativa, grieta curativa o descenso de fénix, Incinerator Snap (o Celestial Fire a distancia), Pozo de Resplandor. Fragmentos de trabajo: Ember of Benevolence, Ember of Solace, Ember of Torches, Ember of Empyrean según ranuras; confirmar traducción localizada. Con Botas, preferir grieta curativa, pero recolocarse; con Haste no permanecer inmóvil en el Pozo.",
+      "setup": "Touch of Flame + Hellion; granada curativa, descenso de fénix preferido por Premura (grieta curativa alternativa), Incinerator Snap (o Celestial Fire a distancia), Pozo de Resplandor. Fragmentos de trabajo: Ember of Benevolence, Ember of Solace, Ember of Torches, Ember of Empyrean según ranuras; confirmar traducción localizada. Con Botas, preferir grieta curativa, pero recolocarse; con Haste no permanecer inmóvil en el Pozo. Confirmar elegibilidad de excepcional si Avant-Garde aparece; preparar antes del bloqueo.",
       "stats": "Salud y Granada, después Clase y Súper. Rompedor de Asedios + Demoledor + Granadero si falta súper, o Bastión para grieta.",
-      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia de arco (amenaza reportada) + resistencia de área; tercera resistencia si cabe, ajustada al daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
       "sourceIds": [
         "hito-source-40",
         "derealize-master-archetypes",
         "build-source-103",
         "build-source-104",
         "build-source-105",
-        "build-source-106"
+        "build-source-106",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es",
+        "derealize-modifiers-manifest",
+        "derealize-modifiers-oct-guide"
       ],
       "reviewedAt": "2026-12-08",
       "status": "orientativo-conquista-no-probado-en-juego"
@@ -14450,16 +14586,22 @@
       "subclass": "Vacío",
       "exotic": "Pecado de Nezarec (arma de vacío)",
       "role": "Devorar, limpieza y daño a distancia",
-      "setup": "Feed the Void + Chaos Accelerant; granada de vórtice, grieta curativa, Pocket Singularity y Bomba Nova. Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Remnants y Echo of Starvation según ranuras. Activar Devorar con baja de habilidad; no depender de bajas si el jefe queda solo.",
+      "setup": "Feed the Void + Chaos Accelerant; granada de vórtice, grieta curativa, Pocket Singularity y Bomba Nova. Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Remnants y Echo of Starvation según ranuras. Activar Devorar con baja de habilidad; no depender de bajas si el jefe queda solo. Confirmar elegibilidad de excepcional si Avant-Garde aparece; preparar antes del bloqueo.",
       "stats": "Salud y Granada, luego Clase. Rompedor de Asedios + Demoledor + Granadero. Priorizar arma de vacío si el excepcional requiere bajas de vacío.",
-      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia de arco (amenaza reportada) + resistencia de área; tercera resistencia si cabe, ajustada al daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
       "sourceIds": [
         "hito-source-40",
         "derealize-master-archetypes",
         "build-source-103",
         "build-source-104",
         "build-source-105",
-        "build-source-106"
+        "build-source-106",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es",
+        "derealize-modifiers-manifest",
+        "derealize-modifiers-oct-guide"
       ],
       "reviewedAt": "2026-12-08",
       "status": "orientativo-conquista-no-probado-en-juego"
@@ -14470,16 +14612,22 @@
       "subclass": "Vacío",
       "exotic": "Yelmo de San-14 (Saint-14) si se usa Guardia del Alba; alternativa Ursa Furiosa si se elige Escudo de Centinela",
       "role": "Sobreescudos, protección de portador y rescates",
-      "setup": "Bastión + Baluarte ofensivo; barricada, lanzamiento de escudo, granada de vórtice; Guardia del Alba. Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Starvation y Echo of Expulsion según ranuras. No confiar en cúpula para anular Haste o suelo peligroso.",
+      "setup": "Bastión + Baluarte ofensivo; barricada, lanzamiento de escudo, granada de vórtice; Guardia del Alba. Fragmentos: Echo of Persistence, Echo of Undermining, Echo of Starvation y Echo of Expulsion según ranuras. No confiar en cúpula para anular Haste o suelo peligroso. Confirmar elegibilidad de excepcional si Avant-Garde aparece; preparar antes del bloqueo. Alternativa de movilidad si la cúpula dificulta Premura: Titán solar con curación móvil.",
       "stats": "Salud y Clase, después Granada. Bastión + Rompedor de Asedios + Demoledor; Coloso si depende de la súper.",
-      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia de arco (amenaza reportada) + resistencia de área; tercera resistencia si cabe, ajustada al daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
       "sourceIds": [
         "hito-source-40",
         "derealize-master-archetypes",
         "build-source-103",
         "build-source-104",
         "build-source-105",
-        "build-source-107"
+        "build-source-107",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es",
+        "derealize-modifiers-manifest",
+        "derealize-modifiers-oct-guide"
       ],
       "reviewedAt": "2026-12-08",
       "status": "orientativo-conquista-no-probado-en-juego"
@@ -14490,16 +14638,22 @@
       "subclass": "Solar",
       "exotic": "Corazón de Fuego Sagrado (Hallowfire Heart; confirmar localización)",
       "role": "Restauración, control y supervivencia",
-      "setup": "Sol Invictus + Roaring Flames; martillo arrojadizo, granada curativa, barricada y Hammer of Sol. Fragmentos: Ember of Solace, Ember of Empyrean, Ember of Torches y Ember of Searing según ranuras. No perseguir martillo en zonas letales ni exponerse a agarres por activarlo.",
+      "setup": "Sol Invictus + Roaring Flames; martillo arrojadizo, granada curativa, barricada y Hammer of Sol. Fragmentos: Ember of Solace, Ember of Empyrean, Ember of Torches y Ember of Searing según ranuras. No perseguir martillo en zonas letales ni exponerse a agarres por activarlo. Confirmar elegibilidad de excepcional si Avant-Garde aparece; preparar antes del bloqueo.",
       "stats": "Salud + Cuerpo a cuerpo + Granada. Camorrista, Rompedor de Asedios y Bastión; si se usa súper con frecuencia, Coloso.",
-      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia al elemento de amenaza + resistencia de área o disparos de francotirador según daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
+      "mods": "Casco: sifón del elemento de la primaria y buscador de pesada; brazos: generación de orbes por habilidad (Firepower para granadas o Heavy Handed para cuerpo a cuerpo; confirmar nombre localizado) e impulso de habilidad; pecho: resistencia de arco (amenaza reportada) + resistencia de área; tercera resistencia si cabe, ajustada al daño real; piernas: Recuperación al recoger orbe y aumento del elemento de pesada o recuperador de munición; objeto de clase: Atracción poderosa, dilatación temporal si usás aumentos, y recuperación de habilidad según espacio. No sacrificar toda la defensa por daño; respetar energía y nombres localizados en cliente.",
       "sourceIds": [
         "hito-source-40",
         "derealize-master-archetypes",
         "build-source-103",
         "build-source-104",
         "build-source-105",
-        "build-source-107"
+        "build-source-107",
+        "derealize-modifiers-panel",
+        "derealize-modifiers-oct",
+        "derealize-modifiers-data",
+        "derealize-modifiers-es",
+        "derealize-modifiers-manifest",
+        "derealize-modifiers-oct-guide"
       ],
       "reviewedAt": "2026-12-08",
       "status": "orientativo-conquista-no-probado-en-juego"

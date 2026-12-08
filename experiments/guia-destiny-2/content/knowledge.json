@@ -226,7 +226,8 @@
         "derealize-master-solo",
         "derealize-master-wiki",
         "derealize-master-archetypes",
-        "derealize-master-hunter-video"
+        "derealize-master-hunter-video",
+        "derealize-master-set-trigger"
       ],
       "preparationSourceIds": [
         "hito-source-40",
@@ -13128,6 +13129,13 @@
       "label": "Vídeo de finalización individual Cazadora, 24/06/2026; no certifica balance actual",
       "reviewStatus": "consultado-2026-12-08",
       "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "derealize-master-set-trigger",
+      "url": "https://www.light.gg/db/es/items/2578879401/guantes-psique-rebelde/",
+      "label": "Light.gg · Psique Rebelde, activación tras daño con súper",
+      "reviewStatus": "consultado-2026-12-08",
+      "verifiedAt": "2026-12-08"
     }
   ],
   "equipment": [
@@ -13334,7 +13342,7 @@
     {
       "id": "despersonalizacion:equipment",
       "activityId": "despersonalizacion",
-      "text": "CONQUISTA MAESTRA: prioridad de armas: 1) primaria de precisión o adaptable con icono Barrera (p. ej., pulso o explorador de armazón compatible; revisar icono), 2) especial de precisión como francotirador o fusión lineal especial si disponible, para hombros y pecho de tormentos; alternativa pistola con cohetes o lanzagranadas micromisiles (Imparable) para limpieza si el compañero cubre precisión, 3) pesada de precisión como fusión lineal de armazón adaptable (Barrera) o ametralladora de precisión si dispone de ella; lanzacohetes con rastreo para jefes sin puntos débiles, no a quemarropa. Excepcional alternativo: Arbalesta para barreras, o Microcosmos para daño sostenido si se dispone; comprobar icono y restricciones. Hoja práxica útil para bloquear proyectiles y movimiento si se domina, pero no sustituye el daño de precisión a tormentos. Cada jugador debería cubrir Barrera; repartir Imparable/Sobrecarga solo si el panel los exige. Desde 9.7.0 los anticampeones son intrínsecos al armazón, no al artefacto. Elegir artefacto por sinergia elemental, orbes, supervivencia y daño; no asumir incrementadores del hito normal. Set: cuatro piezas de Psique Rebelde, si ya se dispone, recuperan salud en movimiento (30 por segundo fuera del Crisol en 9.7.0); comprobar efecto vigente y no sacrificar estadísticas ni excepcional. Alternativa 2+2 solo si los efectos reales complementan curación/defensa. Mantener 1 excepcional de armadura; seleccionar piezas por arquetipo y tercera estadística. Reloj reportado 30 min (no validado): objetivos orientativos, no límites oficiales, portal y primer jefe antes de mitad de reloj, reservar margen amplio para jefe final. Recomendación dúo: Cazadora solar + Hechicera solar de curación; si caen demasiado, Cazadora vacío de rescates o tercer Titán. Sin inventario actualizado no hay DIM importable.",
+      "text": "CONQUISTA MAESTRA: prioridad de armas: 1) primaria de precisión o adaptable con icono Barrera (p. ej., pulso o explorador de armazón compatible; revisar icono), 2) especial de precisión como francotirador o fusión lineal especial si disponible, para hombros y pecho de tormentos; alternativa pistola con cohetes o lanzagranadas micromisiles (Imparable) para limpieza si el compañero cubre precisión, 3) pesada de precisión como fusión lineal de armazón adaptable (Barrera) o ametralladora de precisión si dispone de ella; lanzacohetes con rastreo para jefes sin puntos débiles, no a quemarropa. Excepcional alternativo: Arbalesta para barreras, o Microcosmos para daño sostenido si se dispone; comprobar icono y restricciones. Hoja práxica útil para bloquear proyectiles y movimiento si se domina, pero no sustituye el daño de precisión a tormentos. Cada jugador debería cubrir Barrera; repartir Imparable/Sobrecarga solo si el panel los exige. Desde 9.7.0 los anticampeones son intrínsecos al armazón, no al artefacto. Elegir artefacto por sinergia elemental, orbes, supervivencia y daño; no asumir incrementadores del hito normal. Set: cuatro piezas de Psique Rebelde, si ya se dispone, activan regeneración de salud y escudos en movimiento después de infligir daño con la súper (30 de salud por segundo fuera del Crisol en 9.7.0). No es curación permanente: menos conveniente para Pozo o Guardia del Alba sin daño directo de súper; comprobar activación y no sacrificar estadísticas ni excepcional. Alternativa 2+2 solo si los efectos reales complementan curación/defensa. Mantener 1 excepcional de armadura; seleccionar piezas por arquetipo y tercera estadística. Reloj reportado 30 min (no validado): objetivos orientativos, no límites oficiales, portal y primer jefe antes de mitad de reloj, reservar margen amplio para jefe final. Recomendación dúo: Cazadora solar + Hechicera solar de curación; si caen demasiado, Cazadora vacío de rescates o tercer Titán. Sin inventario actualizado no hay DIM importable.",
       "classRecommendations": [
         {
           "class": "cazadora",
